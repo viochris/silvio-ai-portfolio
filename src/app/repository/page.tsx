@@ -15,6 +15,7 @@ import {
   X,
   Rocket,
   ShieldCheck,
+  BookOpen,
 } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -362,7 +363,11 @@ export default function RepositoryPage() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/25 text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 transition-colors whitespace-nowrap"
                         >
-                          <ShieldCheck className="w-3 h-3 shrink-0" aria-hidden="true" />
+                          {repo.proof.label.toLowerCase().includes('journal') ? (
+                            <BookOpen className="w-3 h-3 shrink-0" aria-hidden="true" />
+                          ) : (
+                            <ShieldCheck className="w-3 h-3 shrink-0" aria-hidden="true" />
+                          )}
                           <span>{repo.proof.label}</span>
                         </a>
                       )}
@@ -644,7 +649,11 @@ export default function RepositoryPage() {
                       asChild
                     >
                       <a href={repo.proof.url} target="_blank" rel="noopener noreferrer">
-                        <ShieldCheck className="w-3.5 h-3.5 mr-1.5 shrink-0" aria-hidden="true" />
+                        {repo.proof.label.toLowerCase().includes('journal') ? (
+                          <BookOpen className="w-3.5 h-3.5 mr-1.5 shrink-0" aria-hidden="true" />
+                        ) : (
+                          <ShieldCheck className="w-3.5 h-3.5 mr-1.5 shrink-0" aria-hidden="true" />
+                        )}
                         <span className="truncate">{repo.proof.label}</span>
                         <ExternalLink className="w-3 h-3 ml-1 shrink-0" aria-hidden="true" />
                       </a>

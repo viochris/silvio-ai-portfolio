@@ -75,7 +75,7 @@
 44. **Maternal Health Risk Research** (`https://github.com/viochris/Maternal-Health-Risk-Model-Research`) - Evaluates 6 classifiers across 6 class-imbalance techniques on UCI Maternal Health Risk data with LIME.
 45. **Maternal Health Risk (Streamlit)** (`https://github.com/viochris/Maternal-Health-Risk-Streamlit`) - Dual-architecture Streamlit clinical risk app (monolithic CatBoost+LIME vs FastAPI client).
 46. **Maternal Health Risk (Gradio)** (`https://github.com/viochris/Maternal-Health-Risk-Gradio`) - Dual-architecture Gradio clinical risk triage interface.
-47. **Maternal Health Binary Triage (LIME)** (`https://github.com/viochris/maternal_health_risk_streamlit_2_target_lime`, Live Demo: `https://maternal-health-risk-2-target-lime.streamlit.app/`) - Binary maternal risk screening web app powered by AdaBoost and LIME.
+47. **Maternal Health Binary Triage (LIME)** (`https://github.com/viochris/maternal-health-risk-adaboost-lime`, Live Demo: `https://maternal-health-risk-2-target-lime.streamlit.app/`) - Binary maternal risk screening web app powered by AdaBoost and LIME.
 48. **Depression Risk Prediction** (`https://github.com/viochris/Depression-Prediction`, Live Demo: `https://depression-prediction-form.streamlit.app/`) - Mental health screening app using Scikit-Learn and imbalanced-learn.
 49. **SpendSense (Financial AI)** (`https://github.com/viochris/Streamlit-SpendSense`, Live Demo: `https://app-spend-sense.streamlit.app/`) - Conversational finance app with Gemini Vision OCR receipt scanning.
 50. **Streamlit Resume Scanner** (`https://github.com/viochris/streamlit-resume-scanner`, Live Demo: `https://app-resume-scanner.streamlit.app/`) - Dual-engine CV analyzer using SBERT and TF-IDF.
@@ -101,11 +101,15 @@
 64. **Conversational Persona** (`https://github.com/viochris/Simple-AI-Girlfriend`)
 65. **AI Group Chat Simulator** (`https://github.com/viochris/chat-group`)
 
-## 4. Published Technical Writing (Medium - @silviochristian)
-1. **Before You Use AI, Understand This First** (`https://medium.com/@silviochristian/before-you-use-ai-understand-this-first-875525807755`)
+## 4. Peer-Reviewed Publication & Technical Writing
+1. **Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME** (`https://doi.org/10.29100/jipi.v11i4.11616`)
+   - **Type**: Peer-Reviewed Journal Article — *JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika)*, ISSN 2540-8984, Vol. 11, No. 4 (Nov 2026), pp. 3868-3882
+   - **Authors**: Silvio Christian, Joe (First Author, Dian Nuswantoro University) & Sindhu Rakasiwi
+   - **Summary**: Binary maternal health risk classification (Low Risk vs. Elevated Risk) across 6 vital signs on the UCI Maternal Health Risk dataset using Yeo-Johnson Power Transformation and Pearson correlation analysis. Evaluates 30 valid pairings of 6 tree-based ensemble classifiers and 6 class-imbalance techniques; AdaBoost with Class Weighting achieves 81.46% baseline CV accuracy (81.74% after GridSearchCV tuning), 76.67% test accuracy, 76.17% F1-score, and 65.12% Elevated-Risk recall, with SystolicBP (44.4%) and Blood Sugar (32.4%) identified as dominant predictors via feature importance and LIME explanations.
+2. **Before You Use AI, Understand This First** (`https://medium.com/@silviochristian/before-you-use-ai-understand-this-first-875525807755`)
    - **Focus**: GenAI Literacy & Prompt Engineering Foundations (Part 1)
    - **Summary**: Explains how Large Language Models (ChatGPT, Gemini, Claude) generate text via next-token probability prediction from frozen training parameters, how subword tokenization and input/output/reasoning token budgets work, and how to handle context window limits, hallucinations, temperature tuning, and knowledge cutoffs.
-2. **Why Label Encoding is Ruining Your ML Models (And How to Fix It)** (`https://medium.com/@silviochristian/why-label-encoding-is-ruining-your-ml-models-and-how-to-fix-it-d83eab34e7f3`)
+3. **Why Label Encoding is Ruining Your ML Models (And How to Fix It)** (`https://medium.com/@silviochristian/why-label-encoding-is-ruining-your-ml-models-and-how-to-fix-it-d83eab34e7f3`)
    - **Focus**: Feature Engineering & Tabular Machine Learning Architecture
    - **Summary**: Demonstrates why assigning arbitrary integers via Label Encoding to nominal categorical variables injects false ordinal hierarchy into regression and neural network models, and walks through One-Hot Encoding with Pandas and Scikit-Learn alongside remedies for the Curse of Dimensionality and the Dummy Variable Trap.
 

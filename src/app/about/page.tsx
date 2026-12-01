@@ -305,7 +305,8 @@ KEY PROOF-OF-WORK (65+ PUBLIC REPOSITORIES):
 4. Botanica AI: Full-stack React 19 + Express multimodal Gemini Vision application with 3-tier model fallback (https://github.com/viochris/botanica-ai)
 5. Resume Scanner API: Dual-engine FastAPI microservice combining TF-IDF and SBERT semantic similarity (https://github.com/viochris/resume-scanner-api)
 
-VERIFIED CERTIFICATIONS & INTELLECTUAL PROPERTY:
+PUBLICATIONS, CERTIFICATIONS & INTELLECTUAL PROPERTY:
+- Peer-Reviewed Journal (First Author, Nov 2026): "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME", JIPI (ISSN 2540-8984), Vol. 11, No. 4, pp. 3868-3882 (https://doi.org/10.29100/jipi.v11i4.11616)
 - Registered Copyright (No. 001072491, Dec 2025): Co-creator of StuntiFy toddler stunting detection application (community health post field-validated)
 - Oracle AI Vector Search Certified Professional
 - Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
@@ -1003,6 +1004,142 @@ LINKS & CONTACT:
               </article>
             ))}
           </div>
+        </div>
+
+        {/* Peer-Reviewed Journal Publication (Below Medium Articles) */}
+        <div id="journal" className="scroll-mt-28 space-y-8">
+          <div className="space-y-3 text-center md:text-left">
+            <Badge variant="outline" className="text-primary tracking-[0.22em] uppercase py-1 px-3.5 border-primary/30 text-[11px]">
+              Academic Research
+            </Badge>
+            <h2 className="text-3xl md:text-5xl font-headline font-black uppercase tracking-tight text-white">
+              Published <span className="text-primary">Journal</span>
+            </h2>
+            <p className="text-zinc-400 text-sm sm:text-base max-w-2xl">
+              Peer-reviewed machine learning research on clinical maternal health risk stratification and Explainable AI (XAI).
+            </p>
+          </div>
+
+          <article className="p-7 sm:p-8 bg-card rounded-2xl border border-border/80 hover:border-primary/40 transition-colors space-y-6 group">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <Badge className="bg-primary/15 text-primary border-none text-[10px] font-bold uppercase tracking-wider px-2.5 py-1">
+                  Peer-Reviewed Journal
+                </Badge>
+                <Badge className="bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1">
+                  First Author · DOI: 10.29100/jipi.v11i4.11616
+                </Badge>
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                JIPI · ISSN 2540-8984 · Vol. 11, No. 4 (Nov 2026), pp. 3868–3882
+              </span>
+            </div>
+
+            <div className="space-y-2">
+              <h3 className="text-xl sm:text-2xl font-headline font-bold text-white group-hover:text-primary transition-colors leading-snug">
+                Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME
+              </h3>
+              <div className="text-xs font-bold uppercase tracking-wider text-primary/85">
+                Authors: Silvio Christian, Joe &amp; Sindhu Rakasiwi · Dian Nuswantoro University, Semarang
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              {[
+                "AdaBoost",
+                "Class Weighting",
+                "LIME (Explainable AI)",
+                "Maternal Health Risk",
+                "Yeo-Johnson Power Transform",
+                "GridSearchCV",
+              ].map((tag) => (
+                <Badge
+                  key={tag}
+                  variant="outline"
+                  className="bg-background/60 border-border text-zinc-300 text-[10px] font-semibold px-2.5 py-0.5"
+                >
+                  {tag}
+                </Badge>
+              ))}
+            </div>
+
+            <p className="text-sm text-zinc-300 leading-relaxed">
+              Binary maternal health risk classification (Low Risk vs. Elevated Risk) across six clinical vital signs from the UCI Maternal Health Risk dataset. Evaluates 30 valid cross-validated pairings across 6 tree-based ensemble models and 6 class-imbalance methods following Yeo-Johnson Power Transformation and Pearson correlation analysis, with GridSearchCV hyperparameter tuning and LIME clinical interpretability.
+            </p>
+
+            <div className="p-5 rounded-xl bg-background/70 border border-border/80 space-y-3.5">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-primary border-b border-border/60 pb-2.5">
+                Key Methodology &amp; Quantitative Findings
+              </div>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                {[
+                  {
+                    heading: "36-Combination Ensemble Benchmark",
+                    detail:
+                      "AdaBoost with Class Weighting achieved the top baseline cross-validation accuracy at 81.46% across 30 evaluated pairings, improving to 81.74% after GridSearchCV tuning.",
+                  },
+                  {
+                    heading: "Dominant Clinical Predictors",
+                    detail:
+                      "Pearson correlation and feature importance identified Systolic Blood Pressure (44.4%) and Blood Sugar (32.4%) as the two strongest drivers of maternal risk stratification.",
+                  },
+                  {
+                    heading: "Held-Out Test Evaluation",
+                    detail:
+                      "Reached 76.67% accuracy, 76.17% F1-Score, and 65.12% sensitivity (recall) on the Elevated Risk class over unseen test data.",
+                  },
+                  {
+                    heading: "LIME Clinical Explainability",
+                    detail:
+                      "Instance-level LIME explanations verified that elevated SystolicBP and Blood Sugar push predictions toward Elevated Risk, while BodyTemp shifts predictions toward Low Risk.",
+                  },
+                ].map((item, idx) => (
+                  <li key={item.heading} className="flex items-start gap-3 text-xs sm:text-sm leading-relaxed">
+                    <span className="inline-flex items-center justify-center w-5 h-5 rounded-md bg-primary/15 text-primary font-code font-bold text-[11px] shrink-0 mt-0.5">
+                      0{idx + 1}
+                    </span>
+                    <div className="text-zinc-300">
+                      <strong className="text-white font-semibold">{item.heading}:</strong>{' '}
+                      <span>{item.detail}</span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="pt-4 border-t border-border/60 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <Button
+                variant="outline"
+                className="flex-1 h-12 rounded-xl border-border hover:bg-primary hover:text-primary-foreground hover:border-primary text-white font-headline font-bold uppercase tracking-wider text-xs transition-colors gap-2"
+                asChild
+              >
+                <a href="/api/journal" target="_blank" rel="noopener noreferrer">
+                  <FileText className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>Read Full Journal Paper</span>
+                </a>
+              </Button>
+              <Button
+                variant="outline"
+                className="h-12 px-5 rounded-xl border-border hover:bg-white/5 hover:border-primary/50 text-white font-headline font-bold uppercase tracking-wider text-xs gap-2"
+                asChild
+              >
+                <a href="https://github.com/viochris/maternal-health-risk-adaboost-lime" target="_blank" rel="noopener noreferrer">
+                  <Github className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>Research Repository</span>
+                </a>
+              </Button>
+              <Button
+                variant="outline"
+                className="h-12 px-5 rounded-xl border-primary/35 bg-primary/10 hover:bg-primary/20 text-primary font-headline font-bold uppercase tracking-wider text-xs gap-2"
+                asChild
+              >
+                <a href="https://maternal-health-risk-2-target-lime.streamlit.app/" target="_blank" rel="noopener noreferrer">
+                  <Rocket className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>Live LIME App</span>
+                </a>
+              </Button>
+            </div>
+          </article>
         </div>
 
         {/* Beyond The Code */}

@@ -444,9 +444,13 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, AdaBoost, Scikit-Learn, LIME",
     desc: "Focused binary maternal risk screening web app (Low Risk vs Elevated Risk) powered by a tuned AdaBoost classifier and per-patient LIME contribution plots.",
-    link: "https://github.com/viochris/maternal_health_risk_streamlit_2_target_lime",
+    link: "https://github.com/viochris/maternal-health-risk-adaboost-lime",
     demo: "https://maternal-health-risk-2-target-lime.streamlit.app/",
     demoLabel: "Live Demo",
+    proof: {
+      label: "Published Journal",
+      url: "/api/journal",
+    },
   },
   {
     name: "Depression Risk Prediction",
