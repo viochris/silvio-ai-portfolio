@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Featured AI & Data Science Projects | Silvio Christian, Joe',
   description:
-    'Explore production AI case studies by Silvio Christian, Joe: InsightSQL (LangGraph Engine), SpendSense (Financial AI), Resume Scanner API, and InsightData (AI Analyst).',
+    'Explore 6 production AI case studies by Silvio Christian, Joe: InsightSQL (LangGraph Engine), SpendSense (Financial AI), Resume Scanner API, InsightData (AI Analyst), Auto-README Generator (CrewAI), and Botanica AI.',
   alternates: {
     canonical: '/projects',
   },
