@@ -32,6 +32,8 @@ import {
   Copy,
   Check,
   FileText,
+  Briefcase,
+  ExternalLink,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ResumePreviewFrame } from '@/components/ResumePreviewFrame';
@@ -97,12 +99,22 @@ const educationData = [
   {
     period: "Aug 2023 - Sep 2027",
     degree: "Bachelor of Informatics Engineering",
-    institution: "Universitas Dian Nuswantoro (UDINUS)",
+    institution: "Dian Nuswantoro University (UDINUS)",
     description: (
       <>
         Status: Currently in 7th Semester.<br />
         GPA: 3.96/4.00 (Cumulative GPA through 6th Semester).<br />
-        Activities: Dian Nuswantoro Computer Club (DNCC).<br />
+        Activities:
+        <ul className="space-y-1 my-1 ml-1">
+          <li className="flex items-start gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
+            <span>Dian Nuswantoro Computer Club (DNCC, Jul 2024 - Aug 2025)</span>
+          </li>
+          <li className="flex items-start gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
+            <span>SEMNASTI 2026 Participant (HMTI UDINUS, Nov 28, 2026)</span>
+          </li>
+        </ul>
         Focus: AI Engineering, Data Science, and Computational Logic.
       </>
     ),
@@ -186,7 +198,64 @@ const technicalMilestones = [
       "Co-created StuntiFy (Registered Copyright No. 001072491, Dec 2025) and validated its toddler stunting detection model using field data collected while volunteering at a local community health post",
       "Engineered stateful AI Agents (LangGraph, CrewAI, LangChain) and Prefect-orchestrated Telegram/Gmail/Google Workspace automations",
       "Completed IBM AI Engineering Specialization alongside Oracle AI Vector Search, Generative AI, and Data Science certifications",
+      "Completed the ICODEWAVE guided study group and mentorship program focused on production-ready software delivery",
     ],
+  },
+];
+
+const experienceData: {
+  role: string;
+  organization: string;
+  organizationUrl?: string;
+  format: string;
+  period: string;
+  summary: string;
+  highlights: string[];
+  certificateUrl?: string;
+  subActivity?: {
+    badge: string;
+    title: string;
+    period: string;
+    desc: string;
+    certificateUrl: string;
+  };
+}[] = [
+  {
+    role: "iOS Developer Intern",
+    organization: "iCodeWave Community",
+    organizationUrl: "https://edulab.icodewave.web.id/?lang=en",
+    format: "Guided Study Group & Mentorship",
+    period: "March 2 - June 30, 2026",
+    summary:
+      "Completed an intensive internship on the iOS Developer pathway at iCodeWave Community, an UDINUS-based developer community and learning platform, through a guided study group and mentorship program focused on production-ready engineering standards.",
+    highlights: [
+      "Structured study group sessions covering clean architecture, code quality, and deployment readiness",
+      "Iterative engineering reviews guiding project deliverables from prototype to production-ready standards",
+      "Collaborative problem solving across backend services, API integration, and maintainable workflows",
+    ],
+    certificateUrl:
+      "https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing",
+  },
+  {
+    role: "Staff of Data Analyst Division",
+    organization: "Dian Nuswantoro Computer Club (DNCC)",
+    format: "Student Organization",
+    period: "Jul 2024 - Aug 2025",
+    summary:
+      "Served as Staff of the Data Analyst Division at Dian Nuswantoro Computer Club (DNCC), a student activity unit at Dian Nuswantoro University dedicated to advancing practical IT skills across data, software, and research divisions.",
+    highlights: [
+      "Contributed to the execution of the division's work programs related to Data Science and Analytics",
+      "Collaborated with team members to explore Data Science concepts, including Data Cleaning, Preprocessing, and Visualization using Python",
+      "Actively participated in weekly routines and discussions to enhance understanding of data-driven problem solving",
+    ],
+    subActivity: {
+      badge: "Event Committee",
+      title: "DINACOM Competition 2025 (DINUSFEST 2025)",
+      period: "Jan 18 - Feb 14, 2025",
+      desc: "Served on the organizing committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
+      certificateUrl:
+        "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
+    },
   },
 ];
 
@@ -469,6 +538,120 @@ LINKS & CONTACT:
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Experience & Mentorship */}
+        <div className="space-y-8">
+          <div className="text-center space-y-3">
+            <Badge variant="outline" className="text-primary tracking-[0.22em] uppercase py-1 px-3.5 border-primary/30 text-[11px]">
+              Experience
+            </Badge>
+            <h2 className="text-3xl md:text-5xl font-headline font-black uppercase tracking-tight text-white">
+              Experience &amp; <span className="text-primary">Mentorship</span>
+            </h2>
+          </div>
+
+          <div className="space-y-6">
+            {experienceData.map((exp) => (
+              <div
+                key={exp.organization}
+                className="p-6 sm:p-8 bg-card rounded-2xl border border-border/80 hover:border-primary/40 transition-colors flex flex-col lg:flex-row lg:items-start justify-between gap-6"
+              >
+                <div className="flex items-start gap-4 sm:gap-5 min-w-0">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-primary/10 border border-primary/25 flex items-center justify-center shrink-0">
+                    <Briefcase className="w-6 h-6 text-primary" aria-hidden="true" />
+                  </div>
+                  <div className="space-y-3 min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      {exp.organizationUrl ? (
+                        <a
+                          href={exp.organizationUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Visit ${exp.organization} website`}
+                          className="inline-flex items-center gap-1.5 rounded-md border border-primary/25 bg-primary/10 hover:bg-primary/20 px-2.5 py-0.5 text-[11px] font-bold uppercase text-primary tracking-wider transition-colors"
+                        >
+                          <span>{exp.organization}</span>
+                          <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                        </a>
+                      ) : (
+                        <span className="inline-flex items-center rounded-md border border-primary/25 bg-primary/10 px-2.5 py-0.5 text-[11px] font-bold uppercase text-primary tracking-wider">
+                          {exp.organization}
+                        </span>
+                      )}
+                      <span className="inline-flex items-center rounded-md border border-emerald-500/30 bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold uppercase text-emerald-300 tracking-wider">
+                        {exp.format}
+                      </span>
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                        {exp.period}
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-headline font-bold text-white leading-snug">
+                      {exp.role}
+                    </h3>
+
+                    <p className="text-sm text-zinc-300 leading-relaxed max-w-3xl">
+                      {exp.summary}
+                    </p>
+
+                    <ul className="space-y-1.5 text-xs sm:text-sm text-zinc-400 pt-1">
+                      {exp.highlights.map((item) => (
+                        <li key={item} className="flex items-start gap-2.5">
+                          <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    {exp.subActivity && (
+                      <div className="mt-4 p-4 rounded-xl bg-background/60 border border-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div className="space-y-1.5 min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
+                              {exp.subActivity.badge}
+                            </span>
+                            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                              {exp.subActivity.period}
+                            </span>
+                          </div>
+                          <div className="text-sm sm:text-base font-headline font-bold text-white">
+                            {exp.subActivity.title}
+                          </div>
+                          <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                            {exp.subActivity.desc}
+                          </p>
+                        </div>
+                        <Button
+                          variant="outline"
+                          className="h-10 px-4 rounded-xl border-primary/35 bg-primary/10 hover:bg-primary/20 text-primary font-headline font-bold uppercase tracking-wider text-[11px] shrink-0 gap-2 self-start sm:self-center"
+                          asChild
+                        >
+                          <a href={exp.subActivity.certificateUrl} target="_blank" rel="noopener noreferrer">
+                            <span>View Certificate</span>
+                            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                          </a>
+                        </Button>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {exp.certificateUrl && (
+                  <Button
+                    variant="outline"
+                    className="h-11 px-5 rounded-xl border-primary/35 bg-primary/10 hover:bg-primary/20 text-primary font-headline font-bold uppercase tracking-wider text-xs shrink-0 gap-2 self-start lg:self-center"
+                    asChild
+                  >
+                    <a href={exp.certificateUrl} target="_blank" rel="noopener noreferrer">
+                      <span>View Certificate</span>
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  </Button>
+                )}
+              </div>
+            ))}
           </div>
         </div>
 

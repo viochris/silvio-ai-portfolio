@@ -28,7 +28,12 @@ import { IssuerLogo } from '@/components/IssuerLogo';
 import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { professionalCertifications, courseBadges, registeredCopyright } from '@/lib/credentials-data';
+import {
+  professionalCertifications,
+  courseBadges,
+  experienceAndEvents,
+  registeredCopyright,
+} from '@/lib/credentials-data';
 import { AllCredentialsPage } from '@/components/AllCredentialsPage';
 import { useNavigation } from '@/context/NavigationContext';
 
@@ -432,7 +437,12 @@ export default function SkillsPage() {
   useEffect(() => {
     if (isReturning) {
       const timer = window.setTimeout(() => {
-        const targetId = credentialTab === 'Certifications' ? 'certifications-section' : 'badges-section';
+        const targetId =
+          credentialTab === 'Certifications'
+            ? 'certifications-section'
+            : credentialTab === 'Badges'
+              ? 'badges-section'
+              : 'experience-section';
         const element = document.getElementById(targetId);
         if (element) {
           const yOffset = -100;
@@ -910,6 +920,105 @@ export default function SkillsPage() {
               className="text-primary hover:text-primary/80 font-headline font-bold uppercase tracking-wider text-xs flex items-center gap-1.5 py-2.5 px-4 rounded-xl hover:bg-primary/10 transition-colors"
             >
               Explore All Badges ({courseBadges.length}){' '}
+              <ChevronRight className="w-4 h-4" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+
+        {/* Experience & Events */}
+        <div id="experience-section" className="space-y-8">
+          <div className="text-center space-y-2">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3">
+              <Briefcase className="w-7 h-7 text-primary shrink-0" aria-hidden="true" />
+              <h2 className="text-2xl md:text-3xl font-headline font-bold uppercase tracking-wider text-white">
+                Experience &amp; Events
+              </h2>
+            </div>
+            <p className="text-zinc-400 text-sm sm:text-base">
+              Hands-on engineering internships and technical seminar participation.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch md:auto-rows-fr">
+            {experienceAndEvents.slice(0, 4).map((item) => (
+              <div
+                key={item.id}
+                className="p-6 bg-card rounded-2xl border border-border/80 flex flex-col hover:border-primary/40 transition-colors h-full"
+              >
+                <div className="flex items-start gap-5 mb-3">
+                  <div className="relative w-14 h-14 rounded-xl bg-background border border-border/80 flex items-center justify-center shrink-0">
+                    <IssuerLogo issuer={item.issuer} className="w-8 h-8" />
+                    <span
+                      aria-hidden="true"
+                      className="absolute -bottom-1.5 -right-1.5 w-6 h-6 rounded-full bg-primary text-primary-foreground flex items-center justify-center ring-2 ring-card shadow-sm"
+                    >
+                      <Briefcase className="w-3.5 h-3.5" />
+                    </span>
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="text-base sm:text-lg font-headline font-bold text-white leading-snug md:min-h-[3.5rem]">
+                      {item.title}
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-2 mb-3 pl-[4.75rem]">
+                  <span className="inline-flex items-center rounded-md border border-primary/25 bg-primary/10 px-2.5 py-0.5 text-[11px] font-bold uppercase text-primary tracking-wider">
+                    {item.issuer}
+                  </span>
+                  {item.category && (
+                    <span
+                      className={`inline-flex items-center rounded-md border px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${
+                        item.category === 'Internship'
+                          ? 'text-emerald-300 border-emerald-500/30 bg-emerald-500/15'
+                          : item.category === 'Organization'
+                            ? 'text-amber-300 border-amber-500/30 bg-amber-500/15'
+                            : 'text-sky-300 border-sky-500/30 bg-sky-500/15'
+                      }`}
+                    >
+                      {item.category}
+                    </span>
+                  )}
+                  {item.date && (
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+                      {item.date}
+                    </span>
+                  )}
+                </div>
+                {item.summary && (
+                  <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed flex-1">
+                    {item.summary}
+                  </p>
+                )}
+                {item.subActivity && (
+                  <div className="mt-4 p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
+                        {item.subActivity.badge}
+                      </span>
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                        {item.subActivity.period}
+                      </span>
+                    </div>
+                    <div className="text-sm font-headline font-bold text-white">
+                      {item.subActivity.title}
+                    </div>
+                    <p className="text-xs text-zinc-400 leading-relaxed">
+                      {item.subActivity.desc}
+                    </p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+          <div className="flex justify-center pt-2">
+            <button
+              type="button"
+              onClick={() => {
+                setCredentialTab('Experience');
+                setActiveTab('Credentials');
+              }}
+              className="text-primary hover:text-primary/80 font-headline font-bold uppercase tracking-wider text-xs flex items-center gap-1.5 py-2.5 px-4 rounded-xl hover:bg-primary/10 transition-colors"
+            >
+              Explore All Experience &amp; Events ({experienceAndEvents.length}){' '}
               <ChevronRight className="w-4 h-4" aria-hidden="true" />
             </button>
           </div>

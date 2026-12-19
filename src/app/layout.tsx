@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     template: "%s | Silvio.AI",
   },
   description:
-    "Portfolio of Silvio Christian, Joe (Vio / viochris), an Informatics Engineering student at Universitas Dian Nuswantoro (GPA 3.96/4.00), Data Scientist, and AI Engineer specializing in Tabular ML, NLP, Vector/Graph/Hybrid RAG, LangGraph Agents, and FastAPI MLOps.",
+    "Portfolio of Silvio Christian, Joe (Vio / viochris), an Informatics Engineering student at Dian Nuswantoro University (GPA 3.96/4.00), Data Scientist, and AI Engineer specializing in Tabular ML, NLP, Vector/Graph/Hybrid RAG, LangGraph Agents, and FastAPI MLOps.",
   keywords: [
     "Silvio Christian, Joe",
     "Silvio Christian Joe",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     "Machine Learning Engineer",
     "NLP Specialist",
     "Informatics Engineering UDINUS",
-    "Universitas Dian Nuswantoro",
+    "Dian Nuswantoro University",
     "Python Developer",
     "Generative AI",
     "LlamaIndex RAG",
@@ -192,7 +192,7 @@ export default function RootLayout({
           height: 630,
         },
         description:
-          "Informatics Engineering undergraduate at Universitas Dian Nuswantoro (GPA 3.96/4.00), Data Scientist, and AI Engineer with 65+ shipped projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, and FastAPI MLOps.",
+          "Informatics Engineering undergraduate at Dian Nuswantoro University (GPA 3.96/4.00), Data Scientist, and AI Engineer with 65+ shipped projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, and FastAPI MLOps.",
         email: "mailto:viochristian12@gmail.com",
         address: {
           "@type": "PostalAddress",
@@ -218,7 +218,7 @@ export default function RootLayout({
         },
         alumniOf: {
           "@type": "CollegeOrUniversity",
-          name: "Universitas Dian Nuswantoro",
+          name: "Dian Nuswantoro University",
           alternateName: "UDINUS",
           department: "Informatics Engineering / Computer Science",
         },

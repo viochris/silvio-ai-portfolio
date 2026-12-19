@@ -9,6 +9,7 @@ export interface RepoItem {
   impact: Exclude<Impact, "All">;
   tech: string;
   desc: string;
+  date?: string;
   link: string;
   demo?: string;
   demoLabel?: string;
@@ -26,6 +27,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "LlamaIndex, ChromaDB, Gemini, Phoenix",
     desc: "CLI YouTube transcript RAG pipeline using ChromaDB Cloud dense vector retrieval, Cross-Encoder reranking, LiteLLM Gemini routing, PostgreSQL chat memory, and Arize Phoenix tracing.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/youtube-vector-rag-llamaindex",
   },
   {
@@ -34,6 +36,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LlamaIndex, Neo4j, Gemini, Phoenix",
     desc: "Property-graph RAG engine extracting entity-relation triplets from YouTube transcripts into Neo4j with Cross-Encoder reranking, PostgreSQL memory, and Arize Phoenix observability.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/youtube-graph-rag-llamaindex",
   },
   {
@@ -42,6 +45,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "LlamaIndex, ChromaDB, Neo4j, RRF",
     desc: "Hybrid RAG architecture fusing ChromaDB dense vector search and Neo4j knowledge-graph traversal via Reciprocal Rank Fusion and Cross-Encoder reranking.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/youtube-hybrid-rag-llamaindex",
   },
   {
@@ -50,6 +54,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LlamaIndex, SQLAlchemy, LiteLLM, Phoenix",
     desc: "Natural-language-to-SQL query and chat scripts injecting full relational table schemas into NLSQLTableQueryEngine with PostgreSQL conversation history and Phoenix tracing.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/nl2sql-all-schema-llamaindex",
   },
   {
@@ -58,6 +63,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "LlamaIndex, ChromaDB, SQLAlchemy, Phoenix",
     desc: "Token-efficient Text-to-SQL pipeline using ObjectIndex, SQLTableNodeMapping, and ChromaDB Cloud to retrieve only the top-3 relevant table schemas before SQL generation.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/nl2sql-selected-schema-llamaindex",
   },
   {
@@ -66,6 +72,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LlamaIndex, ChromaDB, Gemini, Cross-Encoder",
     desc: "Six progressive scripts covering ingestion, chunking, ChromaDB vector persistence, SentenceTransformer reranking, conversational memory, FunctionAgent, and ReActAgent workflows.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/llamaindex-rag-agents-practice",
   },
   {
@@ -74,6 +81,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LlamaIndex, Trafilatura, ChromaDB, AsyncPG",
     desc: "Interactive CLI assistant that scrapes live web articles via TrafilaturaWebReader, indexes embeddings in ChromaDB Cloud, reranks chunks, and persists chat history in PostgreSQL.",
+    date: "Oct 2026",
     link: "https://github.com/viochris/website-reader-rag-chatbot",
   },
   {
@@ -82,6 +90,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LlamaIndex, OpenAI CLIP, OpenCV, ChromaDB",
     desc: "Multimodal video QA system combining yt-dlp audio transcripts and OpenCV frame extraction with dual Gemini text and CLIP image embeddings in MultiModalVectorStoreIndex.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/youtube-multimodal-rag-chatbot",
   },
   {
@@ -90,6 +99,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LlamaIndex, LiteLLM, ChromaDB, Neo4j, Phoenix",
     desc: "Comparative evaluation suite measuring prompt/completion tokens, latency, and USD cost across Vector, Graph, and Hybrid RAG pipelines using TokenCountingHandler and Arize Phoenix.",
+    date: "Aug 2026",
     link: "https://github.com/viochris/rag-token-benchmark-vector-graph-hybrid",
   },
   {
@@ -98,6 +108,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "LangGraph, Gemini, SQLAlchemy, Streamlit",
     desc: "AI SQL analyst powered by Gemini 2.5 Flash and LangGraph cyclic reasoning that validates SQLite schemas, executes queries, self-corrects failed SQL loops, and enforces read-only DML safety with glass-box traces and EN/ID translation.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/InsightSQL-LangGraph-Engine-Web",
     demo: "https://insightsql-langgraph-engine-web.streamlit.app/",
     demoLabel: "Live Demo",
@@ -108,6 +119,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Pandas Agent, Gemini, Matplotlib, Streamlit",
     desc: "ReAct-based Pandas AI data analyst using Gemini 2.5 Flash to inspect local CSV/Excel files or Google Sheets URLs, auto-clean empty records, run Python correlation checks, and render downloadable Matplotlib/Seaborn charts.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/insight-data-ai-analyst",
     demo: "https://insight-data-ai-analyst.streamlit.app/",
     demoLabel: "Live Demo",
@@ -118,6 +130,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "LangChain, Gemini, SQLAlchemy, Streamlit",
     desc: "LangChain ReAct SQLite assistant powered by Gemini 2.5 Flash that inspects schemas, generates and self-corrects SQL from error tracebacks, preserves ConversationBufferMemory context, and enforces EN/ID output formatting.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/InsightSQL-ReAct-Engine",
     demo: "https://insightsql-react-engine.streamlit.app/",
     demoLabel: "Live Demo",
@@ -128,6 +141,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, SQL Agent, SQLAlchemy, Streamlit",
     desc: "Streamlined Text-to-SQL assistant using LangChain SQLDatabaseToolkit and deterministic Gemini 2.5 Flash inference to translate natural-language questions into SQLite queries with live Thought-Action-Observation traces.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/InsightSQL-Simple",
     demo: "https://insightsql-simple.streamlit.app/",
     demoLabel: "Live Demo",
@@ -138,6 +152,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "CrewAI, Gemini, Streamlit, nbformat",
     desc: "Multi-agent documentation generator that parses Python scripts and Jupyter Notebooks (.py and .ipynb) to synthesize structured GitHub README files.",
+    date: "Mar 2026",
     link: "https://github.com/viochris/auto-readme-generator",
     demo: "https://crewai-auto-readme-generator.streamlit.app/",
     demoLabel: "Live Demo",
@@ -148,6 +163,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, Gemini, FAISS, Streamlit",
     desc: "Personalized portfolio RAG assistant built with Gemini 2.5 Flash, LangChain ConversationalRetrievalChain, and FAISS vector search over structured profile JSON, showing Euclidean L2 similarity scores and anti-hallucination guardrails.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/personal-ai-assistant",
     demo: "https://vio-personal-ai-assistant.streamlit.app/",
     demoLabel: "Live Demo",
@@ -158,6 +174,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LangChain, FAISS, DuckDuckGo, Streamlit",
     desc: "Agentic RAG document assistant combining Gemini 2.5 Flash, incremental FAISS indexing, ConversationSummaryMemory, and a ReAct router that queries uploaded PDF/CSV/TXT/MD files first and falls back to DuckDuckGo web search.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/DocuTalk-AI",
     demo: "https://docutalk-ai-rag.streamlit.app/",
     demoLabel: "Live Demo",
@@ -168,6 +185,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, Gemini, FAISS, Streamlit",
     desc: "Low-latency document QA engine built on LangChain ConversationalRetrievalChain, Gemini 2.5 Flash, and incremental FAISS indexing for PDF, CSV, TXT, and Markdown files, featuring page-level source citations and relevance scores.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/DocuFlow-AI",
     demo: "https://docuflow-ai-rag.streamlit.app/",
     demoLabel: "Live Demo",
@@ -178,6 +196,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Gemini 2.5 Flash, LangChain, Pillow, Streamlit",
     desc: "Chunk-free full-context document analyzer leveraging Gemini 2.5 Flash's long context window to ingest whole PDF, TXT, and Markdown files without vector databases, complete with live token counting and streaming responses.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/Gemini-Long-Context-Chat",
   },
   {
@@ -186,6 +205,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, Gemini Vision, DuckDuckGo, Streamlit",
     desc: "Two-phase multimodal culinary assistant using Google Gemini Vision to extract editable ingredient lists from pantry or camera photos, followed by a LangChain ReAct agent generating tailored, downloadable recipes.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/ai-recipe-generator",
     demo: "https://ai-recipe-generator-6fajjxbnjpb2dcnqjvvvvy.streamlit.app/",
     demoLabel: "Live Demo",
@@ -198,6 +218,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "FastAPI, CatBoost, LIME, Docker",
     desc: "Containerized clinical REST API serving real-time maternal risk classification (Low, Mid, High) and instance-level LIME feature explanations from 6 vital signs.",
+    date: "Aug 2026",
     link: "https://github.com/viochris/Maternal-Health-Risk-API",
   },
   {
@@ -206,6 +227,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "FastAPI, SBERT, TF-IDF, Docker",
     desc: "Stateless, Dockerized FastAPI ATS optimizer pairing Scikit-Learn TF-IDF exact keyword matching with multilingual SBERT semantic similarity, plus PyPDF2 page checks and top-5 critical skill gap alerts.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/resume-scanner-api",
     demo: "https://silvio0-resume-scanner.hf.space/docs",
     demoLabel: "API Docs",
@@ -216,6 +238,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "FastAPI, LangChain, FAISS, Docker",
     desc: "Containerized headless FastAPI RAG service powered by LangChain, Google Gemini embeddings, and lazy-loaded FAISS retrieval over structured portfolio JSON, returning context-grounded answers with source snippets and L2 scores.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/silvio-portfolio-api",
     demo: "https://silvio0-silvio-portfolio-api.hf.space/docs",
     demoLabel: "API Docs",
@@ -226,6 +249,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "FastAPI, Pydantic, Scikit-Learn, Docker",
     desc: "Asynchronous FastAPI inference service with Pydantic schema validation, CORS, and Swagger UI orchestrating four synchronized Scikit-Learn artifacts (gender encoder, scaler, classifier, target decoder) for real-time stunting prediction.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/Stuntify-API",
     demo: "https://silvio0-stunting-api.hf.space/docs",
     demoLabel: "API Docs",
@@ -240,6 +264,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "FastAPI, RoBERTa, Transformers, Pandas",
     desc: "Asynchronous FastAPI sentiment and N-Gram microservice routing English and Indonesian text to specialized RoBERTa Transformers, supporting real-time inference as well as CSV/Excel batch classification and keyword stats.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/Insightify-Sentiment-API",
     demo: "https://silvio0-simple-sentiment-analyst.hf.space/docs",
     demoLabel: "API Docs",
@@ -250,6 +275,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Flask, Flask-CORS, Scikit-Learn, Joblib",
     desc: "Flask + Flask-CORS REST inference microservice accepting raw JSON anthropometric inputs (gender, age, height, weight) and reconstructing four synchronized Joblib/Scikit-Learn artifacts behind HTTP 400 validation.",
+    date: "Nov 2025",
     link: "https://github.com/viochris/API-Stuntify",
     demo: "https://silvio0-api-stuntify.hf.space",
     demoLabel: "Live API",
@@ -266,6 +292,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "LangChain, MySQL, GCalendar, Telegram",
     desc: "Single-user-locked Telegram scheduling assistant powered by Gemini 2.5 Flash and LangChain Tool-Calling agents with SQL-backed conversational memory (MySQL/SQLite), custom Calendar CRUD tools, self-correcting updates, and intrusion alerts.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/telegram-calendar-ai-bot",
   },
   {
@@ -274,6 +301,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, Gemini, GCalendar, Telegram",
     desc: "Token-efficient Telegram Google Calendar assistant built on Gemini 2.5 Flash and LangChain Tool-Calling agents using temporary RAM slot-filling memory that auto-purges upon task completion ([TASK_DONE]) to limit API overhead.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/NovaCal-Ephemeral-AI",
   },
   {
@@ -282,6 +310,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "LangChain, Gemini, GCalendar, PTB",
     desc: "Zero-memory single-turn Telegram assistant for fast Google Calendar CRUD actions using Gemini 2.5 Flash and LangChain Tool-Calling agents, featuring developer-ID access locking, schedule lookup tools, and minimal hallucination overhead.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/NovaCal-AI-Telegram",
   },
   {
@@ -290,6 +319,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, LangChain, Gemini, GCalendar",
     desc: "Dual-interface Google Calendar AI web app pairing a transparent LangChain Tool-Calling chat agent (Gemini 2.5 Flash + ConversationBufferMemory) with an interactive FullCalendar visual schedule synced with Google Calendar CRUD actions.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/NovaCal-AI-Streamlit",
     demo: "https://novacal-ai-app.streamlit.app/",
     demoLabel: "Live Demo",
@@ -300,6 +330,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "LangChain, Gemini, Google Tasks, Telegram",
     desc: "Developer-locked Telegram bot managing Google Tasks via Gemini 2.5 Flash, LangChain Tool-Calling agents, and RAM-based slot-filling ChatMessageHistory that auto-destructs after task completion with Markdown fallback safety.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/NovaTasks-AI-Telegram",
   },
   {
@@ -308,6 +339,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Gmail API, Gemini, SimpleGmail, Telegram",
     desc: "Automated Gmail inbox assistant powered by Gemini 2.5 Flash and Gmail API that polls unread threads, sends RFC 2822-compliant MIME replies preserving Message-ID and References headers, and delivers Telegram status reports.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/NovaMail-AI-Autoresponder",
   },
   {
@@ -316,6 +348,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Prefect, Google Calendar, PTB, Python",
     desc: "Prefect-orchestrated daily schedule assistant with 3x retry policies that pulls primary Google Calendar events alongside public holiday feeds via OAuth2, formats all-day vs timed events (UTC+7), and delivers async Telegram briefings.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/auto-daily-scheduler",
   },
   {
@@ -324,6 +357,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Hugging Face, SDXL, Pillow, Telegram",
     desc: "On-demand Telegram text-to-image bot using raw HTTP long polling (getUpdates), Hugging Face InferenceClient (Stable Diffusion XL Base 1.0), and in-memory BytesIO image streaming with quota/timeout resilience and prompt captions.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/telegram-image-generator",
   },
   {
@@ -332,6 +366,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "PTB, Gemini, Google GenAI, Python",
     desc: "Asynchronous Telegram Q&A assistant built with python-telegram-bot (PTB) and the google-genai SDK (gemini-2.5-flash), featuring sender-personalized system prompts, Markdown formatting, and global error alerts to the developer DM.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/qna-telegram-bot-ptb",
   },
   {
@@ -340,6 +375,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Prefect, Gemini, DuckDuckGo, Telegram",
     desc: "Prefect-orchestrated daily AI news bot offering two modes—fast DuckDuckGo snippet synthesis (6 items) and a deeper LangChain WebBaseLoader full-article scraping agent (2 verified items)—with Gemini 2.5 Flash summaries and Telegram chunking.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/daily-ai-news-digest",
   },
   {
@@ -348,6 +384,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Prefect, Hugging Face, GSheets, Telegram",
     desc: "Prefect ETL consumer pipeline extracting oldest queued prompts from Google Sheets ('Process' tab), rendering images in RAM via Hugging Face SDXL/Flux InferenceClient, publishing to Telegram, and auditing logs in a 'Done' sheet.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/automated-image-pipeline",
   },
   {
@@ -356,6 +393,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Prefect, Gemini, Google Sheets, Python",
     desc: "Prefect-orchestrated creative producer bot acting as an AI Art Director with Gemini 2.5 Flash to synthesize descriptive visual prompts and append them to a Google Sheets ('Process') queue via gspread with retry policies and sanitized logging.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/daily-prompt-generator-bot",
   },
   {
@@ -364,6 +402,7 @@ export const repos: RepoItem[] = [
     impact: "Automation Pro",
     tech: "Prefect, Gemini, Google Sheets, gspread",
     desc: "High-volume Prefect producer bot prompting Gemini 2.5 Flash to generate 3 unique image prompts in one API call, parse delimiter blocks, and bulk-insert queues into Google Sheets in a single HTTP request via gspread.append_rows().",
+    date: "Feb 2026",
     link: "https://github.com/viochris/daily-batch-prompt-bot",
   },
   {
@@ -372,6 +411,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Prefect, LangChain, Gemini, Telegram",
     desc: "Prefect-orchestrated daily developer motivation bot combining LangChain (langchain-google-genai) and Gemini 2.5 Flash to craft concise programming quotes and broadcast them via direct Telegram Bot API HTTP POST calls with automated retries.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/trial-simple-quote-bot",
   },
   {
@@ -380,6 +420,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Prefect, LangChain, Gemini, PTB",
     desc: "Asynchronous variant of the Prefect-orchestrated Daily Quote Automator pairing LangChain Gemini 2.5 Flash generation with python-telegram-bot async delivery, Markdown formatting, and sanitized runtime logging.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/daily-quote-bot-ptb",
   },
 
@@ -390,6 +431,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "LightGBM, Optuna, LIME, Quantile",
     desc: "Benchmarks 9 regressors for medical cost estimation with Grid/Random/Optuna tuning, LightGBM quantile prediction intervals, and LIME local explanations.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/medical-cost-prediction",
     demo: "https://www.kaggle.com/code/viochristian/medical-cost-prediction",
     demoLabel: "Kaggle",
@@ -400,6 +442,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Scikit-Surprise, SVD, Pandas, GridSearchCV",
     desc: "Collaborative filtering recommender system on 100,836 MovieLens ratings with duplicate title-ID cleaning, 5-fold cross-validation, and SVD matrix factorization.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/movie-recommendation-svd",
     demo: "https://www.kaggle.com/code/viochristian/movie-recomendation-svd",
     demoLabel: "Kaggle",
@@ -410,6 +453,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "PySpark MLlib, ALS, Pandas, CrossValidator",
     desc: "Distributed collaborative filtering pipeline using Apache Spark MLlib Alternating Least Squares (ALS) with cold-start handling and hyperparameter grid search.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/movie-recommendation-als",
     demo: "https://www.kaggle.com/code/viochristian/movie-recomendation-als",
     demoLabel: "Kaggle",
@@ -420,6 +464,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "CatBoost, XGBoost, LightGBM, LIME",
     desc: "Experimental benchmark evaluating 6 classifiers across 6 class-imbalance techniques on the UCI Maternal Health Risk dataset with LIME clinical interpretability.",
+    date: "Aug 2026",
     link: "https://github.com/viochris/Maternal-Health-Risk-Model-Research",
   },
   {
@@ -428,6 +473,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "Streamlit, CatBoost, LIME, FastAPI",
     desc: "Dual-architecture clinical decision support dashboard comparing monolithic in-process CatBoost and LIME inference against a decoupled FastAPI microservice client.",
+    date: "Aug 2026",
     link: "https://github.com/viochris/Maternal-Health-Risk-Streamlit",
   },
   {
@@ -436,6 +482,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "Gradio, CatBoost, LIME, FastAPI",
     desc: "Interactive Gradio clinical risk triage interface comparing standalone local model execution with decoupled REST API inference and LIME explanations.",
+    date: "Aug 2026",
     link: "https://github.com/viochris/Maternal-Health-Risk-Gradio",
   },
   {
@@ -444,6 +491,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, AdaBoost, Scikit-Learn, LIME",
     desc: "Focused binary maternal risk screening web app (Low Risk vs Elevated Risk) powered by a tuned AdaBoost classifier and per-patient LIME contribution plots.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/maternal-health-risk-adaboost-lime",
     demo: "https://maternal-health-risk-2-target-lime.streamlit.app/",
     demoLabel: "Live Demo",
@@ -458,6 +506,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, Scikit-Learn, Imbalanced-Learn, Pandas",
     desc: "Mental health screening application and training notebook using an imbalanced-learn pipeline to estimate depression risk from demographic and lifestyle indicators.",
+    date: "Apr 2026",
     link: "https://github.com/viochris/Depression-Prediction",
     demo: "https://depression-prediction-form.streamlit.app/",
     demoLabel: "Live Demo",
@@ -468,6 +517,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, Gemini Vision, LangChain, Plotly",
     desc: "Streamlit personal finance platform powered by Gemini 2.5 Flash and a LangChain Pandas DataFrame Agent featuring OCR receipt scanning with human review, natural-language spending Q&A, Plotly KPI dashboards, and Google Sheets auto-backup/rollback.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/Streamlit-SpendSense",
     demo: "https://app-spend-sense.streamlit.app/",
     demoLabel: "Live Demo",
@@ -478,6 +528,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, SBERT, TF-IDF, PyPDF2",
     desc: "Dual-engine Streamlit CV analyzer combining Scikit-Learn TF-IDF exact keyword matching with multilingual SBERT (paraphrase-multilingual-MiniLM-L12-v2) semantic cosine similarity, NLTK gap keyword alerts, and encrypted PDF checks.",
+    date: "Feb 2026",
     link: "https://github.com/viochris/streamlit-resume-scanner",
     demo: "https://app-resume-scanner.streamlit.app/",
     demoLabel: "Live Demo",
@@ -488,6 +539,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "XGBoost, Scikit-Learn, SMOTE, Streamlit",
     desc: "Leakage-free XGBoost diabetes screening pipeline and modular Streamlit app that splits data prior to MinMaxScaler fitting and SMOTE oversampling, fine-tuned specifically to maximize clinical Recall (sensitivity) and minimize false negatives.",
+    date: "Oct 2025",
     link: "https://github.com/viochris/Diabetes-prediction-fine-tuned-project",
   },
   {
@@ -496,6 +548,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Streamlit, Scikit-Learn, Joblib, SMOTENC",
     desc: "End-to-end Streamlit stunting classification app built with SMOTE-NC imbalance handling and four synchronized Scikit-Learn/Joblib inference artifacts (gender encoder, scaler, tree classifier, target decoder) with input sanity guards.",
+    date: "Oct 2025",
     link: "https://github.com/viochris/Stunting-prediction-project",
     proof: {
       label: `Copyright #${registeredCopyright.regNumber}`,
@@ -508,6 +561,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, RoBERTa, Transformers, Plotly",
     desc: "Bilingual (English/Indonesian) Streamlit NLP analytics dashboard routing reviews to CardiffNLP and Indonesian RoBERTa Transformer models, supporting CSV/Excel batch labeling, N-Gram (unigram–trigram) keyword extraction, and Plotly charts.",
+    date: "Oct 2025",
     link: "https://github.com/viochris/Simple-Sentiment-Analysis",
   },
   {
@@ -516,6 +570,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Streamlit, Scikit-Learn, Pandas, Joblib",
     desc: "Academic replication study paired with a modular Streamlit deployment reproducing a published Random Forest + SMOTE diabetes paper workflow, intentionally contrasting its pre-split global scaling against the separate leak-free XGBoost pipeline.",
+    date: "Aug 2025",
     link: "https://github.com/viochris/Diabetes-prediction-project",
   },
 
@@ -544,6 +599,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "React, TypeScript, Web Audio, jsPDF",
     desc: "Five-screen interactive anniversary greeting card with synthesized Web Audio melodies, polaroid memory gallery, love coupons, and high-DPI PNG/PDF keepsake export.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/forevercard-anniversary",
     demo: "https://forevercard-anniversary.vercel.app/",
     demoLabel: "Live Demo",
@@ -554,6 +610,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "React, TypeScript, Web Audio, Web Speech",
     desc: "Interactive 3D birthday gift box and cake experience featuring real-time microphone breath detection to blow out candles, Web Speech voice synthesis, and confetti effects.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/wishbox-birthday-card",
     demo: "https://wishbox-birthday-card.vercel.app/",
     demoLabel: "Live Demo",
@@ -564,6 +621,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "React, Supabase, Gemini, Recharts",
     desc: "Full-stack link-in-bio platform with a public profile page, Google Search grounded Discover tab, and Supabase admin dashboard with RLS, click analytics, QR generator, and AI copywriting.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/linknest-link-in-bio",
     demo: "https://linknest-link-in-bio.vercel.app/",
     demoLabel: "Live Demo",
@@ -574,6 +632,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "React, TypeScript, Tailwind CSS, Motion",
     desc: "Seven-page, 24-vehicle automotive dealership showcase with multi-criteria inventory filtering, side-by-side vehicle spec comparison modal, and deep-linked test-drive preselection.",
+    date: "Sep 2026",
     link: "https://github.com/viochris/autovista-car-dealership",
     demo: "https://autovista-car-dealership.vercel.app/",
     demoLabel: "Live Demo",
@@ -584,6 +643,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "React, TypeScript, Leaflet, Motion",
     desc: "Sixteen-destination Japan travel journal featuring four seasonal themes, an interactive regional Leaflet map, a drag-and-drop itinerary builder, and cultural etiquette guides.",
+    date: "Oct 2026",
     link: "https://github.com/viochris/hanami-japan-showcase",
     demo: "https://hanami-japan-showcase.vercel.app/",
     demoLabel: "Live Demo",
@@ -594,6 +654,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "React, TypeScript, Open-Meteo, Web Audio",
     desc: "Keyless browser weather dashboard with reactive weather animations, ambient soundscapes, hourly and 7-day forecasts, air quality, live rain radar, city comparison, and outfit guidance.",
+    date: "Oct 2026",
     link: "https://github.com/viochris/skycast-weather-dashboard",
     demo: "https://skycast-weather-dashboard-one.vercel.app/",
     demoLabel: "Live Demo",
@@ -604,6 +665,7 @@ export const repos: RepoItem[] = [
     impact: "Production Ready",
     tech: "React, TypeScript, Express, Gemini Vision",
     desc: "Full-stack botanical companion that identifies plants and diagnoses leaf health from photos, generates care and toxicity guides, tracks watering schedules, and hosts an AI horticulturist chat.",
+    date: "Nov 2026",
     link: "https://github.com/viochris/botanica-ai",
     demo: "https://botanica-ai-mu.vercel.app/",
     demoLabel: "Live Demo",
@@ -616,6 +678,7 @@ export const repos: RepoItem[] = [
     impact: "High Impact",
     tech: "Streamlit, LangChain, Gemini, DuckDuckGo",
     desc: "LangChain ReAct AI companion (Aura) powered by Gemini 2.5 Flash and Streamlit featuring seven switchable character archetypes, ConversationBufferMemory for continuity, and live DuckDuckGo web search paraphrased in character.",
+    date: "Oct 2025",
     link: "https://github.com/viochris/Simple-AI-Girlfriend",
   },
   {
@@ -624,6 +687,7 @@ export const repos: RepoItem[] = [
     impact: "Research Oriented",
     tech: "Streamlit, LangChain, Gemini, DuckDuckGo",
     desc: "Experimental multi-persona AI group chat simulation (Myriad Realm Harem) powered by Gemini 2.5 Flash, LangChain ReAct agents, DuckDuckGo web search, and ConversationSummaryMemory where customizable characters interact and banter dynamically.",
+    date: "Jan 2026",
     link: "https://github.com/viochris/chat-group",
   },
 ];

@@ -36,6 +36,7 @@ import {
 } from "@/components/ui/dialog";
 import Link from 'next/link';
 import { useNavigation } from '@/context/NavigationContext';
+import { DateFilterPopover, matchesDateFilter } from '@/components/DateFilterPopover';
 import { repos, categories, impacts, type Category, type Impact } from '@/lib/repos-data';
 import { GITHUB_FALLBACK_STATS, fetchCachedGitHubStats, readCachedGitHubStats } from '@/lib/github-stats';
 
@@ -50,6 +51,8 @@ export default function RepositoryPage() {
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState<Category>("All");
   const [activeImpact, setActiveImpact] = useState<Impact>("All");
+  const [activeYear, setActiveYear] = useState<string>('All');
+  const [activeMonth, setActiveMonth] = useState<number | 'All'>('All');
   const [liveDemoOnly, setLiveDemoOnly] = useState(false);
   const [activeTech, setActiveTech] = useState<string | null>(null);
   const [compareNames, setCompareNames] = useState<string[]>([]);
@@ -97,18 +100,21 @@ export default function RepositoryPage() {
         repo.tech.toLowerCase().includes(q);
       const matchesCategory = activeCategory === "All" || repo.type === activeCategory;
       const matchesImpact = activeImpact === "All" || repo.impact === activeImpact;
+      const matchesDate = matchesDateFilter(repo.date, activeYear, activeMonth);
       const matchesLiveDemo = !liveDemoOnly || Boolean(repo.demo);
       const matchesTech =
         !activeTech ||
         getRepoTags(repo.tech).some((t) => t.toLowerCase() === activeTech.toLowerCase());
-      return matchesSearch && matchesCategory && matchesImpact && matchesLiveDemo && matchesTech;
+      return matchesSearch && matchesCategory && matchesImpact && matchesDate && matchesLiveDemo && matchesTech;
     });
-  }, [search, activeCategory, activeImpact, liveDemoOnly, activeTech]);
+  }, [search, activeCategory, activeImpact, activeYear, activeMonth, liveDemoOnly, activeTech]);
 
   const resetAllFilters = () => {
     setSearch("");
     setActiveCategory("All");
     setActiveImpact("All");
+    setActiveYear('All');
+    setActiveMonth('All');
     setLiveDemoOnly(false);
     setActiveTech(null);
   };
@@ -199,12 +205,12 @@ export default function RepositoryPage() {
               />
             </div>
 
-            <DropdownMenu>
+            <DropdownMenu modal={false}>
               <DropdownMenuTrigger asChild>
                 <Button
                   type="button"
                   variant="outline"
-                  className="h-12 min-h-[48px] px-5 rounded-xl border-border bg-background hover:bg-white/5 text-white font-headline font-bold uppercase tracking-wider text-[11px] flex items-center gap-2.5 w-full md:w-auto md:min-w-[235px] shrink-0"
+                  className="h-12 min-h-[48px] px-5 rounded-xl border-border bg-background hover:bg-white/5 text-white font-headline font-bold uppercase tracking-wider text-[11px] flex items-center gap-2.5 w-full md:w-auto md:min-w-[215px] shrink-0"
                 >
                   <Star className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
                   <span className="truncate">Impact: {activeImpact}</span>
@@ -225,6 +231,15 @@ export default function RepositoryPage() {
                 ))}
               </DropdownMenuContent>
             </DropdownMenu>
+
+            <DateFilterPopover
+              dates={repos.map((r) => r.date)}
+              activeYear={activeYear}
+              activeMonth={activeMonth}
+              onYearChange={setActiveYear}
+              onMonthChange={setActiveMonth}
+              triggerClassName="w-full md:w-auto md:min-w-[185px] flex-none"
+            />
           </div>
 
           {/* 1-Click Category Quick-Filter Pills + Live Demo Only */}
@@ -370,6 +385,11 @@ export default function RepositoryPage() {
                           )}
                           <span>{repo.proof.label}</span>
                         </a>
+                      )}
+                      {repo.date && (
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 ml-auto whitespace-nowrap">
+                          {repo.date}
+                        </span>
                       )}
                     </div>
 

@@ -13,13 +13,15 @@ const VIBE_THEMES: Record<Vibe, { primary: string; glow: string; warm: string }>
   rose: { primary: '332 86% 64%', glow: '268 90% 68%', warm: '38 95% 70%' },
 };
 
+export type CredentialTab = 'Certifications' | 'Badges' | 'Experience';
+
 interface NavigationContextType {
   isReturning: boolean;
   setIsReturning: (val: boolean) => void;
   activeTab: string;
   setActiveTab: (tab: string) => void;
-  credentialTab: 'Certifications' | 'Badges';
-  setCredentialTab: (tab: 'Certifications' | 'Badges') => void;
+  credentialTab: CredentialTab;
+  setCredentialTab: (tab: CredentialTab) => void;
   vibe: Vibe;
   setVibe: (vibe: Vibe) => void;
 }
@@ -29,7 +31,7 @@ const NavigationContext = createContext<NavigationContextType | undefined>(undef
 export function NavigationProvider({ children }: { children: React.ReactNode }) {
   const [isReturning, setIsReturning] = useState(false);
   const [activeTab, setActiveTab] = useState('Skills');
-  const [credentialTab, setCredentialTab] = useState<'Certifications' | 'Badges'>('Certifications');
+  const [credentialTab, setCredentialTab] = useState<CredentialTab>('Certifications');
   const [vibe, setVibeState] = useState<Vibe>('purple');
 
   useEffect(() => {

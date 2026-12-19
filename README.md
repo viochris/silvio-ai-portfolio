@@ -58,10 +58,16 @@ Visual proficiency mapping using custom SVG-based Radar Charts.
 - Dynamic data rendering for real-time proficiency updates.
 
 ### 🔍 Verified Credentials Hub
-A searchable and filterable database of professional certifications.
-- Includes credentials from **Oracle (AI Vector Search, Generative AI)**, **IBM (Machine Learning)**, and **Dicoding**.
-- Real-time search filtering and category switching.
-- Integrated verification links for professional trust.
+A searchable and filterable archive of certifications, course badges, internships, organizations, and technical events.
+- Organized into three tabs: **Certifications (29)**, **Course Badges (25)**, and **Experience & Events (3)**.
+- Covers **Oracle (AI Vector Search, Generative AI, Data Science)**, **IBM**, **Dicoding**, **Coursera**, **iCodeWave Community**, **HMTI UDINUS (SEMNASTI 2026)**, and **DNCC** (with a nested **DINACOM Competition 2025** committee highlight).
+- Includes a two-row search and filter bar with **Issuer**, **Type**, **Proof Status**, and a non-modal calendar **Year & Month** date picker (`DateFilterPopover`).
+- Displays verified issue and expiration dates alongside direct verification links.
+
+### 🧭 Experience & Mentorship Timeline
+Dedicated experience cards on the **About** page highlighting internships and student organization leadership.
+- Includes **iCodeWave Community** (iOS Developer Intern, guided study group and mentorship program) and **Dian Nuswantoro Computer Club (DNCC)** (Staff of Data Analyst Division with a nested **DINACOM Competition 2025** committee section and certificate link).
+- Also updates the **Repository** page (`/repository`) with GitHub creation dates across 63 projects and the shared **Year & Month** date filter.
 
 ### 🔄 Interactive Avatar Toggle
 A hidden "Easter Egg" in the Hero section allowing users to toggle between a professional photo and an AI-animated version.
@@ -152,6 +158,8 @@ silvio-ai/
 │   ├── components/       # Reusable UI & Core modules
 │   │   ├── ui/           # Shadcn UI primitives (Accordion, Dialog, etc.)
 │   │   ├── Chatbot.tsx   # Interactive AI Assistant UI
+│   │   ├── DateFilterPopover.tsx # Shared Year & Month calendar filter
+│   │   ├── IssuerLogo.tsx # Custom SVG issuer and organization marks
 │   │   ├── TechMarquee.tsx # Gapless tech stack loop
 │   │   └── BootLoader.tsx # Immersive BIOS loading sequence
 │   ├── context/          # React Context (Navigation & Vibe state)
@@ -160,7 +168,7 @@ silvio-ai/
 │   │   ├── auth/         # useUser hook
 │   │   └── errors.ts     # Specialized FirestorePermissionError
 │   ├── hooks/            # Custom React hooks (useToast, useMobile)
-│   └── lib/              # Utils, static data (credentials-data.ts)
+│   └── lib/              # Utils, static data (credentials-data.ts, repos-data.ts)
 ├── docs/                 # Backend specifications (backend.json)
 ├── firestore.rules       # Security rules for document access
 ├── tailwind.config.ts    # Custom themes and cyberpunk animations

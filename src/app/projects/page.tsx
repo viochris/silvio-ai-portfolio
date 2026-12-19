@@ -32,6 +32,7 @@ const featuredProjects = [
   {
     id: 1,
     title: "InsightSQL (LangGraph Engine)",
+    date: "Jan 2026",
     impact: "State-of-the-Art",
     desc: "AI SQL analyst powered by Gemini 2.5 Flash and LangGraph cyclic reasoning that validates SQLite schemas, executes read-only queries, automatically repairs failed SQL through self-correcting graph loops, and surfaces transparent glass-box traces.",
     tech: ["LANGGRAPH", "GEMINI 2.5 FLASH", "PYTHON", "SQL"],
@@ -54,6 +55,7 @@ const featuredProjects = [
   {
     id: 2,
     title: "SpendSense (Financial AI)",
+    date: "Feb 2026",
     impact: "Utility Pro",
     desc: "Conversational personal finance app combining Google Gemini Vision OCR receipt scanning with a LangChain Pandas DataFrame Agent, allowing users to review extracted expenses, explore Plotly KPI trends, and query spending in plain language.",
     tech: ["STREAMLIT", "LANGCHAIN", "GEMINI VISION", "PANDAS"],
@@ -76,6 +78,7 @@ const featuredProjects = [
   {
     id: 3,
     title: "Resume Scanner API",
+    date: "Feb 2026",
     impact: "Research Oriented",
     desc: "Stateless, Dockerized FastAPI ATS optimization microservice pairing Scikit-Learn TF-IDF strict keyword checks with multilingual SBERT semantic similarity, complete with PyPDF2 page diagnostics and top-5 critical skill gap alerts.",
     tech: ["FASTAPI", "SBERT", "TF-IDF", "NLP"],
@@ -98,6 +101,7 @@ const featuredProjects = [
   {
     id: 4,
     title: "InsightData (AI Analyst)",
+    date: "Jan 2026",
     impact: "Automation Pro",
     desc: "ReAct-powered Pandas AI data analyst using Gemini 2.5 Flash to inspect uploaded CSV/Excel files or Google Sheets URLs, automatically clean empty rows and duplicates, run correlation checks, and export downloadable Matplotlib charts.",
     tech: ["PANDAS AGENT", "GEMINI 2.5 FLASH", "PYTHON", "MATPLOTLIB"],
@@ -120,6 +124,7 @@ const featuredProjects = [
   {
     id: 5,
     title: "Auto-README Generator (CrewAI)",
+    date: "Mar 2026",
     impact: "Multi-Agent Pro",
     desc: "Autonomous two-agent CrewAI documentation pipeline pairing a Lead Code Analyzer and Senior Technical Writer to parse raw Python scripts (.py) and Jupyter Notebooks (.ipynb) into structured, production-ready GitHub README files.",
     tech: ["CREWAI", "GEMINI", "STREAMLIT", "NBFORMAT"],
@@ -142,6 +147,7 @@ const featuredProjects = [
   {
     id: 6,
     title: "Botanica AI (Plant Care Companion)",
+    date: "Nov 2026",
     impact: "Full-Stack AI",
     desc: "Full-stack React 19, TypeScript, and Express web app powered by cascaded Google Gemini Vision models that identifies plant species, diagnoses leaf health from photos, tracks watering schedules, and hosts an AI horticulturist chat.",
     tech: ["REACT 19", "TYPESCRIPT", "EXPRESS", "GEMINI VISION"],
@@ -321,17 +327,20 @@ export default function ProjectsPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {p.tech.map((t) => (
-                      <Badge
-                        key={t}
-                        variant="outline"
-                        className="text-[10px] uppercase font-bold tracking-wider border-primary/30 text-primary bg-primary/5 px-2.5 py-0.5 rounded-lg"
-                      >
-                        {t}
-                      </Badge>
-                    ))}
-                  </div>
+                    <div className="flex flex-wrap items-center gap-2 mb-4">
+                      {p.tech.map((t) => (
+                        <Badge
+                          key={t}
+                          variant="outline"
+                          className="text-[10px] uppercase font-bold tracking-wider border-primary/30 text-primary bg-primary/5 px-2.5 py-0.5 rounded-lg"
+                        >
+                          {t}
+                        </Badge>
+                      ))}
+                      <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 ml-auto">
+                        {p.date}
+                      </span>
+                    </div>
 
                   <div className="flex-1 space-y-2.5">
                     <h2 className="text-2xl font-headline font-bold text-white tracking-tight leading-snug group-hover:text-primary transition-colors md:min-h-[4rem]">
@@ -373,9 +382,12 @@ export default function ProjectsPage() {
                                 className="object-cover object-top"
                               />
                             </div>
-                            <div className="flex flex-wrap gap-2">
+                            <div className="flex flex-wrap items-center gap-2">
                               <Badge className="bg-primary text-primary-foreground px-3 py-1 font-bold uppercase text-xs border-none">
                                 {p.impact}
+                              </Badge>
+                              <Badge variant="outline" className="border-border text-zinc-300 uppercase text-[10px] font-bold px-2.5 py-1">
+                                {p.date}
                               </Badge>
                               {p.tech.map((t) => (
                                 <Badge
