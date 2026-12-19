@@ -22,69 +22,102 @@
 
 ## About The Project
 
-**Silvio.AI** is a full-stack personal portfolio built by **Silvio Christian, Joe** (Informatics Engineering undergraduate at **Dian Nuswantoro University**, Semarang, Indonesia, GPA `3.96/4.00`) to showcase practical work across Data Science, Natural Language Processing (NLP), Retrieval-Augmented Generation (RAG), Autonomous AI Agents, and production backend engineering. Designed with a dark cyberpunk-inspired aesthetic, the site emphasizes verifiable proof, transparent engineering trade-offs, and interactive exploration rather than static marketing copy.
+**Silvio.AI** is a full-stack personal portfolio built by **Silvio Christian, Joe**, an Informatics Engineering undergraduate at **Dian Nuswantoro University** in Semarang, Indonesia (cumulative GPA `3.96/4.00` through the 6th semester). The site showcases hands-on engineering work across Data Science, Natural Language Processing (NLP), Vector, Graph, and Hybrid Retrieval-Augmented Generation (RAG), Autonomous AI Agents, automation pipelines, and production backend APIs.
 
-Beyond presenting featured case studies, Silvio.AI serves as a structured archive for **63 cataloged GitHub repositories**, **29 professional certifications**, **25 course badges**, **registered intellectual property (StuntiFy Copyright No. 001072491)**, and **verified internships, organization leadership, and technical seminar participation**. It integrates **Genkit** server-side flows to connect directly with a live FastAPI assistant backend hosted on Hugging Face Spaces, alongside **Firebase Firestore** for contact submissions and a custom theme engine propagated through React context and CSS variables.
+Unlike a traditional static resume site, Silvio.AI is engineered to feel like a living technical laboratory. It prioritizes verifiable evidence, honest engineering trade-offs, and interactive exploration across every page. Visitors can inspect real system pipelines, review known limitations for each featured case study, filter credentials by issue month and year using a custom calendar popover, compare up to three GitHub repositories side by side, explore an interactive terminal and command palette, and chat directly with a live bilingual AI assistant connected through **Genkit** server flows to a FastAPI backend on Hugging Face Spaces.
 
-This project was developed through an AI-first **Vibe Coding** workflow, pairing deliberate human architectural decisions, real credential verification, and iterative UI refinement with AI-assisted implementation.
+Beyond showcasing code, this repository acts as a structured, auditable archive covering **65 cataloged projects**, **29 professional certifications**, **25 course badges**, **3 verified experience and event entries** (with nested committee verification), and **registered intellectual property (StuntiFy Copyright No. 001072491)**. The entire codebase is developed through an AI-first **Vibe Coding** workflow that pairs deliberate architectural design, real-world credential verification, and visual refinement with AI-assisted execution.
 
 ---
 
 ## Pages & Navigation Overview
 
-| Route | Purpose | Key Highlights |
+| Route | Section | Purpose & Key Contents |
 | :--- | :--- | :--- |
-| `/` | Home | Hero section, interactive avatar toggle, StuntiFy copyright highlight, featured showcase, and global navigation |
-| `/about` | Profile & Journey | Education roadmap at Dian Nuswantoro University (with bulleted activities), **Experience & Mentorship** cards, Technical Milestones carousel, focus areas, and GitHub commit activity chart |
-| `/skills` | Capabilities & Archive | Interactive role-fit profiles, custom SVG Skill Radar chart, tech stack breakdown, preview sections for **Certifications**, **Course Badges**, and **Experience & Events**, plus full **Verified Credentials** hub |
-| `/projects` | Featured Case Studies | 6 production case studies with GitHub creation dates, system architecture pipelines, known limitations and trade-offs, RAG architecture comparison, and StuntiFy IP spotlight |
-| `/repository` | All Projects Archive | 63 cataloged repositories with search, category quick-filter pills, impact filter, Live Demo toggle, clickable tech-tag filters, side-by-side comparison (up to 3 repos), and **Year & Month** calendar filter |
-| `/contact` | Inquiries & FAQ | Contact form backed by Firestore (`contactMessages`), FAQ section, availability details, and direct social/email links |
+| `/` | Home | Hero section with interactive avatar toggle, StuntiFy copyright highlight, featured project cards, quick navigation links, and global theme controls |
+| `/about` | Profile & Journey | Academic background at Dian Nuswantoro University, bulleted campus activities (`DNCC` and `SEMNASTI 2026`), dedicated **Experience & Mentorship** cards, interactive Technical Milestones carousel, focus areas, and GitHub commit activity chart |
+| `/skills` | Capabilities & Credentials | Interactive role-fit profiles, custom SVG Skill Radar chart, tech stack breakdown, preview sections for **Certifications**, **Course Badges**, and **Experience & Events**, plus full **Verified Credentials** hub |
+| `/projects` | Featured Case Studies | Six flagship projects with GitHub creation dates, problem and solution narratives, step-by-step architecture pipelines, **Known Limitations & Trade-offs** dialogs, interactive **RAG Architecture Comparison**, and StuntiFy IP spotlight |
+| `/repository` | All Projects Explorer | Complete catalog of **65 repositories** with real-time search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-stack tags, side-by-side comparison for up to 3 projects, GitHub creation dates, and shared **Year & Month** calendar filter |
+| `/contact` | Inquiries & FAQ | Validated contact form backed by Firebase Firestore (`contactMessages`), availability and collaboration FAQ, timezone details (WIB / UTC+7), and direct links to email and social profiles |
 
 ---
 
 ## Key Features
 
 ### 1. Verified Credentials Hub (`AllCredentialsPage.tsx`)
-The portfolio ships a dedicated, searchable, and filterable credentials hub accessible from `/skills` that cleanly separates industry exams, online coursework badges, and real-world experience so each achievement carries appropriate context.
+The credentials hub is designed to keep industry certifications, online coursework badges, and real-world experience clearly separated rather than lumped into a single flat list. Accessible from `/skills` via section-specific **Explore All** buttons, it remembers which section the user came from so clicking **Back to Skills** smoothly scrolls straight back to `#certifications-section`, `#badges-section`, or `#experience-section`.
 
 - **Three structured tabs**:
-  - **Certifications (29)**: Professional and specialization credentials from **Oracle** (`AI Vector Search`, `Generative AI`, `AI Foundations`, `Data Science`), **IBM**, and **Dicoding**, plus a dedicated spotlight banner for **StuntiFy Registered Copyright No. 001072491** (published December 2025).
-  - **Course Badges (25)**: Coursework and specialization badges verified on **Credly** and **Coursera**, spanning deep learning, transformers, LLMs, RAG, LangChain, statistics, and IBM Granite.
-  - **Experience & Events (3)**: Practical internships, student organization roles, and national seminars tagged by category (**Internship**, **Organization**, and **Seminar**) with custom color-coded badges.
-- **Two-row Search & Filter Bar**: Row 1 houses a full-width real-time search input across titles and issuers, while Row 2 groups all filter dropdowns cleanly together (**Issuer**, **Type** when viewing Experience & Events, **Date**, and **Proof Status**).
-- **Non-modal Calendar Year & Month Filter (`DateFilterPopover.tsx`)**: Built on Radix `Popover` (with `modal={false}` applied across filter menus to eliminate scrollbar shift and layout jitter on desktop). Selecting a year (`2024`, `2025`, `2026`) enables a 4x3 month grid (`Jan` to `Dec`) that highlights months containing matching records and accurately handles multi-month date ranges such as `March 2 - June 30, 2026` or `Jul 2024 - Aug 2025`.
-- **Verified Dates & Validity Windows**: Displays real issue dates fetched directly from Oracle, Dicoding, Credly, Coursera, and Google Drive certificates, including `validUntil` expiration windows for Oracle and Dicoding certifications.
-- **Nested Sub-Activity Verification**: Supports sub-activity blocks inside organization cards so event-specific certificates (such as **DINACOM Competition 2025** under **DNCC**) keep their **Verify Credential** link inside the exact sub-section they certify, while still being recognized by the `Verified Proof` filter.
-- **Custom SVG Issuer Marks (`IssuerLogo.tsx`)**: Crisp inline SVG brand marks for **Oracle**, **IBM**, **Coursera**, **Dicoding**, **iCodeWave Community**, **HMTI UDINUS**, and **DNCC**.
+  - **Certifications (29)**: Professional exams and multi-course specializations from **Oracle** (4), **IBM** (17), and **Dicoding** (8), accompanied by a highlighted spotlight banner for **StuntiFy Registered Copyright No. 001072491** (first published December 2025).
+  - **Course Badges (25)**: Verified coursework and specialization badges issued via **Coursera / Credly** (23) and **IBM** (2), covering deep learning, transformers, LLMs, RAG, LangChain, statistics, reinforcement learning, and IBM Granite.
+  - **Experience & Events (3)**: Practical internships, student organization leadership, and national technical seminars tagged by category (**Internship**, **Organization**, and **Seminar**) with distinct color-coded pills.
+- **Two-row Search & Filter Bar**: Row 1 provides a full-width real-time search input matching titles and issuers. Row 2 cleanly aligns all dropdown filters in a responsive row: **Issuer** (scoped dynamically per tab), **Type** (shown on Experience & Events), **Date** (calendar picker), and **Credential Status** (`All Status`, `Verified Proof`, `Pending Proof`).
+- **Non-modal Calendar Year & Month Filter (`DateFilterPopover.tsx`)**: Implemented with Radix `Popover` alongside `modal={false}` on all `DropdownMenu` controls so opening any filter never locks body scroll or shifts the scrollbar horizontally. Users first pick a year (`2024`, `2025`, `2026`), which activates a 4x3 month grid (`Jan` to `Dec`) highlighting months with matching entries and accurately supporting multi-month spans such as `March 2 - June 30, 2026` and `Jul 2024 - Aug 2025`.
+- **Verified Dates & Expiration Windows**: Every record carries real issue dates retrieved directly from Oracle, Dicoding, Credly, Coursera, and Google Drive certificates, including `validUntil` expiration dates for Oracle and Dicoding credentials.
+- **Nested Sub-Activity Verification**: Supports structured sub-activity blocks inside organization cards. For **DNCC**, the **DINACOM Competition 2025** committee certificate stays inside the DINACOM sub-section instead of pretending to represent the entire organization term, while the **Verified Proof** filter still recognizes nested `subActivity.verifyLink` values.
+- **Consistent Card Alignment**: Cards on the Experience & Events tab use uniform title minimum heights (`md:min-h-[3.5rem]`), separated badge rows, flexible summaries (`flex-1`), and bottom-pinned verification footers (`mt-auto`) so neighboring cards always line up horizontally.
+- **Custom SVG Issuer Marks (`IssuerLogo.tsx`)**: Inline vector icons built for **Oracle**, **IBM**, **Coursera**, **Dicoding**, **iCodeWave Community**, **HMTI UDINUS**, and **DNCC**.
 
 ### 2. Experience & Mentorship Timeline (`/about`)
-The **About** page features a dedicated **Experience & Mentorship** section between the **Education Roadmap** and **Technical Milestones** carousel, giving recruiters immediate visibility into practical engineering programs and leadership roles without duplicating them inside the degree entry.
+On the **About** page, a dedicated **Experience & Mentorship** section sits between the **Education Roadmap** and **Technical Milestones** carousel. It highlights hands-on programs and leadership roles in depth without cluttering the degree entry.
 
-- **iCodeWave Community (iOS Developer Intern, March 2 - June 30, 2026)**: Details the guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community (a Dian Nuswantoro University developer community and learning platform), linking directly to both the official platform (`edulab.icodewave.web.id`) and the completion certificate on Google Drive.
-- **Dian Nuswantoro Computer Club / DNCC (Staff of Data Analyst Division, Jul 2024 - Aug 2025)**: Documents data science and Python analytics division work alongside a nested **Event Committee** highlight box for **DINACOM Competition 2025 (DINUSFEST 2025)** (`Jan 18 - Feb 14, 2025`), theme `"Together We Can Achieve The Extraordinary"`, complete with its dedicated committee certificate link.
-- **Education Roadmap Activities**: Formats UDINUS extracurricular activities as a concise bullet list covering **DNCC** (`Jul 2024 - Aug 2025`) and **SEMNASTI 2026 Participant** (`HMTI UDINUS`, `Nov 28, 2026`).
+- **iCodeWave Community (iOS Developer Intern, March 2 - June 30, 2026)**: Documents the guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community, a Dian Nuswantoro University developer community and learning platform. The `iCodeWave Community` badge links directly to the official portal (`edulab.icodewave.web.id`), while the primary **View Certificate** button links to the verified completion certificate on Google Drive.
+- **Dian Nuswantoro Computer Club / DNCC (Staff of Data Analyst Division, Jul 2024 - Aug 2025)**: Presents three core contribution bullets focused on data science work programs, Python data cleaning, preprocessing, and visualization, and weekly analytics discussions. Below those bullets, a nested **Event Committee** box highlights **DINACOM Competition 2025 (DINUSFEST 2025)** (`Jan 18 - Feb 14, 2025`), theme `"Together We Can Achieve The Extraordinary"`, for high school and vocational students hosted at Dian Nuswantoro University, Semarang, complete with its own **View Certificate** button.
+- **Education Roadmap Activities**: Displays campus extracurriculars as a clean bullet list under the degree card, covering **Dian Nuswantoro Computer Club (DNCC, Jul 2024 - Aug 2025)** and **SEMNASTI 2026 Participant (HMTI UDINUS, Nov 28, 2026)**.
 
-### 3. Projects Showcase & Full Repository Archive (`/projects` & `/repository`)
-Project discovery is intentionally split into two complementary experiences: a curated narrative showcase on `/projects` and a fast, filter-heavy catalog on `/repository`.
+### 3. Featured Projects & Full Repository Explorer (`/projects` & `/repository`)
+Project discovery is intentionally split between curated engineering storytelling on `/projects` and high-speed catalog filtering on `/repository`.
 
-- **Featured Case Studies (`/projects`)**: Six flagship projects (**InsightSQL**, **SpendSense**, **Resume Scanner API**, **InsightData**, **Auto-README Generator**, and **Botanica AI**) presented with real GitHub creation dates (`Jan 2026` to `Nov 2026`), problem/solution breakdowns, step-by-step architecture pipelines, and explicit **Known Limitations & Trade-offs** dialogs.
-- **RAG Architecture Comparison (`/projects`)**: Interactive switcher comparing **Vector RAG** (ChromaDB Cloud), **Graph RAG** (Neo4j), and **Hybrid RAG** (Reciprocal Rank Fusion) with token usage and cost metrics.
-- **Full Repository Explorer (`/repository`)**: Catalogs **63 repositories** with verified GitHub creation month and year displayed on every card, combined with instant search, **Category** quick-filter pills, **Impact** filter, **Live Demo Only** toggle, clickable tech-stack tags, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker (`DateFilterPopover`).
+- **Featured Case Studies (`/projects`)**: Showcases six flagship builds (**InsightSQL**, **SpendSense**, **Resume Scanner API**, **InsightData**, **Auto-README Generator**, and **Botanica AI**) with verified GitHub creation dates (`Jan 2026` to `Nov 2026`), technology tags, problem and solution statements, numbered architecture pipelines, and honest **Known Limitations & Trade-offs** inside each modal dialog.
+- **Interactive RAG Architecture Comparison (`/projects`)**: Lets visitors toggle between **Vector RAG** (ChromaDB Cloud), **Graph RAG** (Neo4j), and **Hybrid RAG** (Reciprocal Rank Fusion) to inspect storage design, retrieval mechanisms, token usage, and estimated cost breakdowns side by side.
+- **Registered Intellectual Property Spotlight (`/projects`)**: Dedicated section presenting **StuntiFy** (`Copyright No. 001072491`, December 2025) with field validation context and direct links to the copyright certificate, GitHub repositories, and live API docs.
+- **Full Repository Explorer (`/repository`)**: Catalogs **65 repositories** with real GitHub creation dates on every card. Visitors can combine keyword search, **Category** quick-filter pills (`All`, `GenAI`, `Automation`, `Data Science`, `Vibe Coding`, `Backend`, `Analytics`, `Fun`), **Impact** filter, **Live Demo Only** toggle, clickable tech-stack tags, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker (`DateFilterPopover`).
 
 ### 4. Neural Chatbot Assistant (`Chatbot.tsx` & Genkit)
-An interactive RAG-powered assistant integrated into the portfolio via **Genkit** server flows calling a FastAPI backend hosted on Hugging Face Spaces.
+An embedded RAG-powered AI assistant powered by **Genkit** server-side flows communicating with a FastAPI backend on Hugging Face Spaces.
 
-- **Dynamic Engine Status**: Pings the external API to report live availability (active, checking, or waking up).
-- **Bilingual Support**: Switchable conversation language between **English** and **Indonesian**.
-- **Multi-Turn Context**: Preserves conversation history as `[question, answer]` pairs for coherent follow-up reasoning.
-- **Server-Side Security**: Encapsulates upstream API requests inside `chatWithAIAssistantFlow` (`ai.defineFlow`) so backend handling stays cleanly separated from client components.
+- **Dynamic Engine Status Check**: Pings the remote endpoint and reports live state (active, checking, or waking up) so users always know whether the backend is ready.
+- **Bilingual Experience**: Supports instant language switching between **English** and **Indonesian**.
+- **Multi-Turn Conversation History**: Sends `[question, answer]` pairs so follow-up questions keep full context.
+- **Server-Side Isolation**: Wraps external API calls in `chatWithAIAssistantFlow` (`ai.defineFlow`) with strict Zod input and output schemas.
 
-### 5. Immersive UI, Bootloader & Theme System
-- **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS initialization sequence built with **Framer Motion**, displaying release metadata (`Release: 2026.01.18`, `Updated: 2026.12.19`) and resource loading progress.
-- **Global Vibe Theme System (`NavigationContext.tsx`)**: Switches the entire color system instantly via CSS variables across six high-contrast themes: **Neural Blue**, **Cyber Lime**, **Synth Purple**, **Volcanic Red**, **Amber Circuit**, and **Neon Rose**.
-- **Skill Radar & Tech Marquee**: Custom SVG radar chart for multi-domain proficiency mapping, interactive role-fit selector on `/skills`, and a gapless infinite tech-stack marquee with 25+ icons.
-- **Interactive Navigation Tools**: Includes a **Command Palette** (`CommandPalette.tsx`), interactive **Terminal Modal** (`TerminalModal.tsx`), section-aware **Back to Skills** scrolling (`#certifications-section`, `#badges-section`, `#experience-section`), and an interactive hero avatar toggle.
+### 5. Interactive Shell, Bootloader & Global Theme Engine
+- **System Bootloader (`BootLoader.tsx`)**: Terminal-inspired BIOS loading sequence animated with **Framer Motion**, displaying `Release: 2026.01.18`, `Updated: 2026.12.19`, and staged resource loading progress.
+- **Global Vibe Theme System (`NavigationContext.tsx`)**: Instant theme propagation across all pages using CSS custom properties persisted in `localStorage` across six palettes: **Neural Blue**, **Cyber Lime**, **Synth Purple**, **Volcanic Red**, **Amber Circuit**, and **Neon Rose**.
+- **Skill Radar & Role Profiles (`/skills`)**: Custom SVG Radar Chart paired with interactive role-fit selectors mapping core stacks, relevant projects, and matching credentials.
+- **Command Palette & Terminal Modal**: Keyboard-accessible navigation via `CommandPalette.tsx` and CLI-style exploration (`certs`, stats, navigation) via `TerminalModal.tsx`.
+- **Seamless Tech Marquee & Avatar Toggle**: Infinite high-refresh CSS marquee featuring 25+ official tech icons, plus an interactive hero avatar toggle between photo and AI-styled portrait.
+- **SEO & Metadata**: Root metadata, Open Graph assets, `manifest.ts`, `robots.ts`, `sitemap.ts`, and structured JSON-LD schema referencing **Dian Nuswantoro University**.
+
+---
+
+## Credentials & Repository Breakdown
+
+### Verified Credentials by Tab & Issuer
+
+| Tab | Issuer / Category | Count | Date Coverage |
+| :--- | :--- | ---: | :--- |
+| **Certifications (29)** | IBM (via Coursera) | 17 | Oct 2025 to May 2026 |
+| **Certifications (29)** | Dicoding | 8 | Feb 2024 to Nov 2025 (valid 3 years) |
+| **Certifications (29)** | Oracle | 4 | Oct 2025 to Nov 2025 (valid 2 years) |
+| **Course Badges (25)** | Coursera (Credly & verify links) | 23 | Oct 2025 to May 2026 |
+| **Course Badges (25)** | IBM (Granite badges on Credly) | 2 | Jul 2025 to Aug 2025 |
+| **Experience & Events (3)** | iCodeWave Community (`Internship`) | 1 | Mar 2 to Jun 30, 2026 |
+| **Experience & Events (3)** | HMTI UDINUS (`Seminar`) | 1 | Nov 28, 2026 |
+| **Experience & Events (3)** | DNCC (`Organization` + `DINACOM 2025`) | 1 | Jul 2024 to Aug 2025 (event: Jan 18 to Feb 14, 2025) |
+
+### Cataloged Repositories by Category & Impact (`65` Total)
+
+| Category | Count | | Impact Level | Count |
+| :--- | ---: | :--- | :--- | ---: |
+| **GenAI** | 19 | | **High Impact** | 27 |
+| **Automation** | 15 | | **Research Oriented** | 17 |
+| **Data Science** | 14 | | **Production Ready** | 12 |
+| **Vibe Coding** | 7 | | **Automation Pro** | 9 |
+| **Backend** | 6 | | | |
+| **Analytics** | 2 | | | |
+| **Fun** | 2 | | | |
 
 ---
 
@@ -96,37 +129,37 @@ An interactive RAG-powered assistant integrated into the portfolio via **Genkit*
 | **SEMNASTI 2026: Techvolution - Building Smart Ecosystems with IoT and AI Innovation** | HMTI UDINUS | Seminar | Nov 28, 2026 | [Certificate (No. 236)](https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view) |
 | **Staff of Data Analyst Division** | Dian Nuswantoro Computer Club (DNCC) | Organization | Jul 2024 - Aug 2025 | Nested DINACOM proof below |
 | **DINACOM Competition 2025 (DINUSFEST 2025)** | Dian Nuswantoro University | Event Committee | Jan 18 - Feb 14, 2025 | [Certificate](https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing) |
-| **StuntiFy — Toddler Stunting Detection Application** | Registered Intellectual Property | Copyright (`001072491`) | Dec 2025 | [Copyright Certificate](https://drive.google.com/file/d/1Zsa2xKClU8iNys6snr1Kuuk8nJT2i_wn/view?usp=sharing) |
+| **StuntiFy - Toddler Stunting Detection Application** | Registered Intellectual Property | Copyright (`001072491`) | Dec 2025 | [Copyright Certificate](https://drive.google.com/file/d/1Zsa2xKClU8iNys6snr1Kuuk8nJT2i_wn/view?usp=sharing) |
 
 ---
 
 ## Tech Stack
 
 ### Frontend & Core
-- **Framework**: Next.js 15 (App Router with Turbopack in dev)
-- **Library & Language**: React 19 & TypeScript
-- **Styling**: Tailwind CSS & CSS custom properties for global vibe theming
-- **UI Primitives**: Shadcn UI & Radix UI (`Dialog`, `DropdownMenu`, `Popover`, `Tabs`, `Tooltip`, etc.)
-- **Animations**: Framer Motion & Tailwind Animate
-- **Icons & Charts**: Lucide React, Simple Icons, Recharts, and custom SVG charts/logos
+- **Framework**: Next.js 15 (App Router with Turbopack for local development)
+- **UI Library & Language**: React 19 and TypeScript
+- **Styling**: Tailwind CSS with CSS custom properties for global vibe theming
+- **Component Primitives**: Shadcn UI and Radix UI (`Dialog`, `DropdownMenu`, `Popover`, `Tabs`, `Tooltip`, `Carousel`, `Select`)
+- **Motion & Icons**: Framer Motion, Tailwind Animate, Lucide React, and Simple Icons
+- **Data Visualization**: Recharts (commit activity chart) and custom SVG charts/marks
 
 ### AI & Data Science
-- **Orchestration**: Genkit AI (`genkit` server flows with Zod schemas)
-- **LLM Integration**: Google Gemini 2.5 Flash (via external FastAPI backend)
-- **External Backend**: Hugging Face Spaces (FastAPI / LangGraph)
-- **Core AI Domains**: Tabular ML, NLP, Vector/Graph/Hybrid RAG, LangGraph & CrewAI Agents, and MLOps
+- **Orchestration**: Genkit AI (`genkit` server flows with Zod validation)
+- **Models & Providers**: Google Gemini 2.5 Flash (via external FastAPI service)
+- **Backend API**: Hugging Face Spaces (FastAPI / LangGraph)
+- **Featured Domains**: Tabular ML, NLP, Vector/Graph/Hybrid RAG, LangGraph & CrewAI Agents, and MLOps
 
 ### Infrastructure & Database
-- **Hosting**: Vercel (live deployment) & Firebase App Hosting config
-- **Database**: Firebase Firestore (contact form submissions)
-- **Auth & Error Handling**: Firebase Auth (provider-ready) & custom `error-emitter.ts` for Firestore permission diagnostics
+- **Deployment**: Vercel (live site) and Firebase App Hosting (`apphosting.yaml`)
+- **Database**: Firebase Firestore (write-only contact form persistence)
+- **Auth & Diagnostics**: Firebase Auth (ready to enable) and custom `error-emitter.ts` for Firestore permission errors
 
 ---
 
 ## Architecture & Technical Design
 
 ### 1. AI Orchestration with Genkit
-The portfolio uses Genkit server-side flows to validate inputs/outputs with Zod and proxy assistant requests securely to the Hugging Face Spaces FastAPI backend.
+Server-side Genkit flows validate inputs and outputs with Zod and act as a clean boundary between the Next.js UI and the external Hugging Face FastAPI backend.
 
 ```typescript
 const chatWithAIAssistantFlow = ai.defineFlow(
@@ -144,17 +177,17 @@ const chatWithAIAssistantFlow = ai.defineFlow(
 ```
 
 ### 2. Shared Date Parsing & Calendar Filtering (`DateFilterPopover.tsx`)
-Instead of duplicating date logic across pages, both `/skills` (Verified Credentials) and `/repository` reuse `parseDateCoverage`, `matchesDateFilter`, and `<DateFilterPopover />`. It parses single dates (`Nov 28, 2026`), month-year labels (`Jan 2026`), and multi-month spans (`March 2 - June 30, 2026` or `Jul 2024 - Aug 2025`) so filtering by a specific month accurately matches every overlapping record without locking page scroll.
+Both `/skills` (Verified Credentials) and `/repository` reuse `parseDateCoverage`, `matchesDateFilter`, and `<DateFilterPopover />` to keep behavior consistent and eliminate duplicate logic. The parser handles single dates (`Nov 28, 2026`), month-year labels (`Jan 2026`), and multi-month spans (`March 2 - June 30, 2026`, `Jul 2024 - Aug 2025`), matching every overlapping month accurately while keeping page scrolling completely unlocked.
 
 ### 3. Firebase Data Schema
-Firestore is configured with write-only public access for contact inquiries to keep submitted messages private.
+Firestore stores incoming contact inquiries under strict write-only public security rules so submitted messages remain private.
 
 | Collection | Document | Fields | Access |
 | :--- | :--- | :--- | :--- |
 | `contactMessages` | `{messageId}` | `name`, `email`, `subject`, `message`, `createdAt` | Create only |
 
 ### 4. Error Handling Architecture
-A dedicated `error-emitter.ts` utility captures and surfaces Firestore permission errors transparently during development and maintenance.
+A custom `error-emitter.ts` mechanism surfaces Firestore permission errors cleanly during development and troubleshooting without silently swallowing failures.
 
 ---
 
@@ -164,19 +197,22 @@ A dedicated `error-emitter.ts` utility captures and surfaces Firestore permissio
 silvio-ai-portfolio/
 ├── public/                        # Static assets (icon.png, resume PDF, project previews)
 ├── src/
-│   ├── ai/                        # Genkit flows and AI configuration
+│   ├── ai/                        # Genkit flows and AI initialization
 │   │   ├── flows/                 # chat-with-ai-assistant.ts
-│   │   ├── genkit.ts              # Genkit initialization with Google AI plugin
-│   │   └── dev.ts                 # Genkit dev server entry
-│   ├── app/                       # Next.js 15 App Router pages
+│   │   ├── genkit.ts              # Google AI plugin configuration
+│   │   └── dev.ts                 # Genkit local dev entry point
+│   ├── app/                       # Next.js 15 App Router routes
 │   │   ├── about/                 # Education roadmap, Experience & Mentorship, milestones, metrics
 │   │   ├── api/                   # Route handlers (github-stats, journal, resume)
 │   │   ├── contact/               # Contact form, FAQ, and Firestore submission flow
 │   │   ├── projects/              # Featured case studies, RAG comparison, IP spotlight
-│   │   ├── repository/            # 63 searchable repositories with comparison & date filter
+│   │   ├── repository/            # 65 searchable repositories with comparison & date filter
 │   │   ├── skills/                # Radar chart, role profiles, credential previews & hub
-│   │   └── layout.tsx             # Root layout, SEO metadata, JSON-LD, Firebase provider
-│   ├── components/                # Reusable UI & feature modules
+│   │   ├── layout.tsx             # Root layout, SEO metadata, JSON-LD, Firebase provider
+│   │   ├── manifest.ts            # Web app manifest
+│   │   ├── robots.ts              # Robots directives
+│   │   └── sitemap.ts             # XML sitemap generator
+│   ├── components/                # Feature components & reusable UI
 │   │   ├── ui/                    # Shadcn UI primitives (Button, Dialog, Popover, etc.)
 │   │   ├── AllCredentialsPage.tsx # 3-tab credentials archive with 2-row filter bar
 │   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.19)
@@ -192,7 +228,7 @@ silvio-ai-portfolio/
 │   └── lib/                       # Static data & utils (credentials-data.ts, repos-data.ts, github-stats.ts)
 ├── docs/                          # Supporting specifications (backend.json)
 ├── firestore.rules                # Firestore security rules
-├── tailwind.config.ts             # Custom theme tokens and animations
+├── tailwind.config.ts             # Theme tokens and custom animations
 └── package.json                   # Scripts and dependencies (Next.js 15, React 19, Genkit, Firebase)
 ```
 
@@ -216,7 +252,7 @@ silvio-ai-portfolio/
 ### Prerequisites
 - Node.js v18.x or later
 - npm or yarn
-- Google Generative AI API key (for Genkit local testing)
+- Google Generative AI API key (for local Genkit flows)
 - Firebase project (for Firestore contact form persistence)
 
 ### Installation
@@ -238,35 +274,45 @@ silvio-ai-portfolio/
    GOOGLE_GENAI_API_KEY=your_api_key_here
    ```
 
-4. **Run the development server (port 9002):**
+4. **Start the development server:**
    ```bash
    npm run dev
    ```
+   Open `http://localhost:9002` in your browser.
 
-5. **Run TypeScript type checking:**
-   ```bash
-   npm run typecheck
-   ```
+### Available Scripts
 
-6. **Start Genkit Dev UI (optional):**
-   ```bash
-   npm run genkit:dev
-   ```
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Starts Next.js 15 with Turbopack on port `9002` |
+| `npm run build` | Creates a production build (`NODE_ENV=production next build`) |
+| `npm run start` | Runs the compiled production server |
+| `npm run typecheck` | Runs TypeScript type checking (`tsc --noEmit`) |
+| `npm run genkit:dev` | Launches the Genkit developer UI against `src/ai/dev.ts` |
+| `npm run genkit:watch` | Runs Genkit in watch mode with `tsx` |
 
 ---
 
 ## Workflow Philosophy
 
-1. **Research & Design**: Break down each problem mathematically and architecturally before writing code.
-2. **Architect & Build**: Deliver modular, type-safe pipelines with clear separation between UI, orchestration, and data layers.
+1. **Research & Design**: Frame every problem mathematically and architecturally before writing implementation code.
+2. **Architect & Build**: Deliver modular, type-safe components with clear boundaries between UI, orchestration, and data layers.
 3. **Verify & Document**: Ground credentials, dates, and case-study limitations in real evidence rather than unverified claims.
-4. **Deploy & Iterate**: Ship live, measure performance, and refine details continuously based on real usage.
+4. **Deploy & Iterate**: Ship live, test across desktop and mobile viewports, and refine details based on real usage.
+
+---
+
+## Roadmap
+
+- Add ESLint configuration tailored to Next.js 15 and React 19 rules.
+- Keep `credentials-data.ts` and `repos-data.ts` synchronized as new certifications, seminars, and repositories are published.
+- Expand live analytics and RAG evaluation benchmarks on `/projects`.
 
 ---
 
 ## Contact & Connect
 
-Feel free to reach out for internships, collaborations, engineering contracts, or technical discussions.
+Feel free to reach out for internships, freelance engineering contracts, collaborations, or technical discussions.
 
 - **LinkedIn**: [Silvio Christian Joe](https://www.linkedin.com/in/silvio-christian-joe)
 - **GitHub**: [@viochris](https://github.com/viochris)
