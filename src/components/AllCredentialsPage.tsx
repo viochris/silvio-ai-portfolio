@@ -466,10 +466,24 @@ export const AllCredentialsPage: React.FC<AllCredentialsPageProps> = ({
                   </div>
                 )}
 
-                {item.summary && (
-                  <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-4 flex-1">
-                    {item.summary}
-                  </p>
+                {(item.summary || item.highlights) && (
+                  <div className="space-y-3 mb-4 flex-1">
+                    {item.summary && (
+                      <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                        {item.summary}
+                      </p>
+                    )}
+                    {item.highlights && item.highlights.length > 0 && (
+                      <ul className="space-y-1.5 text-xs sm:text-sm text-zinc-400">
+                        {item.highlights.map((point) => (
+                          <li key={point} className="flex items-start gap-2.5">
+                            <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
                 )}
 
                 {item.subActivity && (

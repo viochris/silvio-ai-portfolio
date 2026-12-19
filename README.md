@@ -122,7 +122,7 @@ At a glance:
 
 ### 2. Experience & Mentorship Timeline (`/about`)
 
-* **iCodeWave Community (`iOS Developer Intern`, `March 2 - June 30, 2026`)**: Details the guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community (a Dian Nuswantoro University developer community and learning platform), linking to both `edulab.icodewave.web.id` and the Google Drive completion certificate.
+* **iCodeWave Community (`iOS Developer Intern`, `March 2 - June 30, 2026`)**: Details the guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community (a Dian Nuswantoro University developer community and learning platform), highlighting collaboration on **SpendSense** (an iOS personal finance prototype) and serving on the organizing committee for the **Mini Academy Series Batch 2** community session, with links to both `edulab.icodewave.web.id` and the Google Drive completion certificate.
 * **Dian Nuswantoro Computer Club / DNCC (`Staff of Data Analyst Division`, `Jul 2024 - Aug 2025`)**: Highlights data science work programs, Python preprocessing and visualization, and weekly analytics discussions, with a nested **Event Committee** box for **DINACOM Competition 2025 (DINUSFEST 2025)** (`Jan 18 - Feb 14, 2025`, theme `"Together We Can Achieve The Extraordinary"`) and its dedicated committee certificate.
 * **Education Roadmap Activities**: Clean bullet list under the Dian Nuswantoro University card listing **DNCC (`Jul 2024 - Aug 2025`)** and **SEMNASTI 2026 Participant (`HMTI UDINUS`, `Nov 28, 2026`)**.
 

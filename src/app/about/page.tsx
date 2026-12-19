@@ -229,9 +229,9 @@ const experienceData: {
     summary:
       "Completed an intensive internship on the iOS Developer pathway at iCodeWave Community, an UDINUS-based developer community and learning platform, through a guided study group and mentorship program focused on production-ready engineering standards.",
     highlights: [
-      "Structured study group sessions covering clean architecture, code quality, and deployment readiness",
-      "Iterative engineering reviews guiding project deliverables from prototype to production-ready standards",
-      "Collaborative problem solving across backend services, API integration, and maintainable workflows",
+      "Collaborated on building SpendSense, an iOS personal finance prototype, through iterative engineering reviews toward production-ready standards",
+      "Served on the organizing committee for the Mini Academy Series Batch 2 community session",
+      "Participated in structured study group sessions covering clean architecture, code quality, backend integration, and deployment readiness",
     ],
     certificateUrl:
       "https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing",

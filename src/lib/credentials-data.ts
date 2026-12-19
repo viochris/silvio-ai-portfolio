@@ -9,6 +9,7 @@ export interface Credential {
   date?: string;
   validUntil?: string;
   summary?: string;
+  highlights?: string[];
   subActivity?: {
     badge: string;
     title: string;
@@ -457,6 +458,10 @@ export const experienceAndEvents: Credential[] = [
     date: "March 2 - June 30, 2026",
     summary:
       "Guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community, focused on building and refining software deliverables toward production-ready standards.",
+    highlights: [
+      "Collaborated on building SpendSense, an iOS personal finance prototype, toward production-ready standards",
+      "Served on the organizing committee for the Mini Academy Series Batch 2 community session",
+    ],
     verifyLink: "https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing",
   },
   {

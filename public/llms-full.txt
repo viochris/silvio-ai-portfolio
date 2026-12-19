@@ -126,7 +126,7 @@
 
 ### C. Experience & Events (3 Total)
 1. **iOS Developer Internship** - **iCodeWave Community** (`Internship`, Mar 2 - Jun 30, 2026)
-   - Guided study group and mentorship program on the iOS Developer pathway focused on production-ready engineering standards.
+   - Guided study group and mentorship program on the iOS Developer pathway focused on production-ready engineering standards. Collaborated on building SpendSense, an iOS personal finance prototype, and served on the organizing committee for the Mini Academy Series Batch 2 community session.
    - Platform: `https://edulab.icodewave.web.id/?lang=en`
    - Certificate: `https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing`
 2. **SEMNASTI 2026: Techvolution - Building Smart Ecosystems with IoT and AI Innovation** - **HMTI UDINUS** (`Seminar`, Nov 28, 2026)
