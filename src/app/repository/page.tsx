@@ -336,10 +336,17 @@ export default function RepositoryPage() {
                 >
                   <CardHeader className="p-6 flex-1 flex flex-col space-y-3">
                     <div className="flex justify-between items-center gap-2">
-                      <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
-                        <Code2 className="w-5 h-5" aria-hidden="true" />
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
+                          <Code2 className="w-5 h-5" aria-hidden="true" />
+                        </div>
+                        {repo.date && (
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 whitespace-nowrap">
+                            {repo.date}
+                          </span>
+                        )}
                       </div>
-                      <div className="flex items-center gap-1.5 min-w-0">
+                      <div className="flex items-center gap-1.5 min-w-0 shrink-0">
                         <button
                           type="button"
                           onClick={() => toggleCompare(repo.name)}
@@ -385,11 +392,6 @@ export default function RepositoryPage() {
                           )}
                           <span>{repo.proof.label}</span>
                         </a>
-                      )}
-                      {repo.date && (
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 ml-auto whitespace-nowrap">
-                          {repo.date}
-                        </span>
                       )}
                     </div>
 
