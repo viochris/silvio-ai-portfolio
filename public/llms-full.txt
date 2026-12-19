@@ -5,7 +5,7 @@
 ## 1. Identity & Academic Background
 - **Name**: Silvio Christian, Joe (also known as Vio / `viochris`)
 - **Title**: Data Scientist & AI Engineer
-- **University**: Universitas Dian Nuswantoro (UDINUS), Semarang, Indonesia
+- **University**: Dian Nuswantoro University (UDINUS), Semarang, Indonesia
 - **Degree**: Bachelor of Informatics Engineering (Computer Science), 2023-2027
 - **Academic Standing**: Currently in 7th Semester (3.96 / 4.00 Cumulative GPA through 6th Semester)
 - **Location**: Semarang, Central Java, Indonesia
@@ -103,7 +103,7 @@
 
 ## 4. Peer-Reviewed Publication & Technical Writing
 1. **Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME** (`https://doi.org/10.29100/jipi.v11i4.11616`)
-   - **Type**: Peer-Reviewed Journal Article — *JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika)*, ISSN 2540-8984, Vol. 11, No. 4 (Nov 2026), pp. 3868-3882
+   - **Type**: Peer-Reviewed Journal Article - *JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika)*, ISSN 2540-8984, Vol. 11, No. 4 (Nov 2026), pp. 3868-3882
    - **Authors**: Silvio Christian, Joe (First Author, Dian Nuswantoro University) & Sindhu Rakasiwi
    - **Summary**: Binary maternal health risk classification (Low Risk vs. Elevated Risk) across 6 vital signs on the UCI Maternal Health Risk dataset using Yeo-Johnson Power Transformation and Pearson correlation analysis. Evaluates 30 valid pairings of 6 tree-based ensemble classifiers and 6 class-imbalance techniques; AdaBoost with Class Weighting achieves 81.46% baseline CV accuracy (81.74% after GridSearchCV tuning), 76.67% test accuracy, 76.17% F1-score, and 65.12% Elevated-Risk recall, with SystolicBP (44.4%) and Blood Sugar (32.4%) identified as dominant predictors via feature importance and LIME explanations.
 2. **Before You Use AI, Understand This First** (`https://medium.com/@silviochristian/before-you-use-ai-understand-this-first-875525807755`)
@@ -112,4 +112,28 @@
 3. **Why Label Encoding is Ruining Your ML Models (And How to Fix It)** (`https://medium.com/@silviochristian/why-label-encoding-is-ruining-your-ml-models-and-how-to-fix-it-d83eab34e7f3`)
    - **Focus**: Feature Engineering & Tabular Machine Learning Architecture
    - **Summary**: Demonstrates why assigning arbitrary integers via Label Encoding to nominal categorical variables injects false ordinal hierarchy into regression and neural network models, and walks through One-Hot Encoding with Pandas and Scikit-Learn alongside remedies for the Curse of Dimensionality and the Dummy Variable Trap.
+
+## 5. Verified Credentials, Experience & Events (57 Total)
+
+### A. Professional Certifications (29 Total)
+- **Oracle (4)**: Issued Oct 2025 - Nov 2025 (2-year validity). Includes AI Vector Search Certified Professional, OCI 2025 Certified Generative AI Professional, OCI 2025 Certified AI Foundations Associate, and OCI 2025 Certified Data Science Professional.
+- **IBM via Coursera (17)**: Issued Oct 2025 - May 2026. Includes IBM AI Engineering Specialization and IBM Machine Learning Specialization.
+- **Dicoding (8)**: Issued Feb 2024 - Nov 2025 (3-year validity). Covers Data Analysis with Python, Data Visualization, SQL, Data Science, AI Fundamentals, Generative AI, and Financial Literacy.
+
+### B. Course Badges (25 Total)
+- **Coursera / Credly (23)**: Issued Oct 2025 - May 2026. Covers Deep Learning, PyTorch, Keras, Transformers, LLM Fine-Tuning, RAG with LangChain, Statistics, and Reinforcement Learning.
+- **IBM Granite Badges (2)**: Issued Jul 2025 - Aug 2025 (Data Classification & Summarization, Code Generation & Optimization).
+
+### C. Experience & Events (3 Total)
+1. **iOS Developer Internship** - **iCodeWave Community** (`Internship`, Mar 2 - Jun 30, 2026)
+   - Guided study group and mentorship program on the iOS Developer pathway focused on production-ready engineering standards.
+   - Platform: `https://edulab.icodewave.web.id/?lang=en`
+   - Certificate: `https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing`
+2. **SEMNASTI 2026: Techvolution - Building Smart Ecosystems with IoT and AI Innovation** - **HMTI UDINUS** (`Seminar`, Nov 28, 2026)
+   - National Informatics Engineering Seminar hosted by the Informatics Engineering Student Association (HMTI) at Dian Nuswantoro University, Semarang (Participant No. 236).
+   - Certificate: `https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view`
+3. **Staff of Data Analyst Division** - **Dian Nuswantoro Computer Club (DNCC)** (`Organization`, Jul 2024 - Aug 2025)
+   - Contributed to Data Science and Analytics work programs, Python data cleaning, preprocessing, and visualization, and weekly analytics discussions.
+   - **Sub-Activity (Event Committee)**: DINACOM Competition 2025 (DINUSFEST 2025, Jan 18 - Feb 14, 2025), theme "Together We Can Achieve The Extraordinary".
+   - Committee Certificate: `https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing`
 
