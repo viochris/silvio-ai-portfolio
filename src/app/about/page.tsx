@@ -1318,7 +1318,7 @@ LINKS & CONTACT:
               >
                 <a href="https://maternal-health-risk-2-target-lime.streamlit.app/" target="_blank" rel="noopener noreferrer">
                   <Rocket className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>Live LIME App</span>
+                  <span>Live Streamlit App</span>
                 </a>
               </Button>
             </div>
