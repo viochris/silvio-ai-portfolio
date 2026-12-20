@@ -103,7 +103,7 @@
 
 ## 4. Peer-Reviewed Publication & Technical Writing
 1. **Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME** (`https://doi.org/10.29100/jipi.v11i4.11616`)
-   - **Type**: Peer-Reviewed Journal Article - *JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika)*, ISSN 2540-8984, Vol. 11, No. 4 (Nov 2026), pp. 3868-3882
+   - **Type**: Peer-Reviewed Journal Article - *JIPI (Jurnal Ilmiah Penelitian dan Pembelajaran Informatika)*, ISSN 2540-8984, Vol. 11, No. 4 (Dec 2026), pp. 3868-3882
    - **Authors**: Silvio Christian, Joe (First Author, Dian Nuswantoro University) & Sindhu Rakasiwi
    - **Summary**: Binary maternal health risk classification (Low Risk vs. Elevated Risk) across 6 vital signs on the UCI Maternal Health Risk dataset using Yeo-Johnson Power Transformation and Pearson correlation analysis. Evaluates 30 valid pairings of 6 tree-based ensemble classifiers and 6 class-imbalance techniques; AdaBoost with Class Weighting achieves 81.46% baseline CV accuracy (81.74% after GridSearchCV tuning), 76.67% test accuracy, 76.17% F1-score, and 65.12% Elevated-Risk recall, with SystolicBP (44.4%) and Blood Sugar (32.4%) identified as dominant predictors via feature importance and LIME explanations.
 2. **Before You Use AI, Understand This First** (`https://medium.com/@silviochristian/before-you-use-ai-understand-this-first-875525807755`)

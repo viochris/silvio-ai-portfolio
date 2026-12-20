@@ -375,7 +375,7 @@ KEY PROOF-OF-WORK (65+ PUBLIC REPOSITORIES):
 5. Resume Scanner API: Dual-engine FastAPI microservice combining TF-IDF and SBERT semantic similarity (https://github.com/viochris/resume-scanner-api)
 
 PUBLICATIONS, CERTIFICATIONS & INTELLECTUAL PROPERTY:
-- Peer-Reviewed Journal (First Author, Nov 2026): "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME", JIPI (ISSN 2540-8984), Vol. 11, No. 4, pp. 3868-3882 (https://doi.org/10.29100/jipi.v11i4.11616)
+- Peer-Reviewed Journal (First Author, Dec 2026): "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME", JIPI (ISSN 2540-8984), Vol. 11, No. 4, pp. 3868-3882 (https://doi.org/10.29100/jipi.v11i4.11616)
 - Registered Copyright (No. 001072491, Dec 2025): Co-creator of StuntiFy toddler stunting detection application (community health post field-validated)
 - Oracle AI Vector Search Certified Professional
 - Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
@@ -1214,7 +1214,7 @@ LINKS & CONTACT:
                 </Badge>
               </div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                JIPI · ISSN 2540-8984 · Vol. 11, No. 4 (Nov 2026), pp. 3868–3882
+                JIPI · ISSN 2540-8984 · Vol. 11, No. 4 (Dec 2026), pp. 3868–3882
               </span>
             </div>
 
