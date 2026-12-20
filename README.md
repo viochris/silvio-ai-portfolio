@@ -77,7 +77,7 @@ At a glance:
 | **AI Assistant** | Bilingual (English / Indonesian) RAG assistant orchestrated with **Genkit** and Hugging Face Spaces |
 | **Theme Engine** | **6** global themes (`blue`, `lime`, `purple`, `red`, `amber`, `rose`) persisted in `localStorage` |
 | **AI Search Readiness** | Dedicated `public/llms.txt`, `public/llms-full.txt`, dynamic `sitemap.ts`, and AI-crawler-friendly `robots.ts` |
-| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.19` |
+| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.20` |
 
 ---
 
@@ -134,7 +134,7 @@ At a glance:
 
 ### 4. Interactive Shell, Bootloader & Global Theme Engine
 
-* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.19`.
+* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.20`.
 * **Global Vibe Theme System (`NavigationContext.tsx`)**: Instant theme switching across **Neural Blue**, **Cyber Lime**, **Synth Purple**, **Volcanic Red**, **Amber Circuit**, and **Neon Rose** stored in `localStorage`.
 * **Skill Radar & Role Profiles (`/skills`)**: Custom SVG Radar Chart paired with domain proficiency bars and role-fit selectors.
 * **Command Palette & Terminal Modal**: Keyboard search/navigation (`Ctrl K` / `CommandPalette.tsx`) and interactive CLI exploration (`TerminalModal.tsx`).
@@ -328,7 +328,7 @@ silvio-ai-portfolio/
 │   ├── components/                # Feature & UI components
 │   │   ├── ui/                    # Shadcn UI primitives
 │   │   ├── AllCredentialsPage.tsx # 3-tab hub, 2-row filters, nested DINACOM verification
-│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.19)
+│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.20)
 │   │   ├── Chatbot.tsx            # Bilingual AI assistant UI
 │   │   ├── CommandPalette.tsx     # Ctrl+K command palette
 │   │   ├── DateFilterPopover.tsx  # Shared non-modal Year & Month calendar picker
