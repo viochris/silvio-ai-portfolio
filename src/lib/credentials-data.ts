@@ -483,10 +483,10 @@ export const experienceAndEvents: Credential[] = [
     summary:
       "Served as Staff of the Data Analyst Division at Dian Nuswantoro Computer Club (DNCC), a student activity unit at Dian Nuswantoro University dedicated to advancing practical IT skills across data, software, and research divisions.",
     subActivity: {
-      badge: "Event Committee",
+      badge: "Event Division Committee",
       title: "DINACOM Competition 2025 (DINUSFEST 2025)",
       period: "Jan 18 - Feb 14, 2025",
-      desc: "Served on the organizing committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
+      desc: "Served on the Event Division organizing committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
       verifyLink: "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
     },
   },

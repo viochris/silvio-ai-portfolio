@@ -77,7 +77,7 @@ At a glance:
 | **AI Assistant** | Bilingual (English / Indonesian) RAG assistant orchestrated with **Genkit** and Hugging Face Spaces |
 | **Theme Engine** | **6** global themes (`blue`, `lime`, `purple`, `red`, `amber`, `rose`) persisted in `localStorage` |
 | **AI Search Readiness** | Dedicated `public/llms.txt`, `public/llms-full.txt`, dynamic `sitemap.ts`, and AI-crawler-friendly `robots.ts` |
-| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.20` |
+| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.23` |
 
 ---
 
@@ -123,7 +123,7 @@ At a glance:
 ### 2. Experience & Mentorship Timeline (`/about`)
 
 * **iCodeWave Community (`iOS Developer Intern`, `March 2 - June 30, 2026`)**: Details the guided study group and mentorship program on the iOS Developer pathway at iCodeWave Community (a Dian Nuswantoro University developer community and learning platform), highlighting collaboration on **SpendSense** (an iOS personal finance prototype) and serving on the organizing committee for the **Mini Academy Series Batch 2** community session, with links to both `edulab.icodewave.web.id` and the Google Drive completion certificate.
-* **Dian Nuswantoro Computer Club / DNCC (`Staff of Data Analyst Division`, `Jul 2024 - Aug 2025`)**: Highlights data science work programs, Python preprocessing and visualization, and weekly analytics discussions, with a nested **Event Committee** box for **DINACOM Competition 2025 (DINUSFEST 2025)** (`Jan 18 - Feb 14, 2025`, theme `"Together We Can Achieve The Extraordinary"`) and its dedicated committee certificate.
+* **Dian Nuswantoro Computer Club / DNCC (`Staff of Data Analyst Division`, `Jul 2024 - Aug 2025`)**: Highlights data science work programs, Python preprocessing and visualization, and weekly analytics discussions, with a nested **Event Division Committee** box for **DINACOM Competition 2025 (DINUSFEST 2025)** (`Jan 18 - Feb 14, 2025`, theme `"Together We Can Achieve The Extraordinary"`) and its dedicated committee certificate.
 * **Education Roadmap Activities**: Clean bullet list under the Dian Nuswantoro University card listing **DNCC (`Jul 2024 - Aug 2025`)** and **SEMNASTI 2026 Participant (`HMTI UDINUS`, `Nov 28, 2026`)**.
 
 ### 3. Featured Projects & Full Repository Explorer (`/projects` & `/repository`)
@@ -134,7 +134,7 @@ At a glance:
 
 ### 4. Interactive Shell, Bootloader & Global Theme Engine
 
-* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.20`.
+* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.23`.
 * **Global Vibe Theme System (`NavigationContext.tsx`)**: Instant theme switching across **Neural Blue**, **Cyber Lime**, **Synth Purple**, **Volcanic Red**, **Amber Circuit**, and **Neon Rose** stored in `localStorage`.
 * **Skill Radar & Role Profiles (`/skills`)**: Custom SVG Radar Chart paired with domain proficiency bars and role-fit selectors.
 * **Command Palette & Terminal Modal**: Keyboard search/navigation (`Ctrl K` / `CommandPalette.tsx`) and interactive CLI exploration (`TerminalModal.tsx`).
@@ -276,7 +276,7 @@ sequenceDiagram
 | **iOS Developer Internship** | iCodeWave Community | Internship | Mar 2 - Jun 30, 2026 | [Certificate](https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing) |
 | **SEMNASTI 2026: Techvolution - Building Smart Ecosystems with IoT and AI Innovation** | HMTI UDINUS | Seminar | Nov 28, 2026 | [Certificate (No. 236)](https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view) |
 | **Staff of Data Analyst Division** | Dian Nuswantoro Computer Club (DNCC) | Organization | Jul 2024 - Aug 2025 | Nested DINACOM proof below |
-| **DINACOM Competition 2025 (DINUSFEST 2025)** | Dian Nuswantoro University | Event Committee | Jan 18 - Feb 14, 2025 | [Certificate](https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing) |
+| **DINACOM Competition 2025 (DINUSFEST 2025)** | Dian Nuswantoro University | Event Division Committee | Jan 18 - Feb 14, 2025 | [Certificate](https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing) |
 | **StuntiFy - Toddler Stunting Detection Application** | Registered Intellectual Property | Copyright (`001072491`) | Dec 2025 | [Copyright Certificate](https://drive.google.com/file/d/1Zsa2xKClU8iNys6snr1Kuuk8nJT2i_wn/view?usp=sharing) |
 
 ---
@@ -328,7 +328,7 @@ silvio-ai-portfolio/
 │   ├── components/                # Feature & UI components
 │   │   ├── ui/                    # Shadcn UI primitives
 │   │   ├── AllCredentialsPage.tsx # 3-tab hub, 2-row filters, nested DINACOM verification
-│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.20)
+│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.23)
 │   │   ├── Chatbot.tsx            # Bilingual AI assistant UI
 │   │   ├── CommandPalette.tsx     # Ctrl+K command palette
 │   │   ├── DateFilterPopover.tsx  # Shared non-modal Year & Month calendar picker

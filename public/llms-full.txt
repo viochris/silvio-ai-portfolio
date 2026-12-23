@@ -134,6 +134,6 @@
    - Certificate: `https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view`
 3. **Staff of Data Analyst Division** - **Dian Nuswantoro Computer Club (DNCC)** (`Organization`, Jul 2024 - Aug 2025)
    - Contributed to Data Science and Analytics work programs, Python data cleaning, preprocessing, and visualization, and weekly analytics discussions.
-   - **Sub-Activity (Event Committee)**: DINACOM Competition 2025 (DINUSFEST 2025, Jan 18 - Feb 14, 2025), theme "Together We Can Achieve The Extraordinary".
+   - **Sub-Activity (Event Division Committee)**: DINACOM Competition 2025 (DINUSFEST 2025, Jan 18 - Feb 14, 2025), theme "Together We Can Achieve The Extraordinary".
    - Committee Certificate: `https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing`
 
