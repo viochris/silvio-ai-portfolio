@@ -1008,11 +1008,9 @@ export default function SkillsPage() {
                       <li key={sub.title} className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
                         <div className="space-y-1">
-                          <div>
-                            <span className="font-semibold text-white">{sub.title}</span>{' '}
-                            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                              ({sub.badge}, {sub.period})
-                            </span>
+                          <div className="font-semibold text-white">{sub.title}</div>
+                          <div className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                            ({sub.badge}, {sub.period})
                           </div>
                           <p className="text-xs text-zinc-400 leading-relaxed">
                             {sub.desc}
