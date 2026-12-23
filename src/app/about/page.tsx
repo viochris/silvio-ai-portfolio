@@ -212,13 +212,13 @@ const experienceData: {
   summary: string;
   highlights: string[];
   certificateUrl?: string;
-  subActivity?: {
+  subActivities?: {
     badge: string;
     title: string;
     period: string;
     desc: string;
-    certificateUrl: string;
-  };
+    certificateUrl?: string;
+  }[];
 }[] = [
   {
     role: "iOS Developer Intern",
@@ -247,17 +247,29 @@ const experienceData: {
       "Contributed to the execution of the division's work programs related to Data Science and Analytics",
       "Collaborated with team members to explore Data Science concepts, including Data Cleaning, Preprocessing, and Visualization using Python",
       "Actively participated in weekly routines and discussions to enhance understanding of data-driven problem solving",
-      "Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics)",
-      "Handled Public Relations and Media Partnerships for Techverse 2025 (Jun 2025), a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University",
     ],
-    subActivity: {
-      badge: "Event Division Committee",
-      title: "DINACOM Competition 2025 (DINUSFEST 2025)",
-      period: "Jan 18 - Feb 14, 2025",
-      desc: "Served on the Event Division Committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
-      certificateUrl:
-        "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
-    },
+    subActivities: [
+      {
+        badge: "Data Division Mentor",
+        title: "BTNG (Basic Training for Next Generation)",
+        period: "4 Sessions",
+        desc: "Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics).",
+      },
+      {
+        badge: "Event Division Committee",
+        title: "DINACOM Competition 2025 (DINUSFEST 2025)",
+        period: "Jan 18 - Feb 14, 2025",
+        desc: "Served on the Event Division Committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
+        certificateUrl:
+          "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
+      },
+      {
+        badge: "PR & Media Partnerships",
+        title: "Techverse 2025",
+        period: "Jun 21, 2025",
+        desc: "Handled Public Relations and Media Partnerships for Techverse 2025, a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University.",
+      },
+    ],
   },
 ];
 
@@ -607,34 +619,43 @@ LINKS & CONTACT:
                       ))}
                     </ul>
 
-                    {exp.subActivity && (
-                      <div className="mt-4 p-4 rounded-xl bg-background/60 border border-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                        <div className="space-y-1.5 min-w-0">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
-                              {exp.subActivity.badge}
-                            </span>
-                            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                              {exp.subActivity.period}
-                            </span>
+                    {exp.subActivities && exp.subActivities.length > 0 && (
+                      <div className="mt-4 space-y-3">
+                        {exp.subActivities.map((sub) => (
+                          <div
+                            key={sub.title}
+                            className="p-4 rounded-xl bg-background/60 border border-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                          >
+                            <div className="space-y-1.5 min-w-0">
+                              <div className="flex flex-wrap items-center gap-2">
+                                <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
+                                  {sub.badge}
+                                </span>
+                                <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                                  {sub.period}
+                                </span>
+                              </div>
+                              <div className="text-sm sm:text-base font-headline font-bold text-white">
+                                {sub.title}
+                              </div>
+                              <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                {sub.desc}
+                              </p>
+                            </div>
+                            {sub.certificateUrl && (
+                              <Button
+                                variant="outline"
+                                className="h-10 px-4 rounded-xl border-primary/35 bg-primary/10 hover:bg-primary/20 text-primary font-headline font-bold uppercase tracking-wider text-[11px] shrink-0 gap-2 self-start sm:self-center"
+                                asChild
+                              >
+                                <a href={sub.certificateUrl} target="_blank" rel="noopener noreferrer">
+                                  <span>View Certificate</span>
+                                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                                </a>
+                              </Button>
+                            )}
                           </div>
-                          <div className="text-sm sm:text-base font-headline font-bold text-white">
-                            {exp.subActivity.title}
-                          </div>
-                          <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                            {exp.subActivity.desc}
-                          </p>
-                        </div>
-                        <Button
-                          variant="outline"
-                          className="h-10 px-4 rounded-xl border-primary/35 bg-primary/10 hover:bg-primary/20 text-primary font-headline font-bold uppercase tracking-wider text-[11px] shrink-0 gap-2 self-start sm:self-center"
-                          asChild
-                        >
-                          <a href={exp.subActivity.certificateUrl} target="_blank" rel="noopener noreferrer">
-                            <span>View Certificate</span>
-                            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                          </a>
-                        </Button>
+                        ))}
                       </div>
                     )}
                   </div>

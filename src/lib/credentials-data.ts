@@ -1,5 +1,13 @@
 export type CredentialCategory = 'Internship' | 'Seminar' | 'Organization';
 
+export interface SubActivity {
+  badge: string;
+  title: string;
+  period: string;
+  desc: string;
+  verifyLink?: string;
+}
+
 export interface Credential {
   id: number;
   title: string;
@@ -10,13 +18,7 @@ export interface Credential {
   validUntil?: string;
   summary?: string;
   highlights?: string[];
-  subActivity?: {
-    badge: string;
-    title: string;
-    period: string;
-    desc: string;
-    verifyLink?: string;
-  };
+  subActivities?: SubActivity[];
 }
 
 export interface IntellectualPropertyRecord {
@@ -482,16 +484,26 @@ export const experienceAndEvents: Credential[] = [
     date: "Jul 2024 - Aug 2025",
     summary:
       "Served as Staff of the Data Analyst Division at Dian Nuswantoro Computer Club (DNCC), a student activity unit at Dian Nuswantoro University dedicated to advancing practical IT skills across data, software, and research divisions.",
-    highlights: [
-      "Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics)",
-      "Handled Public Relations and Media Partnerships for Techverse 2025 (Jun 2025), a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University",
+    subActivities: [
+      {
+        badge: "Data Division Mentor",
+        title: "BTNG (Basic Training for Next Generation)",
+        period: "4 Sessions",
+        desc: "Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics).",
+      },
+      {
+        badge: "Event Division Committee",
+        title: "DINACOM Competition 2025 (DINUSFEST 2025)",
+        period: "Jan 18 - Feb 14, 2025",
+        desc: "Served on the Event Division Committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
+        verifyLink: "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
+      },
+      {
+        badge: "PR & Media Partnerships",
+        title: "Techverse 2025",
+        period: "Jun 21, 2025",
+        desc: "Handled Public Relations and Media Partnerships for Techverse 2025, a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University.",
+      },
     ],
-    subActivity: {
-      badge: "Event Division Committee",
-      title: "DINACOM Competition 2025 (DINUSFEST 2025)",
-      period: "Jan 18 - Feb 14, 2025",
-      desc: "Served on the Event Division Committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
-      verifyLink: "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
-    },
   },
 ];

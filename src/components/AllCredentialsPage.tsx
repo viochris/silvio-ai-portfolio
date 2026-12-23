@@ -111,7 +111,7 @@ export const AllCredentialsPage: React.FC<AllCredentialsPageProps> = ({
 
       const hasProof = Boolean(
         (item.verifyLink && item.verifyLink.trim().length > 0) ||
-          (item.subActivity?.verifyLink && item.subActivity.verifyLink.trim().length > 0)
+          item.subActivities?.some((sub) => Boolean(sub.verifyLink && sub.verifyLink.trim().length > 0))
       );
       const matchesProof =
         activeProof === 'All' ||
@@ -486,39 +486,43 @@ export const AllCredentialsPage: React.FC<AllCredentialsPageProps> = ({
                   </div>
                 )}
 
-                {item.subActivity && (
-                  <div className="p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-2 mt-auto">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
-                        {item.subActivity.badge}
-                      </span>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                        {item.subActivity.period}
-                      </span>
-                    </div>
-                    <div className="text-sm font-headline font-bold text-white">
-                      {item.subActivity.title}
-                    </div>
-                    <p className="text-xs text-zinc-400 leading-relaxed">
-                      {item.subActivity.desc}
-                    </p>
-                    {item.subActivity.verifyLink && (
-                      <div className="pt-2 border-t border-border/50 flex justify-end">
-                        <a
-                          href={item.subActivity.verifyLink}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary hover:text-primary/80 transition-colors py-1"
-                        >
-                          <span>Verify Credential</span>
-                          <ExternalLink size={13} aria-hidden="true" />
-                        </a>
+                {item.subActivities && item.subActivities.length > 0 && (
+                  <div className="space-y-3 mt-auto">
+                    {item.subActivities.map((sub) => (
+                      <div key={sub.title} className="p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-2">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
+                            {sub.badge}
+                          </span>
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                            {sub.period}
+                          </span>
+                        </div>
+                        <div className="text-sm font-headline font-bold text-white">
+                          {sub.title}
+                        </div>
+                        <p className="text-xs text-zinc-400 leading-relaxed">
+                          {sub.desc}
+                        </p>
+                        {sub.verifyLink && (
+                          <div className="pt-2 border-t border-border/50 flex justify-end">
+                            <a
+                              href={sub.verifyLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary hover:text-primary/80 transition-colors py-1"
+                            >
+                              <span>Verify Credential</span>
+                              <ExternalLink size={13} aria-hidden="true" />
+                            </a>
+                          </div>
+                        )}
                       </div>
-                    )}
+                    ))}
                   </div>
                 )}
 
-                {(!item.subActivity || item.verifyLink) && (
+                {(!item.subActivities?.length || item.verifyLink) && (
                   <div className="pt-3 border-t border-border/50 flex justify-end mt-auto">
                     {item.verifyLink ? (
                       <a

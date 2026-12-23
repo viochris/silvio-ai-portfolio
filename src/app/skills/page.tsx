@@ -1002,22 +1002,26 @@ export default function SkillsPage() {
                     )}
                   </div>
                 )}
-                {item.subActivity && (
-                  <div className="mt-4 p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-1.5">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
-                        {item.subActivity.badge}
-                      </span>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                        {item.subActivity.period}
-                      </span>
-                    </div>
-                    <div className="text-sm font-headline font-bold text-white">
-                      {item.subActivity.title}
-                    </div>
-                    <p className="text-xs text-zinc-400 leading-relaxed">
-                      {item.subActivity.desc}
-                    </p>
+                {item.subActivities && item.subActivities.length > 0 && (
+                  <div className="mt-4 space-y-3">
+                    {item.subActivities.map((sub) => (
+                      <div key={sub.title} className="p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-1.5">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
+                            {sub.badge}
+                          </span>
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                            {sub.period}
+                          </span>
+                        </div>
+                        <div className="text-sm font-headline font-bold text-white">
+                          {sub.title}
+                        </div>
+                        <p className="text-xs text-zinc-400 leading-relaxed">
+                          {sub.desc}
+                        </p>
+                      </div>
+                    ))}
                   </div>
                 )}
               </div>
