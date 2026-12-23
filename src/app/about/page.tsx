@@ -247,12 +247,14 @@ const experienceData: {
       "Contributed to the execution of the division's work programs related to Data Science and Analytics",
       "Collaborated with team members to explore Data Science concepts, including Data Cleaning, Preprocessing, and Visualization using Python",
       "Actively participated in weekly routines and discussions to enhance understanding of data-driven problem solving",
+      "Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics)",
+      "Handled Public Relations and Media Partnerships for Techverse 2025 (Jun 2025), a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University",
     ],
     subActivity: {
       badge: "Event Division Committee",
       title: "DINACOM Competition 2025 (DINUSFEST 2025)",
       period: "Jan 18 - Feb 14, 2025",
-      desc: "Served on the Event Division organizing committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
+      desc: "Served on the Event Division Committee for DINACOM Competition 2025 under the theme 'Together We Can Achieve The Extraordinary', part of the national-level DINUSFEST 2025 event for high school and vocational students hosted at Dian Nuswantoro University, Semarang.",
       certificateUrl:
         "https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing",
     },

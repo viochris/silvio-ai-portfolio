@@ -134,6 +134,8 @@
    - Certificate: `https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view`
 3. **Staff of Data Analyst Division** - **Dian Nuswantoro Computer Club (DNCC)** (`Organization`, Jul 2024 - Aug 2025)
    - Contributed to Data Science and Analytics work programs, Python data cleaning, preprocessing, and visualization, and weekly analytics discussions.
+   - Taught beginner participants in the Data division of DNCC's BTNG program across 4 sessions covering basic data exploration, Exploratory Data Analysis (EDA), and Machine Learning fundamentals (model training, prediction, and evaluation metrics).
+   - Handled Public Relations and Media Partnerships for Techverse 2025 (Jun 2025), a DNCC startup workshop and case-study pitching event at Dian Nuswantoro University.
    - **Sub-Activity (Event Division Committee)**: DINACOM Competition 2025 (DINUSFEST 2025, Jan 18 - Feb 14, 2025), theme "Together We Can Achieve The Extraordinary".
    - Committee Certificate: `https://drive.google.com/file/d/1zk1m3CINQscU4X6OKoKXk-6i9UBxg4uo/view?usp=sharing`
 
