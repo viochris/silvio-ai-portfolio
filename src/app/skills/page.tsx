@@ -1003,26 +1003,35 @@ export default function SkillsPage() {
                   </div>
                 )}
                 {item.subActivities && item.subActivities.length > 0 && (
-                  <div className="mt-4 space-y-3">
+                  <ul className="mt-4 space-y-2.5 text-xs sm:text-sm text-zinc-400">
                     {item.subActivities.map((sub) => (
-                      <div key={sub.title} className="p-3.5 rounded-xl bg-background/60 border border-border/70 space-y-1.5">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-flex items-center rounded-md border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-bold uppercase text-amber-300 tracking-wider">
-                            {sub.badge}
-                          </span>
-                          <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                            {sub.period}
-                          </span>
+                      <li key={sub.title} className="flex items-start gap-2.5">
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" aria-hidden="true" />
+                        <div className="space-y-1">
+                          <div>
+                            <span className="font-semibold text-white">{sub.title}</span>{' '}
+                            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                              ({sub.badge}, {sub.period})
+                            </span>
+                          </div>
+                          <p className="text-xs text-zinc-400 leading-relaxed">
+                            {sub.desc}
+                          </p>
+                          {sub.verifyLink && (
+                            <a
+                              href={sub.verifyLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-primary hover:text-primary/80 transition-colors pt-0.5"
+                            >
+                              <span>Verify Credential</span>
+                              <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                            </a>
+                          )}
                         </div>
-                        <div className="text-sm font-headline font-bold text-white">
-                          {sub.title}
-                        </div>
-                        <p className="text-xs text-zinc-400 leading-relaxed">
-                          {sub.desc}
-                        </p>
-                      </div>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 )}
               </div>
             ))}
