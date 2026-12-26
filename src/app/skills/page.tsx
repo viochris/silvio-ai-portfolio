@@ -205,7 +205,7 @@ const roleProfiles = [
       },
       {
         name: "Maternal Health Binary Triage (LIME)",
-        desc: "Peer-reviewed clinical risk screening app powered by class-weighted AdaBoost and per-patient LIME interpretability.",
+        desc: "Peer-reviewed clinical risk screening app (JIPI, Dec 2026) powered by class-weighted AdaBoost and per-patient LIME interpretability.",
         github: "https://github.com/viochris/maternal-health-risk-adaboost-lime",
         demo: "https://maternal-health-risk-2-target-lime.streamlit.app/",
       },

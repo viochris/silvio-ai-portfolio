@@ -310,6 +310,35 @@ export default function RootLayout({
           },
         ],
       },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": `${SITE_URL}/about#journal`,
+        headline: "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME",
+        name: "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME",
+        author: [
+          { "@id": `${SITE_URL}/#person` },
+          { "@type": "Person", name: "Sindhu Rakasiwi" },
+        ],
+        datePublished: "2026-12-01",
+        inLanguage: "id",
+        pagination: "3868-3882",
+        sameAs: "https://doi.org/10.29100/jipi.v11i4.11616",
+        url: "https://doi.org/10.29100/jipi.v11i4.11616",
+        isPartOf: {
+          "@type": "PublicationIssue",
+          issueNumber: "4",
+          datePublished: "2026-12",
+          isPartOf: {
+            "@type": "PublicationVolume",
+            volumeNumber: "11",
+            isPartOf: {
+              "@type": "Periodical",
+              name: "Jurnal Ilmiah Penelitian dan Pembelajaran Informatika (JIPI)",
+              issn: "2540-8984",
+            },
+          },
+        },
+      },
     ],
   };
 

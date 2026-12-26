@@ -1242,7 +1242,7 @@ LINKS & CONTACT:
                 </Badge>
               </div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                JIPI · ISSN 2540-8984 · Vol. 11, No. 4 (Dec 2026), pp. 3868–3882
+                JIPI · ISSN 2540-8984 · Vol. 11, No. 4 (Dec 2026), pp. 3868-3882
               </span>
             </div>
 

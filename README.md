@@ -98,7 +98,7 @@ At a glance:
 | Route | Section | Purpose & Key Contents |
 | :--- | :--- | :--- |
 | `/` | Home | Hero section with interactive avatar toggle, live stats (`72` projects, `29+` certifications, `7+` GenAI agents), StuntiFy copyright highlight, and technical domains |
-| `/about` | Profile & Journey | Education roadmap at Dian Nuswantoro University (with bulleted activities), dedicated **Experience & Mentorship** cards, Technical Milestones carousel, focus areas, peer-reviewed JIPI journal entry, and GitHub commit chart |
+| `/about` | Profile & Journey | Education roadmap at Dian Nuswantoro University (with bulleted activities), dedicated **Experience & Mentorship** cards, Technical Milestones carousel, focus areas, peer-reviewed JIPI journal entry (`Dec 2026`), and GitHub commit chart |
 | `/skills` | Capabilities & Archive | Interactive role-fit profiles, custom SVG Skill Radar chart, proficiency breakdown, preview sections for **Certifications**, **Course Badges**, and **Experience & Events**, plus full **Verified Credentials** hub |
 | `/projects` | Featured Case Studies | 6 flagship builds with GitHub creation dates, architecture pipelines, known limitations dialogs, interactive **RAG Architecture Comparison**, and StuntiFy IP spotlight |
 | `/repository` | All Projects Explorer | Complete catalog of **72 projects** with title search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-tag filters, side-by-side comparison (up to 3 projects), GitHub creation dates, and **Year & Month** calendar filter |
@@ -167,7 +167,7 @@ flowchart TD
 
 Silvio.AI is configured for both classic search engines and modern AI answer engines (GEO / LLM crawlers):
 
-* **`public/llms.txt` & `public/llms-full.txt`**: Machine-readable portfolio summaries containing canonical page links, the full 72-project catalog, peer-reviewed JIPI journal metadata, and all **57** verified credentials (including `iCodeWave Community`, `DNCC`, `DINACOM 2025`, `SEMNASTI 2026`, and `StuntiFy Copyright 001072491`).
+* **`public/llms.txt` & `public/llms-full.txt`**: Machine-readable portfolio summaries containing canonical page links, the full 72-project catalog, peer-reviewed JIPI journal metadata (`Dec 2026`), and all **57** verified credentials (including `iCodeWave Community`, `DNCC`, `DINACOM 2025`, `SEMNASTI 2026`, and `StuntiFy Copyright 001072491`).
 * **`src/app/robots.ts`**: Explicitly allows `Googlebot`, `Bingbot`, `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `anthropic-ai`, `Google-Extended`, `Applebot-Extended`, and `Meta-ExternalAgent`.
 * **`src/app/sitemap.ts`**: Lists all 6 canonical routes plus `/llms.txt` and `/llms-full.txt`.
 * **Per-route metadata layouts**: Synchronized titles, descriptions, canonical URLs, Open Graph tags, and Twitter Card metadata across `layout.tsx`, `about/layout.tsx`, `skills/layout.tsx` (`57 verified credentials`), `projects/layout.tsx` (all `6` featured projects), `repository/layout.tsx` (`72` projects), and `contact/layout.tsx`.
@@ -269,10 +269,11 @@ sequenceDiagram
 | **Analytics** | 2 | | **Live Demos / APIs / Kaggle** | **42** |
 | **Fun** | 2 | | **With Proof Badges** | **4** |
 
-### Verified Experience, Events & IP Summary
+### Verified Publications, Experience, Events & IP Summary
 
 | Entry | Organization / Issuer | Category | Period / Date | Proof |
 | :--- | :--- | :--- | :--- | :--- |
+| **Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME** | JIPI (ISSN 2540-8984, Vol. 11, No. 4) | Peer-Reviewed Journal (First Author) | Dec 2026 | [DOI: 10.29100/jipi.v11i4.11616](https://doi.org/10.29100/jipi.v11i4.11616) |
 | **iOS Developer Internship** | iCodeWave Community | Internship | Mar 2 - Jun 30, 2026 | [Certificate](https://drive.google.com/file/d/1AMKaqvlL1V95q14I7tzRHWwYb6Kxm2Xb/view?usp=sharing) |
 | **SEMNASTI 2026: Techvolution - Building Smart Ecosystems with IoT and AI Innovation** | HMTI UDINUS | Seminar | Nov 28, 2026 | [Certificate (No. 236)](https://drive.google.com/file/d/1jAIxrd-S_ykybC3PbhFK0K3dxHAQ2iIH/view) |
 | **Staff of Data Analyst Division** | Dian Nuswantoro Computer Club (DNCC) | Organization | Jul 2024 - Aug 2025 | Nested DINACOM proof below |
