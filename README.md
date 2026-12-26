@@ -101,7 +101,7 @@ At a glance:
 | `/about` | Profile & Journey | Education roadmap at Dian Nuswantoro University (with bulleted activities), dedicated **Experience & Mentorship** cards, Technical Milestones carousel, focus areas, peer-reviewed JIPI journal entry, and GitHub commit chart |
 | `/skills` | Capabilities & Archive | Interactive role-fit profiles, custom SVG Skill Radar chart, proficiency breakdown, preview sections for **Certifications**, **Course Badges**, and **Experience & Events**, plus full **Verified Credentials** hub |
 | `/projects` | Featured Case Studies | 6 flagship builds with GitHub creation dates, architecture pipelines, known limitations dialogs, interactive **RAG Architecture Comparison**, and StuntiFy IP spotlight |
-| `/repository` | All Projects Explorer | Complete catalog of **72 projects** with keyword search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-tag filters, side-by-side comparison (up to 3 projects), GitHub creation dates, and **Year & Month** calendar filter |
+| `/repository` | All Projects Explorer | Complete catalog of **72 projects** with title search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-tag filters, side-by-side comparison (up to 3 projects), GitHub creation dates, and **Year & Month** calendar filter |
 | `/contact` | Inquiries & FAQ | Validated contact form backed by Firebase Firestore (`contactMessages`), availability FAQ, WIB/UTC+7 timezone details, and direct social/email channels |
 
 ---
@@ -130,7 +130,7 @@ At a glance:
 
 * **6 Featured Case Studies (`/projects`)**: **InsightSQL (LangGraph Engine)**, **SpendSense (Financial AI)**, **Resume Scanner API**, **InsightData (AI Analyst)**, **Auto-README Generator (CrewAI)**, and **Botanica AI (Plant Care Companion)** with verified GitHub creation dates (`Jan 2026` to `Nov 2026`), architecture pipelines, and explicit **Known Limitations & Trade-offs**.
 * **Interactive RAG Architecture Comparison (`/projects`)**: Compare **Vector RAG** (ChromaDB Cloud), **Graph RAG** (Neo4j), and **Hybrid RAG** (Reciprocal Rank Fusion) across storage, retrieval mechanics, token counts, and estimated costs.
-* **Full Repository Explorer (`/repository`)**: Browse all **72** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **70** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes keyword search, category pills, impact dropdown, **Live Demo Only** toggle (`42` live demos / API docs / Kaggle links), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
+* **Full Repository Explorer (`/repository`)**: Browse all **72** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **70** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes title search, category pills, impact dropdown, **Live Demo Only** toggle (`42` live demos / API docs / Kaggle links), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
 
 ### 4. Interactive Shell, Bootloader & Global Theme Engine
 

@@ -94,10 +94,7 @@ export default function RepositoryPage() {
   const filteredRepos = useMemo(() => {
     return repos.filter((repo) => {
       const q = search.toLowerCase();
-      const matchesSearch =
-        repo.name.toLowerCase().includes(q) ||
-        repo.desc.toLowerCase().includes(q) ||
-        repo.tech.toLowerCase().includes(q);
+      const matchesSearch = repo.name.toLowerCase().includes(q);
       const matchesCategory = activeCategory === "All" || repo.type === activeCategory;
       const matchesImpact = activeImpact === "All" || repo.impact === activeImpact;
       const matchesDate = matchesDateFilter(repo.date, activeYear, activeMonth);
@@ -198,7 +195,7 @@ export default function RepositoryPage() {
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-400" aria-hidden="true" />
               <Input
                 id="repo-search"
-                placeholder="Search projects or tech stack..."
+                placeholder="Search projects by title..."
                 className="pl-11 h-12 w-full bg-background border-border rounded-xl focus-visible:ring-primary text-white placeholder:text-zinc-500"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
