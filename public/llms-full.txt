@@ -6,8 +6,8 @@
 - **Name**: Silvio Christian, Joe (also known as Vio / `viochris`)
 - **Title**: Data Scientist & AI Engineer
 - **University**: Dian Nuswantoro University (UDINUS), Semarang, Indonesia
-- **Degree**: Bachelor of Informatics Engineering (Computer Science), 2023-2027
-- **Academic Standing**: Currently in 7th Semester (3.96 / 4.00 Cumulative GPA through 6th Semester)
+- **Degree**: Bachelor of Informatics Engineering (Computer Science), Aug 2023 - Mar 2027 (Expected)
+- **Academic Standing**: Currently in 7th Semester (3.96 / 4.00 Cumulative GPA through 6th Semester, final thesis defense scheduled for Feb - Mar 2027 with expected academic completion in March 2027 prior to formal commencement)
 - **Location**: Semarang, Central Java, Indonesia
 - **Intellectual Property**: Co-creator of **StuntiFy** (toddler stunting detection application, Registered Copyright No. `001072491`, first published December 2025; tested using field data collected while volunteering at a local community health post). Official Certificate: `https://drive.google.com/file/d/1Zsa2xKClU8iNys6snr1Kuuk8nJT2i_wn/view?usp=sharing`
 - **Availability**: Open for Data Science, AI Engineering, ML/NLP Internships, Freelance Projects, and Full-Time Roles.

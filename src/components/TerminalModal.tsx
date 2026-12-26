@@ -185,7 +185,7 @@ export const TerminalModal: React.FC = () => {
         {
           type: 'output',
           text: [
-            'Education : B.Sc. Informatics Engineering, UDINUS (Currently in 7th Semester)',
+            'Education : B.Sc. Informatics Engineering, UDINUS (7th Semester | Expected Completion: Mar 2027)',
             'GPA       : 3.96 / 4.00 (through 6th Semester)',
             'Focus     : Tabular ML, NLP, Vector/Graph/Hybrid RAG, LangGraph & CrewAI Agents, FastAPI MLOps',
             'Location  : Semarang, Central Java, Indonesia (Open to Remote, Hybrid, On-Site)',

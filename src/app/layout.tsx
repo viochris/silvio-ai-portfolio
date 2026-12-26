@@ -192,7 +192,7 @@ export default function RootLayout({
           height: 630,
         },
         description:
-          "Informatics Engineering undergraduate at Dian Nuswantoro University (GPA 3.96/4.00), Data Scientist, and AI Engineer with 72 cataloged projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, FastAPI MLOps, and Vibe Coding.",
+          "Informatics Engineering undergraduate at Dian Nuswantoro University (GPA 3.96/4.00, expected completion March 2027), Data Scientist, and AI Engineer with 72 cataloged projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, FastAPI MLOps, and Vibe Coding.",
         email: "mailto:viochristian12@gmail.com",
         address: {
           "@type": "PostalAddress",

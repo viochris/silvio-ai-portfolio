@@ -97,12 +97,12 @@ const timezones = [
 
 const educationData = [
   {
-    period: "Aug 2023 - Sep 2027",
+    period: "Aug 2023 - Mar 2027 (Expected)",
     degree: "Bachelor of Informatics Engineering",
     institution: "Dian Nuswantoro University (UDINUS)",
     description: (
       <>
-        Status: Currently in 7th Semester.<br />
+        Status: Currently in 7th Semester (Thesis Defense: Feb - Mar 2027 · Expected Completion: Mar 2027, pre-commencement).<br />
         GPA: 3.96/4.00 (Cumulative GPA through 6th Semester).<br />
         Activities:
         <ul className="space-y-1 my-1 ml-1">
@@ -371,7 +371,7 @@ export default function AboutPage() {
   const candidateSummaryText = `CANDIDATE SUMMARY: SILVIO CHRISTIAN, JOE
 Role Focus: Data Scientist, AI & LLM Engineer, NLP & RAG Specialist
 Location: Semarang, Central Java, Indonesia (Open to Remote, Hybrid & On-Site)
-Education: B.Sc. in Informatics Engineering, Dian Nuswantoro University (UDINUS) (2023 - 2027, Currently in 7th Semester)
+Education: B.Sc. in Informatics Engineering, Dian Nuswantoro University (UDINUS) (Aug 2023 - Expected Mar 2027, 7th Semester, Final Thesis Defense Feb - Mar 2027)
 Cumulative GPA: 3.96 / 4.00 (through 6th Semester)
 
 CORE TECHNICAL STACK:

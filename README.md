@@ -63,7 +63,7 @@
 
 ## Overview
 
-**Silvio.AI** is the personal portfolio and living technical archive of **Silvio Christian, Joe**, an Informatics Engineering undergraduate at **Dian Nuswantoro University** in Semarang, Indonesia (cumulative GPA `3.96/4.00` through the 6th semester). The site showcases hands-on work spanning Data Science, Tabular Machine Learning, Natural Language Processing (NLP), Vector, Graph, and Hybrid Retrieval-Augmented Generation (RAG), Autonomous AI Agents, automation workflows, and production backend APIs.
+**Silvio.AI** is the personal portfolio and living technical archive of **Silvio Christian, Joe**, an Informatics Engineering undergraduate at **Dian Nuswantoro University** in Semarang, Indonesia (cumulative GPA `3.96/4.00` through the 6th semester, expected academic completion in `March 2027` with final thesis defense in `Feb - Mar 2027`). The site showcases hands-on work spanning Data Science, Tabular Machine Learning, Natural Language Processing (NLP), Vector, Graph, and Hybrid Retrieval-Augmented Generation (RAG), Autonomous AI Agents, automation workflows, and production backend APIs.
 
 At a glance:
 
