@@ -9,9 +9,9 @@ export interface GitHubStats {
 }
 
 export const GITHUB_FALLBACK_STATS: GitHubStats = {
-  repos: 99,
-  stars: 110,
-  followers: 0,
+  repos: 105,
+  stars: 117,
+  followers: 4,
   topLanguages: 'Python',
   totalCommits: 0,
   fetchedAt: 0,

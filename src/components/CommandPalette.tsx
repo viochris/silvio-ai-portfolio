@@ -137,9 +137,9 @@ export const CommandPalette: React.FC = () => {
       {
         id: 'nav-credentials',
         group: 'Pages',
-        title: 'Verified Certifications & Badges (33)',
-        subtitle: 'Filter credentials by Oracle, IBM, Coursera, Dicoding, and verification status',
-        keywords: 'certifications badges credentials oracle ibm coursera dicoding',
+        title: 'Verified Credentials & Badges (57)',
+        subtitle: 'Filter credentials across Oracle, IBM, Coursera, Dicoding, iCodeWave, HMTI UDINUS & DNCC',
+        keywords: 'certifications badges credentials oracle ibm coursera dicoding icodewave dncc semnasti 57',
         icon: <Award className="w-4 h-4 text-primary" />,
         onSelect: () => {
           setOpen(false);

@@ -306,7 +306,7 @@ const interestData = [
     projects: [
       { name: "InsightSQL (LangGraph)", github: "https://github.com/viochris/InsightSQL-LangGraph-Engine-Web" },
       { name: "SpendSense (Financial AI)", github: "https://github.com/viochris/Streamlit-SpendSense" },
-      { name: "NovaCal AI (Telegram)", github: "https://github.com/viochris/telegram-calendar-ai-bot.git" },
+      { name: "NovaCal AI (Telegram)", github: "https://github.com/viochris/telegram-calendar-ai-bot" },
     ],
   },
   {
@@ -316,8 +316,8 @@ const interestData = [
     details:
       "Designing resilient event-driven and scheduled automations orchestrated with Prefect retries, linking Gemini models directly to Gmail (RFC 2822 threading), Google Calendar, Google Sheets, DuckDuckGo search, and asynchronous python-telegram-bot services.",
     projects: [
-      { name: "Daily Agenda Broadcaster", github: "https://github.com/viochris/auto-daily-scheduler.git" },
-      { name: "NovaMail AI (Autoresponder)", github: "https://github.com/viochris/NovaMail-AI-Autoresponder.git" },
+      { name: "Daily Agenda Broadcaster", github: "https://github.com/viochris/auto-daily-scheduler" },
+      { name: "NovaMail AI (Autoresponder)", github: "https://github.com/viochris/NovaMail-AI-Autoresponder" },
       { name: "Daily AI News Digest", github: "https://github.com/viochris/daily-ai-news-digest" },
     ],
   },
@@ -352,7 +352,7 @@ const interestData = [
     projects: [
       { name: "Resume Scanner API", github: "https://github.com/viochris/resume-scanner-api" },
       { name: "SpendSense (Financial AI)", github: "https://github.com/viochris/Streamlit-SpendSense" },
-      { name: "NovaCal AI (Stateful Telegram)", github: "https://github.com/viochris/telegram-calendar-ai-bot.git" },
+      { name: "NovaCal AI (Stateful Telegram)", github: "https://github.com/viochris/telegram-calendar-ai-bot" },
     ],
   },
 ];

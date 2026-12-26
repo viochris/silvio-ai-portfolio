@@ -27,9 +27,10 @@ export async function GET() {
   };
 
   try {
-    const [userRes, reposRes, commitsRes] = await Promise.all([
+    const [userRes, reposPage1Res, reposPage2Res, commitsRes] = await Promise.all([
       fetch('https://api.github.com/users/viochris', { headers, next: { revalidate: 1800 } }),
-      fetch('https://api.github.com/users/viochris/repos?per_page=100', { headers, next: { revalidate: 1800 } }),
+      fetch('https://api.github.com/users/viochris/repos?per_page=100&page=1', { headers, next: { revalidate: 1800 } }),
+      fetch('https://api.github.com/users/viochris/repos?per_page=100&page=2', { headers, next: { revalidate: 1800 } }),
       fetch('https://api.github.com/search/commits?q=author:viochris', {
         headers: {
           Accept: 'application/vnd.github.cloak-preview+json',
@@ -39,13 +40,20 @@ export async function GET() {
       }),
     ]);
 
-    if (!userRes.ok || !reposRes.ok) {
+    if (!userRes.ok || !reposPage1Res.ok) {
       lastAttemptFailedAt = now;
       return NextResponse.json(cachedLiveStats ?? GITHUB_FALLBACK_STATS);
     }
 
     const userData = (await userRes.json()) as { public_repos?: number; followers?: number };
-    const reposData = (await reposRes.json()) as { stargazers_count?: number; language?: string }[];
+    const page1Data = (await reposPage1Res.json()) as { stargazers_count?: number; language?: string }[];
+    const page2Data = reposPage2Res.ok
+      ? ((await reposPage2Res.json()) as { stargazers_count?: number; language?: string }[])
+      : [];
+    const reposData = [
+      ...(Array.isArray(page1Data) ? page1Data : []),
+      ...(Array.isArray(page2Data) ? page2Data : []),
+    ];
     const commitsData = commitsRes.ok
       ? ((await commitsRes.json()) as { total_count?: number })
       : {};

@@ -130,7 +130,7 @@ At a glance:
 
 * **6 Featured Case Studies (`/projects`)**: **InsightSQL (LangGraph Engine)**, **SpendSense (Financial AI)**, **Resume Scanner API**, **InsightData (AI Analyst)**, **Auto-README Generator (CrewAI)**, and **Botanica AI (Plant Care Companion)** with verified GitHub creation dates (`Jan 2026` to `Nov 2026`), architecture pipelines, and explicit **Known Limitations & Trade-offs**.
 * **Interactive RAG Architecture Comparison (`/projects`)**: Compare **Vector RAG** (ChromaDB Cloud), **Graph RAG** (Neo4j), and **Hybrid RAG** (Reciprocal Rank Fusion) across storage, retrieval mechanics, token counts, and estimated costs.
-* **Full Repository Explorer (`/repository`)**: Browse all **72** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **70** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes keyword search, category pills, impact dropdown, **Live Demo Only** toggle (`40` live demos / Kaggle links), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
+* **Full Repository Explorer (`/repository`)**: Browse all **72** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **70** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes keyword search, category pills, impact dropdown, **Live Demo Only** toggle (`42` live demos / API docs / Kaggle links), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
 
 ### 4. Interactive Shell, Bootloader & Global Theme Engine
 
@@ -266,7 +266,7 @@ sequenceDiagram
 | **Automation** | 15 | | **Production Ready** | 12 |
 | **Vibe Coding** | 12 | | **Automation Pro** | 9 |
 | **Backend** | 6 | | | |
-| **Analytics** | 2 | | **Live Demos / Kaggle** | **40** |
+| **Analytics** | 2 | | **Live Demos / APIs / Kaggle** | **42** |
 | **Fun** | 2 | | **With Proof Badges** | **4** |
 
 ### Verified Experience, Events & IP Summary
@@ -289,7 +289,7 @@ sequenceDiagram
 | **Styling & Themes** | Tailwind CSS, CSS custom properties (6 global vibe themes) |
 | **UI Primitives** | Shadcn UI, Radix UI (`Dialog`, `DropdownMenu`, `Popover`, `Tabs`, `Tooltip`, `Carousel`, `Select`) |
 | **Motion, Icons & Charts** | Framer Motion, Tailwind Animate, Lucide React, Simple Icons, Recharts, custom SVG radar/logos |
-| **AI & Orchestration** | Genkit AI (`defineFlow`, Zod schemas), Google Gemini 2.5 Flash, Hugging Face Spaces (FastAPI / LangGraph) |
+| **AI & Orchestration** | Genkit AI (`defineFlow`, Zod schemas), Google Gemini, Hugging Face Spaces (FastAPI / LangGraph) |
 | **Database & Hosting** | Firebase Firestore (`contactMessages`), Firebase App Hosting config, Vercel |
 
 ---
@@ -417,7 +417,7 @@ The repository deploys directly to **Vercel** (live at [silvio-ai-portfolio.verc
 
 * **Cold-start latency on the AI chatbot:** The Hugging Face Spaces FastAPI backend may pause when idle and take a few seconds to wake on the first request.
 * **No ESLint config checked in:** `npm run lint` invokes interactive `next lint` setup until a flat or `.eslintrc` config is added. Type safety is verified via `npm run typecheck`.
-* **Static Tableau dates:** Two Tableau Public dashboards inside `repos-data.ts` (`Supermarket Sales Dashboard` and `Bike Sales Executive`) do not carry GitHub `date` fields because they are not hosted on GitHub.
+* **Static Tableau dates:** Two Tableau Public dashboards inside `repos-data.ts` (`Supermarket Sales Dashboard` and `Bike Sales Executive Dashboard`) do not carry GitHub `date` fields because they are not hosted on GitHub.
 * **Local-only theme persistence:** Selected vibe themes are stored strictly in `localStorage` on the visitor's browser.
 
 ---
@@ -448,7 +448,7 @@ The repository deploys directly to **Vercel** (live at [silvio-ai-portfolio.verc
 | :--- | :--- |
 | AI chatbot says the engine is waking up or fails briefly | The Hugging Face Spaces free-tier backend sleeps when idle. Wait a few seconds and send the message again. |
 | Filter dropdowns look unstyled or fail to close | Ensure JavaScript is enabled and reload the page so Radix UI portals mount cleanly. |
-| Two Tableau dashboards disappear when filtering by month/year | `Supermarket Sales Dashboard` and `Bike Sales Executive` are hosted on Tableau Public and intentionally have no GitHub `date` field; clear the `Date` filter to view all 72 projects. |
+| Two Tableau dashboards disappear when filtering by month/year | `Supermarket Sales Dashboard` and `Bike Sales Executive Dashboard` are hosted on Tableau Public and intentionally have no GitHub `date` field; clear the `Date` filter to view all 72 projects. |
 | Contact form submission fails locally | Firestore writes require valid Firebase config and network access to the configured project. |
 | Port `9002` is already in use during `npm run dev` | Stop the existing Next.js dev server or pass a different port via `npx next dev -p 9003`. |
 

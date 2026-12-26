@@ -34,8 +34,8 @@ const featuredProjects = [
     title: "InsightSQL (LangGraph Engine)",
     date: "Jan 2026",
     impact: "State-of-the-Art",
-    desc: "AI SQL analyst powered by Gemini 2.5 Flash and LangGraph cyclic reasoning that validates SQLite schemas, executes read-only queries, automatically repairs failed SQL through self-correcting graph loops, and surfaces transparent glass-box traces.",
-    tech: ["LANGGRAPH", "GEMINI 2.5 FLASH", "PYTHON", "SQL"],
+    desc: "AI SQL analyst powered by Gemini 3.5 Flash and LangGraph cyclic reasoning that validates SQLite schemas, executes read-only queries, automatically repairs failed SQL through self-correcting graph loops, and surfaces transparent glass-box traces.",
+    tech: ["LANGGRAPH", "GEMINI 3.5 FLASH", "PYTHON", "SQL"],
     link: "https://github.com/viochris/InsightSQL-LangGraph-Engine-Web",
     demo: "https://insightsql-langgraph-engine-web.streamlit.app/",
     demoLabel: "Live Demo",
@@ -44,7 +44,7 @@ const featuredProjects = [
     pipeline: [
       "Natural Language Query",
       "Schema Inspection Node",
-      "SQL Generation (Gemini 2.5 Flash)",
+      "SQL Generation (Gemini 3.5 Flash)",
       "Execution & Cyclic Error Recovery",
       "Synthesized Answer & Trace",
     ],
@@ -103,8 +103,8 @@ const featuredProjects = [
     title: "InsightData (AI Analyst)",
     date: "Jan 2026",
     impact: "Automation Pro",
-    desc: "ReAct-powered Pandas AI data analyst using Gemini 2.5 Flash to inspect uploaded CSV/Excel files or Google Sheets URLs, automatically clean empty rows and duplicates, run correlation checks, and export downloadable Matplotlib charts.",
-    tech: ["PANDAS AGENT", "GEMINI 2.5 FLASH", "PYTHON", "MATPLOTLIB"],
+    desc: "ReAct-powered Pandas AI data analyst using Gemini 3.5 Flash to inspect uploaded CSV/Excel files or Google Sheets URLs, automatically clean empty rows and duplicates, run correlation checks, and export downloadable Matplotlib charts.",
+    tech: ["PANDAS AGENT", "GEMINI 3.5 FLASH", "PYTHON", "MATPLOTLIB"],
     link: "https://github.com/viochris/insight-data-ai-analyst",
     demo: "https://insight-data-ai-analyst.streamlit.app/",
     demoLabel: "Live Demo",
@@ -185,7 +185,7 @@ const ragArchitectures = [
       "SentenceSplitter (2048 chunk / 200 overlap)",
       "Gemini Embedding-2 Vectorization",
       "ChromaDB Cloud Top-5 Retrieval",
-      "Cross-Encoder Rerank (Top-3) + Gemini 2.5 Flash",
+      "Cross-Encoder Rerank (Top-3) + Gemini 3.5 Flash",
     ],
     metrics: [
       { question: "Q1: Simple Overview", promptTokens: "5,467", completionTokens: "391", totalTokens: "5,858", cost: "$0.002618" },
@@ -212,7 +212,7 @@ const ragArchitectures = [
       "SimpleLLMPathExtractor (15 Triplets/Chunk)",
       "Neo4j Property Graph + Node Embeddings",
       "Dual Graph Lookup (Keywords + Vector Nodes)",
-      "Cross-Encoder Rerank (Top-3) + Gemini 2.5 Flash",
+      "Cross-Encoder Rerank (Top-3) + Gemini 3.5 Flash",
     ],
     metrics: [
       { question: "Q1: Simple Overview", promptTokens: "3,527", completionTokens: "1,432", totalTokens: "4,959", cost: "$0.004638" },
@@ -665,7 +665,7 @@ export default function ProjectsPage() {
                     {activeRag.name}
                   </h3>
                   <Badge className="bg-primary text-primary-foreground font-bold uppercase text-[10px] tracking-wider border-none">
-                    Model: gemini-2.5-flash
+                    Model: gemini-3.5-flash
                   </Badge>
                   <Badge variant="outline" className="text-[10px] uppercase font-bold tracking-wider border-primary/30 text-primary">
                     Reranker: ms-marco-MiniLM-L-2-v2

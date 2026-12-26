@@ -40,8 +40,8 @@
 15. **Chat with Vio (Portfolio AI)** (`https://github.com/viochris/personal-ai-assistant`, Live Demo: `https://vio-personal-ai-assistant.streamlit.app/`) - Personalized RAG assistant that answers questions from professional profile data.
 16. **DocuTalk-AI (Smart RAG)** (`https://github.com/viochris/DocuTalk-AI`, Live Demo: `https://docutalk-ai-rag.streamlit.app/`) - Document assistant using ReAct agents to choose between local retrieval or web search.
 17. **DocuFlow-AI (Fast RAG)** (`https://github.com/viochris/DocuFlow-AI`, Live Demo: `https://docuflow-ai-rag.streamlit.app/`) - Fast RAG pipeline using ConversationalRetrievalChain for rapid document QA.
-18. **DocuChat AI (Long Context)** (`https://github.com/viochris/Gemini-Long-Context-Chat`) - Analyzes full PDF documents without chunking using Gemini 2.5 Flash long-context windows.
-19. **AI Recipe Generator** (`https://github.com/viochris/ai-recipe-generator`, Live Demo: `https://ai-recipe-generator-6fajjxbnjpb2dcnqjvvvvy.streamlit.app/`) - Cooking assistant that detects ingredients from photos and generates step-by-step recipes.
+18. **DocuChat AI (Long Context)** (`https://github.com/viochris/DocuChat-AI`, Live Demo: `https://gemini-long-context-chat-app.streamlit.app/`) - Chunk-free full-context document analyzer leveraging Gemini 3.5 Flash's 1M-token context window via the google-genai SDK to ingest entire PDF, TXT, and Markdown files without vector databases, with input token monitoring and EN/ID language enforcement.
+19. **AI Recipe Generator** (`https://github.com/viochris/ai-recipe-generator`, Live Demo: `https://ai-recipe-generator-ai.streamlit.app/`) - Two-phase multimodal cooking assistant using Gemini 3.5 Flash Vision to extract editable ingredient lists from photos and a LangChain ReAct agent with DuckDuckGo search to generate downloadable recipes.
 
 ### B. Backend & Deployment / MLOps (6 Projects)
 20. **Maternal Health Risk API** (`https://github.com/viochris/Maternal-Health-Risk-API`) - Containerized clinical REST API serving real-time maternal risk classification (Low, Mid, High) and instance-level LIME feature explanations from 6 vital signs.
@@ -91,13 +91,13 @@
 58. **Bike Sales Executive Dashboard** (`https://public.tableau.com/views/BikeSalesDashboard_17081369078430/Dashboard1`)
 
 ### F. Vibe Coding Full-Stack & Frontend Projects (12 Projects)
-59. **ForeverCard (Anniversary Experience)** (`https://github.com/viochris/forevercard-anniversary`, Live Demo: `https://forevercard-anniversary.vercel.app/`)
-60. **WishBox (Interactive Birthday Card)** (`https://github.com/viochris/wishbox-birthday-card`, Live Demo: `https://wishbox-birthday-card.vercel.app/`)
-61. **LinkNest (Full-Stack Link-in-Bio)** (`https://github.com/viochris/linknest-link-in-bio`, Live Demo: `https://linknest-link-in-bio.vercel.app/`)
-62. **AutoVista Motors (Dealership Showcase)** (`https://github.com/viochris/autovista-car-dealership`, Live Demo: `https://autovista-car-dealership.vercel.app/`)
-63. **Hanami (Japan Destination Showcase)** (`https://github.com/viochris/hanami-japan-showcase`, Live Demo: `https://hanami-japan-showcase.vercel.app/`)
-64. **Skycast (Ambient Weather Dashboard)** (`https://github.com/viochris/skycast-weather-dashboard`, Live Demo: `https://skycast-weather-dashboard-one.vercel.app/`)
-65. **Botanica AI (Plant Care Companion)** (`https://github.com/viochris/botanica-ai`, Live Demo: `https://botanica-ai-mu.vercel.app/`)
+59. **ForeverCard (Anniversary Experience)** (`https://github.com/viochris/forevercard-anniversary`, Live Demo: `https://forevercard-anniversary.vercel.app/`) - Five-screen interactive 1-year anniversary card featuring a cursor-dodging 'No' button, polaroid relationship-timeline gallery, live camera selfie capture with filters, love quiz, synthesized Web Audio music, and PNG collage/letter export.
+60. **WishBox (Interactive Birthday Card)** (`https://github.com/viochris/wishbox-birthday-card`, Live Demo: `https://wishbox-birthday-card.vercel.app/`) - Four-screen interactive birthday celebration card featuring real microphone breath detection to blow out the candle, animated gift box unwrapping, synthesized Web Audio music, Web Speech read-aloud letter narration, and URL personalization.
+61. **LinkNest (Full-Stack Link-in-Bio)** (`https://github.com/viochris/linknest-link-in-bio`, Live Demo: `https://linknest-link-in-bio.vercel.app/`) - Supabase-backed link-in-bio platform with RLS, Google Search grounded Discover tab, Recharts click analytics, QR Code Studio, and Gemini AI copywriting.
+62. **AutoVista Motors (Dealership Showcase)** (`https://github.com/viochris/autovista-car-dealership`, Live Demo: `https://autovista-car-dealership.vercel.app/`) - Seven-page, 24-vehicle automotive dealership showcase with multi-criteria inventory filtering, side-by-side vehicle spec comparison, and financing calculator.
+63. **Hanami (Japan Destination Showcase)** (`https://github.com/viochris/hanami-japan-showcase`, Live Demo: `https://hanami-japan-showcase.vercel.app/`) - Seven-page, 16-destination Japan travel journal featuring four seasonal themes, interactive regional Leaflet map, drag-and-drop itinerary builder, and travel guides.
+64. **Skycast (Ambient Weather Dashboard)** (`https://github.com/viochris/skycast-weather-dashboard`, Live Demo: `https://skycast-weather-dashboard-one.vercel.app/`) - Keyless Open-Meteo weather dashboard with reactive animations, Web Audio soundscapes, hourly and 7-day forecasts, air quality, live rain radar, and city comparison.
+65. **Botanica AI (Plant Care Companion)** (`https://github.com/viochris/botanica-ai`, Live Demo: `https://botanica-ai-mu.vercel.app/`) - Full-stack React 19 and Express plant companion with cascaded Gemini Vision species identification, leaf pathology diagnostics, 8-point care matrix, watering tracker, and Dr. Flora AI botanist chat.
 66. **Astralis (Astrophysics Atlas)** (`https://github.com/viochris/Astralis`, Live Demo: `https://astralis-alpha.vercel.app`) - Interactive astrophysics and stellar evolution atlas featuring 4-layer stellar anatomy, a real-time 3D O-M spectral photosphere shader, 5 lifecycle stages, star comparisons, and a filterable NASA, JWST, Hubble, and ESO plate gallery.
 67. **ELVARE Atelier (Editorial Fashion)** (`https://github.com/viochris/elvare-atelier`, Live Demo: `https://elvare-atelier.vercel.app`) - Editorial one-page luxury fashion showcase featuring asymmetrical lookbooks, clip-path image reveals, GSAP ScrollTrigger parallax spreads, interactive look dossiers, and accessible focus-trapped modals.
 68. **Merry Christmas Wonderland** (`https://github.com/viochris/merry-christmas-wonderland`, Live Demo: `https://merry-christmas-wonderland.vercel.app`) - Four-moment interactive Christmas cottage greeting card with a gift parcel reveal, snow-wipe window with Santa and live Dec 25 countdown, musical tree decorating, video snow globe, PNG export, and WhatsApp sharing.
@@ -105,8 +105,8 @@
 70. **3D ASCII Christmas Tree** (`https://github.com/viochris/ascii-christmas-tree-3d`, Live Demo: `https://ascii-christmas-tree-3d.vercel.app`) - Interactive 60fps 3D ASCII and WebGL particle Christmas tree with Rainbow and Classic theme morphs, Scatter/Assemble starfield explosion, 6 animated 3D motifs, sky fireworks, cursor comet trails, Jingle Bells audio, and clean PNG export.
 
 ### G. Experimental & Fun Projects (2 Projects)
-71. **Conversational Persona** (`https://github.com/viochris/Simple-AI-Girlfriend`)
-72. **AI Group Chat Simulator** (`https://github.com/viochris/chat-group`)
+71. **Conversational Persona** (`https://github.com/viochris/Conversational-AI-Agent`) - LangChain ReAct AI companion powered by Gemini 2.5 Flash and Streamlit featuring seven switchable character archetypes, ConversationBufferMemory, and DuckDuckGo web search.
+72. **AI Group Chat Simulator** (`https://github.com/viochris/chat-group`, Live Demo: `https://chat-group.streamlit.app/`) - Multi-persona AI group chat simulation powered by Gemini 2.5 Flash, LangChain ReAct agents, DuckDuckGo search, and ConversationSummaryMemory.
 
 ## 4. Peer-Reviewed Publication & Technical Writing
 1. **Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME** (`https://doi.org/10.29100/jipi.v11i4.11616`)
