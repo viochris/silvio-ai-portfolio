@@ -381,14 +381,19 @@ CORE TECHNICAL STACK:
 - Backend, UI & Automation: FastAPI, Flask, Streamlit, React 19 / TypeScript, Prefect, Docker, Telegram Bot API
 - BI & Analytics: Tableau, Power BI, Looker Studio, Matplotlib, Seaborn
 
-KEY PROOF-OF-WORK (65+ PUBLIC REPOSITORIES):
+KEY PROOF-OF-WORK (72 CATALOGED PROJECTS):
 1. InsightSQL (LangGraph Engine): Cyclic SQL reasoning agent with real-time schema inspection & error self-correction (https://github.com/viochris/InsightSQL-LangGraph-Engine-Web)
 2. YouTube Hybrid RAG & Cost Benchmark: Empirical token/USD comparison across Vector (ChromaDB), Graph (Neo4j), and Hybrid RRF RAG (https://github.com/viochris/rag-token-benchmark-vector-graph-hybrid)
 3. Auto-README Generator (CrewAI): Multi-agent documentation pipeline parsing .py and .ipynb repositories (https://github.com/viochris/auto-readme-generator)
 4. Botanica AI: Full-stack React 19 + Express multimodal Gemini Vision application with 3-tier model fallback (https://github.com/viochris/botanica-ai)
 5. Resume Scanner API: Dual-engine FastAPI microservice combining TF-IDF and SBERT semantic similarity (https://github.com/viochris/resume-scanner-api)
 
-PUBLICATIONS, CERTIFICATIONS & INTELLECTUAL PROPERTY:
+EXPERIENCE, ORGANIZATIONS & EVENTS:
+- iOS Developer Intern, iCodeWave Community (Mar 2 - Jun 30, 2026): Guided study group and mentorship program on the iOS Developer pathway focused on production-ready standards; collaborated on building SpendSense (iOS personal finance prototype) and served on the organizing committee for Mini Academy Series Batch 2
+- Staff of Data Analyst Division, Dian Nuswantoro Computer Club (DNCC) (Jul 2024 - Aug 2025): Contributed to Data Science & Analytics work programs and Python data exploration/visualization; taught Data division beginners in BTNG (4 sessions covering data exploration, EDA, and ML fundamentals); served as Event Division Committee for DINACOM Competition 2025 (DINUSFEST 2025, Jan 18 - Feb 14, 2025); handled Public Relations & Media Partnerships for Techverse 2025 (Jun 21, 2025)
+- SEMNASTI 2026 Participant, HMTI UDINUS (Nov 28, 2026): Attended the National Informatics Engineering Seminar ("Techvolution - Building Smart Ecosystems with IoT and AI Innovation")
+
+PUBLICATIONS, CERTIFICATIONS & INTELLECTUAL PROPERTY (57 VERIFIED CREDENTIALS):
 - Peer-Reviewed Journal (First Author, Dec 2026): "Maternal Health Risk Prediction Using AdaBoost with Class Weighting and LIME", JIPI (ISSN 2540-8984), Vol. 11, No. 4, pp. 3868-3882 (https://doi.org/10.29100/jipi.v11i4.11616)
 - Registered Copyright (No. 001072491, Dec 2025): Co-creator of StuntiFy toddler stunting detection application (community health post field-validated)
 - Oracle AI Vector Search Certified Professional

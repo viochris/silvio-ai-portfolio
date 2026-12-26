@@ -376,7 +376,7 @@ export default function Home() {
         <ParallaxLayer offsetY={-12} mobileOffsetY={6}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
             <div className="flex flex-col items-center">
-              <div className="text-3xl sm:text-4xl font-headline font-black text-primary mb-1">65+</div>
+              <div className="text-3xl sm:text-4xl font-headline font-black text-primary mb-1">72</div>
               <div className="text-xs font-semibold text-zinc-400 uppercase tracking-[0.2em]">Projects Shipped</div>
             </div>
             <div className="flex flex-col items-center sm:border-x sm:border-border/60">

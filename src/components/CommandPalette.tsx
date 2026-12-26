@@ -119,9 +119,9 @@ export const CommandPalette: React.FC = () => {
       {
         id: 'nav-repository',
         group: 'Pages',
-        title: 'Full Repository Catalog (65 Projects)',
-        subtitle: 'Search all 65 GenAI, RAG, MLOps, Automation, ML, and Vibe Coding repos',
-        keywords: 'repository github archive 65 projects all code',
+        title: 'Full Repository Catalog (72 Projects)',
+        subtitle: 'Search all 72 GenAI, RAG, MLOps, Automation, ML, and Vibe Coding repos',
+        keywords: 'repository github archive 72 projects all code',
         icon: <FolderGit2 className="w-4 h-4 text-primary" />,
         onSelect: () => navigateTo('/repository', 'Projects'),
       },
@@ -172,7 +172,7 @@ export const CommandPalette: React.FC = () => {
         id: 'act-terminal',
         group: 'Quick Actions',
         title: 'Open Interactive CLI Terminal (Ctrl + .)',
-        subtitle: 'Browse 65 repos, verify certs, switch themes, or ask AI via shell',
+        subtitle: 'Browse 72 projects, verify certs, switch themes, or ask AI via shell',
         keywords: 'cli terminal shell bash grep ls whoami console',
         icon: <Terminal className="w-4 h-4 text-primary" />,
         onSelect: () => {
@@ -386,7 +386,7 @@ export const CommandPalette: React.FC = () => {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleListKeyDown}
-            placeholder="Search pages, 65+ projects, credentials, or actions..."
+            placeholder="Search pages, 72+ projects, credentials, or actions..."
             className="flex-1 bg-transparent text-sm text-white placeholder:text-zinc-500 focus:outline-none min-w-0"
           />
           <div className="flex items-center gap-1.5 shrink-0">

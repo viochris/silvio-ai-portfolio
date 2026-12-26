@@ -40,7 +40,7 @@ export const TerminalModal: React.FC = () => {
     {
       id: 1,
       type: 'highlight',
-      text: 'SILVIO.AI Interactive Shell v2.0 — Connected to 65 repositories & AI Assistant',
+      text: 'SILVIO.AI Interactive Shell v2.0 — Connected to 72 projects & AI Assistant',
     },
     {
       id: 2,
@@ -164,7 +164,7 @@ export const TerminalModal: React.FC = () => {
             '  whoami                   Show Silvio bio, UDINUS GPA, and availability',
             '  stats                    Show catalog counts across repos & credentials',
             '  ls [cat] [N | --all]     List repos (e.g. ls genai 5, ls --all)',
-            '  grep <kw> [N | --all]    Search 65 repos (e.g. grep llm 5, grep llm --all)',
+            '  grep <kw> [N | --all]    Search 72 projects (e.g. grep llm 5, grep llm --all)',
             '  certs [N | --all]        List Oracle, IBM & Dicoding credentials',
             '  theme <name>             Switch theme: purple | blue | lime | red | amber | rose',
             '  open <route>             Navigate to: home | about | projects | repository | skills | contact',
@@ -457,7 +457,7 @@ export const TerminalModal: React.FC = () => {
             </div>
             <TerminalIcon className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
             <span className="font-code text-xs font-bold text-zinc-200 truncate">
-              silvio@portfolio:~$ — bash (65 repos indexed)
+              silvio@portfolio:~$ — bash (72 projects indexed)
             </span>
           </div>
 

@@ -2,7 +2,7 @@
 
 # Silvio.AI: Interactive AI & Data Science Portfolio
 
-**A full-stack portfolio built with Next.js 15, React 19, TypeScript, Tailwind CSS, Genkit, and Firebase: explore 65 cataloged projects (63 GitHub repositories + 2 Tableau Public dashboards), 6 flagship case studies with RAG architecture comparisons, 57 verified credentials across 3 structured tabs (29 certifications, 25 course badges, 3 experience and event entries), non-modal Year & Month calendar filters, a bilingual AI chatbot backed by Hugging Face Spaces, an interactive terminal, and 6 global vibe themes.**
+**A full-stack portfolio built with Next.js 15, React 19, TypeScript, Tailwind CSS, Genkit, and Firebase: explore 72 cataloged projects (70 GitHub repositories + 2 Tableau Public dashboards), 6 flagship case studies with RAG architecture comparisons, 57 verified credentials across 3 structured tabs (29 certifications, 25 course badges, 3 experience and event entries), non-modal Year & Month calendar filters, a bilingual AI chatbot backed by Hugging Face Spaces, an interactive terminal, and 6 global vibe themes.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-silvio--ai--portfolio.vercel.app-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://silvio-ai-portfolio.vercel.app/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-viochris%2Fsilvio--ai--portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/viochris/silvio-ai-portfolio)
@@ -17,7 +17,7 @@
 
 <img src="img/01-hero-home.png" alt="Silvio.AI Full-HD home view featuring Silvio Christian, Joe hero section, stats, and technical domains" width="860" />
 
-<sub>Full-HD (`1920x1080`) hero view: interactive avatar toggle, live stats (`65+` projects, `29+` certifications, `7+` GenAI agents), global theme switcher, command palette, terminal shortcut, and technical domains.</sub>
+<sub>Full-HD (`1920x1080`) hero view: interactive avatar toggle, live stats (`72` projects, `29+` certifications, `7+` GenAI agents), global theme switcher, command palette, terminal shortcut, and technical domains.</sub>
 
 <br />
 
@@ -32,7 +32,7 @@
 * **External AI backend cold starts.** The portfolio chatbot calls a live FastAPI backend hosted on Hugging Face Spaces through a **Genkit** server-side flow (`chatWithAIAssistantFlow`). Free-tier spaces may take a few seconds to wake up after inactivity, and the UI surfaces live engine status (`active`, `checking`, or `waking up`).
 * **Firestore write-only contact form.** Messages submitted on `/contact` are stored in the `contactMessages` collection under strict create-only public rules in `firestore.rules`. Public reads are blocked so visitor inquiries remain private.
 * **Client-side preferences.** The selected global vibe theme is persisted locally in your browser's `localStorage` under `silvio_vibe_v2`, so theme changes survive page reloads without requiring authentication.
-* **Local vs. deployed GitHub dates.** GitHub creation dates on `/repository` (63 GitHub-hosted repositories) and `/projects` (6 featured case studies) are stored directly in `src/lib/repos-data.ts` and `src/app/projects/page.tsx` for fast, deterministic filtering with zero rate-limit delays. Two Tableau Public dashboards do not have GitHub dates.
+* **Local vs. deployed GitHub dates.** GitHub creation dates on `/repository` (70 GitHub-hosted repositories) and `/projects` (6 featured case studies) are stored directly in `src/lib/repos-data.ts` and `src/app/projects/page.tsx` for fast, deterministic filtering with zero rate-limit delays. Two Tableau Public dashboards do not have GitHub dates.
 
 ---
 
@@ -71,13 +71,13 @@ At a glance:
 | :--- | :--- |
 | **Type** | Full-stack interactive AI & Data Science portfolio (`Next.js 15` App Router) |
 | **Live URL** | [silvio-ai-portfolio.vercel.app](https://silvio-ai-portfolio.vercel.app/) |
-| **Cataloged Projects** | **65** total entries (`63` GitHub repositories with creation dates + `2` Tableau Public dashboards) |
+| **Cataloged Projects** | **72** total entries (`70` GitHub repositories with creation dates + `2` Tableau Public dashboards) |
 | **Featured Case Studies** | **6** flagship builds with architecture pipelines, limitations, and live demos |
 | **Verified Credentials** | **57** total (`29` Certifications, `25` Course Badges, `3` Experience & Events) + **StuntiFy Copyright `001072491`** |
 | **AI Assistant** | Bilingual (English / Indonesian) RAG assistant orchestrated with **Genkit** and Hugging Face Spaces |
 | **Theme Engine** | **6** global themes (`blue`, `lime`, `purple`, `red`, `amber`, `rose`) persisted in `localStorage` |
 | **AI Search Readiness** | Dedicated `public/llms.txt`, `public/llms-full.txt`, dynamic `sitemap.ts`, and AI-crawler-friendly `robots.ts` |
-| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.23` |
+| **Build Metadata** | `Release: 2026.01.18` · `Updated: 2026.12.26` |
 
 ---
 
@@ -97,11 +97,11 @@ At a glance:
 
 | Route | Section | Purpose & Key Contents |
 | :--- | :--- | :--- |
-| `/` | Home | Hero section with interactive avatar toggle, live stats (`65+` projects, `29+` certifications, `7+` GenAI agents), StuntiFy copyright highlight, and technical domains |
+| `/` | Home | Hero section with interactive avatar toggle, live stats (`72` projects, `29+` certifications, `7+` GenAI agents), StuntiFy copyright highlight, and technical domains |
 | `/about` | Profile & Journey | Education roadmap at Dian Nuswantoro University (with bulleted activities), dedicated **Experience & Mentorship** cards, Technical Milestones carousel, focus areas, peer-reviewed JIPI journal entry, and GitHub commit chart |
 | `/skills` | Capabilities & Archive | Interactive role-fit profiles, custom SVG Skill Radar chart, proficiency breakdown, preview sections for **Certifications**, **Course Badges**, and **Experience & Events**, plus full **Verified Credentials** hub |
 | `/projects` | Featured Case Studies | 6 flagship builds with GitHub creation dates, architecture pipelines, known limitations dialogs, interactive **RAG Architecture Comparison**, and StuntiFy IP spotlight |
-| `/repository` | All Projects Explorer | Complete catalog of **65 projects** with keyword search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-tag filters, side-by-side comparison (up to 3 projects), GitHub creation dates, and **Year & Month** calendar filter |
+| `/repository` | All Projects Explorer | Complete catalog of **72 projects** with keyword search, category quick-filter pills, impact dropdown, **Live Demo Only** toggle, clickable tech-tag filters, side-by-side comparison (up to 3 projects), GitHub creation dates, and **Year & Month** calendar filter |
 | `/contact` | Inquiries & FAQ | Validated contact form backed by Firebase Firestore (`contactMessages`), availability FAQ, WIB/UTC+7 timezone details, and direct social/email channels |
 
 ---
@@ -130,11 +130,11 @@ At a glance:
 
 * **6 Featured Case Studies (`/projects`)**: **InsightSQL (LangGraph Engine)**, **SpendSense (Financial AI)**, **Resume Scanner API**, **InsightData (AI Analyst)**, **Auto-README Generator (CrewAI)**, and **Botanica AI (Plant Care Companion)** with verified GitHub creation dates (`Jan 2026` to `Nov 2026`), architecture pipelines, and explicit **Known Limitations & Trade-offs**.
 * **Interactive RAG Architecture Comparison (`/projects`)**: Compare **Vector RAG** (ChromaDB Cloud), **Graph RAG** (Neo4j), and **Hybrid RAG** (Reciprocal Rank Fusion) across storage, retrieval mechanics, token counts, and estimated costs.
-* **Full Repository Explorer (`/repository`)**: Browse all **65** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **63** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes keyword search, category pills, impact dropdown, **Live Demo Only** toggle (`29` live demos), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
+* **Full Repository Explorer (`/repository`)**: Browse all **72** entries with real GitHub creation dates aligned neatly beside the `</>` icon on all **70** GitHub-hosted repositories (keeping wide badges like `COPYRIGHT #001072491` on a single clean row). Includes keyword search, category pills, impact dropdown, **Live Demo Only** toggle (`40` live demos / Kaggle links), clickable tech-tag filters, side-by-side comparison for up to 3 projects, and the shared **Year & Month** calendar picker.
 
 ### 4. Interactive Shell, Bootloader & Global Theme Engine
 
-* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.23`.
+* **System Bootloader (`BootLoader.tsx`)**: Terminal-style BIOS loading sequence animated with **Framer Motion** showing `Release: 2026.01.18` and `Updated: 2026.12.26`.
 * **Global Vibe Theme System (`NavigationContext.tsx`)**: Instant theme switching across **Neural Blue**, **Cyber Lime**, **Synth Purple**, **Volcanic Red**, **Amber Circuit**, and **Neon Rose** stored in `localStorage`.
 * **Skill Radar & Role Profiles (`/skills`)**: Custom SVG Radar Chart paired with domain proficiency bars and role-fit selectors.
 * **Command Palette & Terminal Modal**: Keyboard search/navigation (`Ctrl K` / `CommandPalette.tsx`) and interactive CLI exploration (`TerminalModal.tsx`).
@@ -167,10 +167,10 @@ flowchart TD
 
 Silvio.AI is configured for both classic search engines and modern AI answer engines (GEO / LLM crawlers):
 
-* **`public/llms.txt` & `public/llms-full.txt`**: Machine-readable portfolio summaries containing canonical page links, the full 65-project catalog, peer-reviewed JIPI journal metadata, and all **57** verified credentials (including `iCodeWave Community`, `DNCC`, `DINACOM 2025`, `SEMNASTI 2026`, and `StuntiFy Copyright 001072491`).
+* **`public/llms.txt` & `public/llms-full.txt`**: Machine-readable portfolio summaries containing canonical page links, the full 72-project catalog, peer-reviewed JIPI journal metadata, and all **57** verified credentials (including `iCodeWave Community`, `DNCC`, `DINACOM 2025`, `SEMNASTI 2026`, and `StuntiFy Copyright 001072491`).
 * **`src/app/robots.ts`**: Explicitly allows `Googlebot`, `Bingbot`, `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `anthropic-ai`, `Google-Extended`, `Applebot-Extended`, and `Meta-ExternalAgent`.
 * **`src/app/sitemap.ts`**: Lists all 6 canonical routes plus `/llms.txt` and `/llms-full.txt`.
-* **Per-route metadata layouts**: Synchronized titles, descriptions, canonical URLs, Open Graph tags, and Twitter Card metadata across `layout.tsx`, `about/layout.tsx`, `skills/layout.tsx` (`57 verified credentials`), `projects/layout.tsx` (all `6` featured projects), `repository/layout.tsx` (`65` projects), and `contact/layout.tsx`.
+* **Per-route metadata layouts**: Synchronized titles, descriptions, canonical URLs, Open Graph tags, and Twitter Card metadata across `layout.tsx`, `about/layout.tsx`, `skills/layout.tsx` (`57 verified credentials`), `projects/layout.tsx` (all `6` featured projects), `repository/layout.tsx` (`72` projects), and `contact/layout.tsx`.
 * **Structured Data**: Root JSON-LD schema referencing **Dian Nuswantoro University** and social profiles.
 
 ---
@@ -187,7 +187,7 @@ Silvio.AI is configured for both classic search engines and modern AI answer eng
 | Featured Projects (`/projects`) | Repository Explorer (`/repository`) |
 | :---: | :---: |
 | ![Full-HD Featured Projects with InsightSQL and SpendSense](img/04-projects-page.png) | ![Full-HD Repository Explorer with category pills and Year/Month date picker](img/05-repository-page.png) |
-| **Featured Projects**: Case study cards with tech badges, verified GitHub dates (`JAN 2026`, `FEB 2026`), and detail dialogs. | **Explore Repository**: 65 cataloged projects, category pills, `Impact` dropdown, `Date: All` calendar picker, and aligned card headers. |
+| **Featured Projects**: Case study cards with tech badges, verified GitHub dates (`JAN 2026`, `FEB 2026`), and detail dialogs. | **Explore Repository**: 72 cataloged projects, category pills, `Impact` dropdown, `Date: All` calendar picker, and aligned card headers. |
 
 ---
 
@@ -207,7 +207,7 @@ flowchart LR
 
     subgraph Data[Static Verified Data Layer]
         CRED[credentials-data.ts: 57 Verified Records + IP]
-        REPOS[repos-data.ts: 65 Cataloged Projects]
+        REPOS[repos-data.ts: 72 Cataloged Projects]
         GH[github-stats API + fallback cache]
     end
 
@@ -257,16 +257,16 @@ sequenceDiagram
 | **Experience & Events (3)** | HMTI UDINUS (`Seminar`) | 1 | Nov 28, 2026 |
 | **Experience & Events (3)** | DNCC (`Organization` + `DINACOM 2025`) | 1 | Jul 2024 to Aug 2025 (event: Jan 18 to Feb 14, 2025) |
 
-### Cataloged Repositories by Category & Impact (`65` Total)
+### Cataloged Repositories by Category & Impact (`72` Total)
 
 | Category | Count | | Impact Level | Count |
 | :--- | ---: | :--- | :--- | ---: |
-| **GenAI** | 19 | | **High Impact** | 27 |
-| **Automation** | 15 | | **Research Oriented** | 17 |
-| **Data Science** | 14 | | **Production Ready** | 12 |
-| **Vibe Coding** | 7 | | **Automation Pro** | 9 |
+| **GenAI** | 19 | | **High Impact** | 34 |
+| **Data Science** | 16 | | **Research Oriented** | 17 |
+| **Automation** | 15 | | **Production Ready** | 12 |
+| **Vibe Coding** | 12 | | **Automation Pro** | 9 |
 | **Backend** | 6 | | | |
-| **Analytics** | 2 | | **Live Demos** | **29** |
+| **Analytics** | 2 | | **Live Demos / Kaggle** | **40** |
 | **Fun** | 2 | | **With Proof Badges** | **4** |
 
 ### Verified Experience, Events & IP Summary
@@ -306,7 +306,7 @@ silvio-ai-portfolio/
 │   └── 05-repository-page.png
 ├── public/                        # Static assets, resume PDF, OG banner, AI SEO files
 │   ├── llms.txt                   # Concise LLM portfolio summary
-│   ├── llms-full.txt              # Full 65-project & 57-credential LLM knowledge base
+│   ├── llms-full.txt              # Full 72-project & 57-credential LLM knowledge base
 │   ├── og-banner.png              # 1200x630 Open Graph preview banner
 │   └── Silvio-Christian-Joe-resume.pdf
 ├── src/
@@ -319,7 +319,7 @@ silvio-ai-portfolio/
 │   │   ├── api/                   # Route handlers (github-stats, journal, resume)
 │   │   ├── contact/               # Firestore contact form & FAQ
 │   │   ├── projects/              # 6 featured case studies, RAG comparison, IP spotlight
-│   │   ├── repository/            # 65 cataloged projects with comparison & date filter
+│   │   ├── repository/            # 72 cataloged projects with comparison & date filter
 │   │   ├── skills/                # Radar chart, role profiles, credential hub
 │   │   ├── layout.tsx             # Root layout, SEO metadata, JSON-LD, Firebase provider
 │   │   ├── manifest.ts            # Web app manifest
@@ -328,7 +328,7 @@ silvio-ai-portfolio/
 │   ├── components/                # Feature & UI components
 │   │   ├── ui/                    # Shadcn UI primitives
 │   │   ├── AllCredentialsPage.tsx # 3-tab hub, 2-row filters, nested DINACOM verification
-│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.23)
+│   │   ├── BootLoader.tsx         # Terminal BIOS loading screen (Updated: 2026.12.26)
 │   │   ├── Chatbot.tsx            # Bilingual AI assistant UI
 │   │   ├── CommandPalette.tsx     # Ctrl+K command palette
 │   │   ├── DateFilterPopover.tsx  # Shared non-modal Year & Month calendar picker
@@ -430,7 +430,7 @@ The repository deploys directly to **Vercel** (live at [silvio-ai-portfolio.verc
 - [x] **Experience & Mentorship** section on `/about` (`iCodeWave Community`, `DNCC`, and nested `DINACOM Competition 2025`)
 - [x] Custom SVG marks in `IssuerLogo.tsx` for Oracle, IBM, Coursera, Dicoding, iCodeWave, HMTI UDINUS, and DNCC
 - [x] Shared non-modal **Year & Month** calendar filter (`DateFilterPopover`) on both `/skills` and `/repository`
-- [x] Aligned GitHub creation dates on **6** featured case studies and **63** GitHub-hosted repositories
+- [x] Aligned GitHub creation dates on **6** featured case studies and **70** GitHub-hosted repositories
 - [x] Synchronized SEO and AI search indexing (`llms.txt`, `llms-full.txt`, `robots.ts`, `sitemap.ts`, and all route `layout.tsx` files)
 - [x] Full-HD `1920x1080` README screenshots inside `img/`
 
@@ -448,7 +448,7 @@ The repository deploys directly to **Vercel** (live at [silvio-ai-portfolio.verc
 | :--- | :--- |
 | AI chatbot says the engine is waking up or fails briefly | The Hugging Face Spaces free-tier backend sleeps when idle. Wait a few seconds and send the message again. |
 | Filter dropdowns look unstyled or fail to close | Ensure JavaScript is enabled and reload the page so Radix UI portals mount cleanly. |
-| Two Tableau dashboards disappear when filtering by month/year | `Supermarket Sales Dashboard` and `Bike Sales Executive` are hosted on Tableau Public and intentionally have no GitHub `date` field; clear the `Date` filter to view all 65 projects. |
+| Two Tableau dashboards disappear when filtering by month/year | `Supermarket Sales Dashboard` and `Bike Sales Executive` are hosted on Tableau Public and intentionally have no GitHub `date` field; clear the `Date` filter to view all 72 projects. |
 | Contact form submission fails locally | Firestore writes require valid Firebase config and network access to the configured project. |
 | Port `9002` is already in use during `npm run dev` | Stop the existing Next.js dev server or pass a different port via `npx next dev -p 9003`. |
 

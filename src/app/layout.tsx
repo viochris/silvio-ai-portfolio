@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     types: {
       "text/plain": [
         { url: "/llms.txt", title: "LLM Portfolio Summary (llms.txt)" },
-        { url: "/llms-full.txt", title: "Complete 65-Project LLM Knowledge Base (llms-full.txt)" },
+        { url: "/llms-full.txt", title: "Complete 72-Project LLM Knowledge Base (llms-full.txt)" },
       ],
     },
   },
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
     siteName: "Silvio.AI",
     title: "Silvio Christian, Joe | Data Scientist & AI Engineer",
     description:
-      "Explore 65+ production AI, RAG, LangGraph, LlamaIndex, MLOps, and Data Science projects by Silvio Christian, Joe (Vio).",
+      "Explore 72 production AI, RAG, LangGraph, LlamaIndex, MLOps, and Data Science projects by Silvio Christian, Joe (Vio).",
     images: [
       {
         url: "/og-banner.png",
@@ -117,7 +117,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Silvio Christian, Joe | Data Scientist & AI Engineer",
     description:
-      "Explore 65+ production AI, RAG, LangGraph, LlamaIndex, MLOps, and Data Science projects by Silvio Christian, Joe (Vio).",
+      "Explore 72 production AI, RAG, LangGraph, LlamaIndex, MLOps, and Data Science projects by Silvio Christian, Joe (Vio).",
     images: ["/og-banner.png"],
     creator: "@SilvioCodes",
   },
@@ -192,7 +192,7 @@ export default function RootLayout({
           height: 630,
         },
         description:
-          "Informatics Engineering undergraduate at Dian Nuswantoro University (GPA 3.96/4.00), Data Scientist, and AI Engineer with 65+ shipped projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, and FastAPI MLOps.",
+          "Informatics Engineering undergraduate at Dian Nuswantoro University (GPA 3.96/4.00), Data Scientist, and AI Engineer with 72 cataloged projects across Machine Learning, NLP, Vector/Graph/Hybrid RAG, Autonomous AI Agents, FastAPI MLOps, and Vibe Coding.",
         email: "mailto:viochristian12@gmail.com",
         address: {
           "@type": "PostalAddress",
